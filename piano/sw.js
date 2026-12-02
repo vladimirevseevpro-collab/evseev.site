@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pt-cache-v1';
+const CACHE_NAME = 'pt-cache-v2';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
@@ -20,9 +20,26 @@ self.addEventListener('fetch', (event) => {
   if (req.method !== 'GET') return;
 
   const url = new URL(req.url);
-  if (url.origin !== self.location.origin) return;
-
   const path = url.pathname;
+
+  // Cross-origin 3-velocity Salamander studio samples: Cache-First
+  if (url.origin === 'https://tambien.github.io' && path.startsWith('/Piano/audio/')) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          if (res && res.ok && res.status === 200) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((c) => c.put(req, clone)).catch(() => {});
+          }
+          return res;
+        });
+      }),
+    );
+    return;
+  }
+
+  if (url.origin !== self.location.origin) return;
 
   // Navigation: Network-First with cache fallback
   if (req.mode === 'navigate' || path.endsWith('/') || path.endsWith('/index.html')) {
