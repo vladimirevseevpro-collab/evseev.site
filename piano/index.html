@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Piano" />
   <meta name="theme-color" content="#faf9f5" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#1c1b19" media="(prefers-color-scheme: dark)" />
   <title>Piano Trainer</title>
-  <script type="module" crossorigin src="./assets/index-DYCanWn5.js"></script>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <script type="module" crossorigin src="./assets/index-C0WR8UQE.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/verovio-DSRtvmCy.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CrMr8DaX.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CIvgaxmv.css">
 </head>
 <body>
   <header class="bar">
@@ -65,6 +69,19 @@
     <div id="ink"></div>
     <div id="playhead"><i></i></div>
     <div id="loading" hidden><i></i><i></i><i></i><i></i><i></i></div>
+    <div id="countIn" class="count-in" hidden aria-live="assertive"></div>
+    <div id="timingPill" class="timing-pill" hidden></div>
+    <div id="pageNav" class="page-nav" hidden>
+      <button id="prevPage" type="button" aria-label="Предыдущая страница">‹</button>
+      <span id="pageLabel">1 / 1</span>
+      <button id="nextPage" type="button" aria-label="Следующая страница">›</button>
+    </div>
+    <div id="replayBar" class="replay-bar" hidden>
+      <i class="rep-dot"></i>
+      <span id="replayTime">Ваша запись</span>
+      <button id="downloadMidi" type="button" class="rep-btn">Скачать .mid</button>
+      <button id="stopReplay" type="button" class="rep-btn primary">Стоп</button>
+    </div>
 
     <section id="card" class="card" hidden>
       <p class="eyebrow" id="cardEyebrow"></p>
@@ -96,6 +113,18 @@
         <button id="camToggle" class="kbd-toggle cam-toggle" type="button" aria-pressed="false" title="ИИ-камера посадки кистей и баланса рук">
           <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="2" width="10" height="8" rx="1.8" /><path d="M11 4.8l4-2v6.4l-4-2z" /></svg>
           <span>Камера ИИ</span>
+        </button>
+        <button id="metroToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Метроном (клавиша M)">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M5 12.5h6L9.4 2H6.6z" /><path d="M8 9.5l3.2-5" /></svg>
+          <span>Метроном</span>
+        </button>
+        <button id="modeToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Режим: Ожидание (ждёт ноту) или Ритм (в темпе)">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><circle cx="8" cy="7" r="5" /><path d="M8 4v3.2l2.2 1.3" /></svg>
+          <span>Ожидание</span>
+        </button>
+        <button id="viewToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Вид: Лента или Страницы (клавиша V)">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><rect x="2" y="2" width="5" height="10" rx="1" /><rect x="9" y="2" width="5" height="10" rx="1" /></svg>
+          <span>Лента</span>
         </button>
       </div>
       <span id="streak"></span>
