@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pt-cache-v3';
+const CACHE_NAME = 'pt-cache-v4';
 const IMMUTABLE_CACHE = 'pt-assets-v1';
 const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './pieces/catalog.json'];
 
@@ -26,10 +26,10 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-function putSafe(event, cacheName, req, res) {
+function cachePut(cacheName, req, res) {
   if (!res || !res.ok || res.status !== 200) return;
   const clone = res.clone();
-  event.waitUntil(caches.open(cacheName).then((c) => c.put(req, clone)).catch(() => {}));
+  caches.open(cacheName).then((c) => c.put(req, clone)).catch(() => {});
 }
 
 self.addEventListener('fetch', (event) => {
@@ -45,7 +45,7 @@ self.addEventListener('fetch', (event) => {
       caches.match(req).then((cached) => {
         if (cached) return cached;
         return fetch(req).then((res) => {
-          putSafe(event, IMMUTABLE_CACHE, req, res);
+          cachePut(IMMUTABLE_CACHE, req, res);
           return res;
         });
       }),
@@ -60,11 +60,14 @@ self.addEventListener('fetch', (event) => {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          putSafe(event, CACHE_NAME, req, res);
+          cachePut(CACHE_NAME, req, res);
           return res;
         })
         .catch(() =>
-          caches.match(req).then((cached) => cached || caches.match('./index.html') || caches.match('./')),
+          caches
+            .match(req)
+            .then((c) => c || caches.match('./index.html'))
+            .then((c) => c || caches.match('./')),
         ),
     );
     return;
@@ -76,7 +79,7 @@ self.addEventListener('fetch', (event) => {
       caches.match(req).then((cached) => {
         if (cached) return cached;
         return fetch(req).then((res) => {
-          putSafe(event, IMMUTABLE_CACHE, req, res);
+          cachePut(IMMUTABLE_CACHE, req, res);
           return res;
         });
       }),
@@ -90,7 +93,7 @@ self.addEventListener('fetch', (event) => {
       caches.match(req).then((cached) => {
         const net = fetch(req)
           .then((res) => {
-            putSafe(event, CACHE_NAME, req, res);
+            cachePut(CACHE_NAME, req, res);
             return res;
           })
           .catch(() => cached);
