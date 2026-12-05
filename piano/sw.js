@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pt-cache-v4';
+const CACHE_NAME = 'pt-cache-v5';
 const IMMUTABLE_CACHE = 'pt-assets-v1';
 const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icon.svg', './pieces/catalog.json'];
 
@@ -73,7 +73,21 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Immutable hashed assets, Salamander samples, and MediaPipe models: Cache-First in IMMUTABLE_CACHE
+  // Precached PWA shell icons & manifest: Cache-First
+  if (path.endsWith('/manifest.webmanifest') || path.endsWith('/icon.svg') || path.endsWith('.png')) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          cachePut(CACHE_NAME, req, res);
+          return res;
+        });
+      }),
+    );
+    return;
+  }
+
+  // Immutable hashed assets, Salamander samples: Cache-First in IMMUTABLE_CACHE
   if (path.includes('/assets/') || path.includes('/samples/') || path.includes('/models/')) {
     event.respondWith(
       caches.match(req).then((cached) => {
