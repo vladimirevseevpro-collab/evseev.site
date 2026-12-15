@@ -15,16 +15,39 @@ Selected original MP3 files for three velocity layers, key releases and pedal so
 Audio files are unchanged. See hashes.json for the archived SHA-256 digests.
 
 Партитуры
-Источник, название и лицензия конкретного издания указаны в файлах каталога.
+В каталоге 905 партитур Humdrum **kern, 103 MusicXML и 12 MEI.
+У 12 файлов MEI сохранено историческое расширение .musicxml.
 ./pieces/catalog.json
-Stanford CCARH Humdrum Urtext Corpus, NIFC, MuseScore Engraved Library, OpenTiles.
-Часть изданий предназначена только для некоммерческого использования.
+
+Источники и участники оцифровки
+Center for Computer Assisted Research in the Humanities (CCARH), Stanford University
+MuseData, Walter Hewlett, David Huron, Craig Stuart Sapp, Humdrum Urtext Corpus
+Narodowy Instytut Fryderyka Chopina (NIFC), MuseScore Engraved Library, OpenTiles
+https://wiki.ccarh.org/wiki/MuseData_File_Structure#Copyright_and_permissions
+https://github.com/humdrum-tools/bach-wtc
+https://github.com/humdrum-tools/inventions
+https://github.com/craigsapp/chopin-humdrum-nifc
+https://github.com/musetrainer/library
+
+Библиотека предназначена для некоммерческих занятий. Метки лицензий в каталоге
+справочные. В некоторых файлах указаны дополнительные правообладатели и ограничения.
+Перед повторной публикацией или коммерческим использованием проверьте условия
+для конкретной редакции и её цифровой записи. Исходные уведомления сохранены.
 https://creativecommons.org/licenses/by-nc-sa/4.0/
 https://creativecommons.org/publicdomain/zero/1.0/
 
 Тренажёр обрабатывает партитуры в памяти, разворачивает повторы и восстанавливает высоты
 нот из Kern. В транскрипции NIFC 013-1a-KI, такт 107, уточнена высота си в партии
-левой руки. Архивные файлы каталога не изменены.
+левой руки. В прелюдии Баха BWV 873 уточнены форшлаги в тактах 17 и 50 и убран
+повторный бас фа-диез в такте 50. В сонате Бетховена № 28, II, выровнено окончание
+голосов при последнем переходе к Fine. В сонате № 21, III, добавлено снятие педали
+в такте 113. В сонате Моцарта K. 333, III, пропущена одиночная команда педали
+в такте 44, отсутствующая в печатном источнике. Архивные файлы каталога не изменены.
+
+Издания для сверки
+https://github.com/ksnortum/bach-well-tempered-2/blob/main/includes/prelude-4-bwv-873-parts.ily
+https://github.com/craigsapp/beethoven-piano-sonatas
+https://github.com/craigsapp/mozart-piano-sonatas
 
 Verovio 6.3.0
 Laurent Pugin and others, RISM Digital Center
