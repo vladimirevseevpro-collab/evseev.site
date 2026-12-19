@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>Владимир | evseev.site Home Hub</title>
-  <script src="/auth-1978.js"></script>
+  <script src="/auth-1978.js?v=2"></script>
 
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -177,6 +177,11 @@
       color: #fff;
       box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
     }
+    .btn-piano {
+      background: linear-gradient(135deg, #b45309, #d97706);
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(217, 119, 6, 0.32);
+    }
     .btn-secondary {
       background: rgba(255,255,255,0.06);
       color: var(--text-main);
@@ -211,7 +216,9 @@
       text-decoration: none;
       font-size: 10px;
       font-weight: 600;
-      padding: 4px 6px;
+      padding: 4px 4px;
+      min-width: 0;
+      white-space: nowrap;
       border-radius: 10px;
       transition: all 0.15s;
     }
@@ -219,6 +226,10 @@
     .tab-item.active, .tab-item:hover {
       color: var(--accent);
       background: rgba(56, 189, 248, 0.12);
+    }
+    @media (max-width: 400px) {
+      .tab-item { font-size: 9px; padding: 4px 3px; }
+      .tab-item i { font-size: 15px; }
     }
   </style>
 </head>
@@ -321,6 +332,19 @@
     </div>
 
     <div class="services-grid">
+      <div class="service-card" style="border-color: rgba(245, 158, 11, 0.38);">
+        <div class="card-top">
+          <div class="svc-icon" style="background: rgba(245, 158, 11, 0.15); color: #fbbf24;">🎹</div>
+          <div class="svc-meta">
+            <h3>Piano Trainer</h3>
+            <p>Интерактивный тренажёр фортепиано: классические пьесы с разбором для каждой руки, USB MIDI, микрофон, метроном и свои ноты. Доступен публично без пароля.</p>
+          </div>
+        </div>
+        <div class="card-actions">
+          <a href="/piano/" class="btn btn-piano">🎹 Открыть пианино</a>
+        </div>
+      </div>
+
       <div class="service-card" style="border-color: rgba(249, 115, 22, 0.3);">
         <div class="card-top">
           <div class="svc-icon" style="background: rgba(249, 115, 22, 0.15); color: #fb923c;">🎲</div>
@@ -364,6 +388,7 @@
 
   <nav class="ios-tab-bar">
     <a href="/" class="tab-item active"><i class="fa-solid fa-house"></i><span>Хаб</span></a>
+    <a href="/piano/" class="tab-item"><i class="fa-solid fa-music"></i><span>Пианино</span></a>
     <a href="/books/" class="tab-item"><i class="fa-solid fa-book-open"></i><span>Книги</span></a>
     <a href="https://nucbox-k8-plus.tail374af0.ts.net/photos/" class="tab-item hub-link-photo"><i class="fa-solid fa-images"></i><span>Фото</span></a>
     <a href="/games/foldwink/" class="tab-item"><i class="fa-solid fa-dice"></i><span>Foldwink</span></a>
