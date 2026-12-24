@@ -13,8 +13,8 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-  <script type="module" crossorigin src="./assets/index-PjwFc_1q.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DCqK5N8c.css">
+  <script type="module" crossorigin src="./assets/index-DDMbLctp.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DIV5KtLh.css">
 </head>
 <body>
   <header class="bar">
@@ -139,6 +139,14 @@
           <svg viewBox="0 0 20 18" aria-hidden="true"><path d="M4 2v3m0 4v7M10 2v8m0 4v2M16 2v1m0 4v9"/><circle cx="4" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="5" r="2"/></svg>
           <span>Звук</span>
         </button>
+        <button id="partsBtn" type="button" class="kbd-toggle" aria-haspopup="dialog" aria-controls="parts" title="Что играть: партии из MIDI" hidden>
+          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M2 3h8M2 7h12M2 11h6" /></svg>
+          <span>Партии</span>
+        </button>
+        <button id="latencyBtn" type="button" class="kbd-toggle" aria-haspopup="dialog" aria-controls="latency" title="Настроить задержку клавиш и микрофона">
+          <svg viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="5"/><path d="M8 5.5V8l1.8 1.2M6 1h4"/></svg>
+          <span>Задержка</span>
+        </button>
         <button id="camToggle" class="kbd-toggle cam-toggle" type="button" aria-pressed="false" title="Камера для самопроверки. Видео остаётся на устройстве.">
           <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="2" width="10" height="8" rx="1.8" /><path d="M11 4.8l4-2v6.4l-4-2z" /></svg>
           <span>Камера</span>
@@ -183,7 +191,7 @@
 
       <div id="shelves" class="shelves" role="group" aria-label="Разделы">
         <button data-shelf="catalog" aria-pressed="true">Каталог</button>
-        <button data-shelf="course" aria-pressed="false">Первые шаги</button>
+        <button data-shelf="course" aria-pressed="false">Уроки</button>
         <button data-shelf="mine" aria-pressed="false">Мои ноты</button>
         <button data-shelf="stars" aria-pressed="false" aria-label="Избранное" title="Избранное">★</button>
       </div>
@@ -226,6 +234,50 @@
       <button id="mixReset" type="button" class="pill">Сбросить</button>
       <button id="mixPreview" type="button" class="pill primary">Проверить звук</button>
     </div>
+  </dialog>
+
+  <dialog id="parts" aria-labelledby="partsTitle" aria-describedby="partsHelp">
+    <header class="parts-head">
+      <div class="parts-title">
+        <h2 id="partsTitle">Партии</h2>
+        <button id="partsClose" type="button" class="icon" aria-label="Закрыть партии">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg>
+        </button>
+      </div>
+      <p id="partsHelp">Отметьте, что играете вы. «Фон» звучит вместе с вами, но не оценивается.</p>
+      <p id="partsDropped" hidden></p>
+    </header>
+    <ol id="partsList" aria-label="Партии файла"></ol>
+    <footer class="parts-foot">
+      <p id="partsStatus" role="status"></p>
+      <div class="parts-actions">
+        <button id="partsCancel" type="button" class="pill">Отмена</button>
+        <button id="partsApply" type="button" class="pill primary">Применить</button>
+      </div>
+    </footer>
+  </dialog>
+
+  <dialog id="latency" aria-labelledby="latTitle">
+    <header>
+      <h2 id="latTitle">Настройка задержки</h2>
+      <button id="latClose" type="button" class="icon" aria-label="Закрыть настройку задержки">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg>
+      </button>
+    </header>
+    <p class="lat-lead">Нажимайте одну клавишу вместе со щелчками. Приложение измерит, насколько поздно приходит нажатие, и перестанет считать это отставанием.</p>
+    <div class="lat-stage" id="latStage" data-state="idle">
+      <div class="lat-pulse" aria-hidden="true"><i id="latRing"></i><span id="latCount">♩</span></div>
+      <div class="lat-dots" id="latDots" aria-hidden="true"></div>
+      <p id="latStatus" role="status"></p>
+      <p id="latNote"></p>
+    </div>
+    <button id="latPad" type="button" disabled>Нажимайте здесь</button>
+    <div class="lat-actions">
+      <button id="latReset" type="button" class="pill">Сбросить</button>
+      <button id="latStart" type="button" class="pill primary">Начать</button>
+      <button id="latSave" type="button" class="pill primary" hidden>Сохранить</button>
+    </div>
+    <p id="latSaved"></p>
   </dialog>
 
   <dialog id="credits" aria-labelledby="creditsTitle">
