@@ -1,8 +1,8 @@
 // public/sw.js
-const VERSION = '54f45799102f';
+const VERSION = 'c085542bf047';
 const SHELL_CACHE = `pt-shell-${VERSION}`;
 const RUNTIME_CACHE = 'pt-runtime-v2';
-const PRECACHE = ["./apple-touch-icon.png","./assets/__vite-browser-external-DxsWTguY.js","./assets/glow-CIVWBrbB.js","./assets/handTracker.worker-C1i8Uj1O.js","./assets/index-DDMbLctp.js","./assets/index-DIV5KtLh.css","./assets/literata-cyrillic-ext-opsz-normal-C5tfwALZ.woff2","./assets/literata-cyrillic-opsz-normal-DgmypKXX.woff2","./assets/literata-greek-ext-opsz-normal-DGm64vGR.woff2","./assets/literata-greek-opsz-normal-DFglUmAd.woff2","./assets/literata-latin-ext-opsz-normal-STiTPs0F.woff2","./assets/literata-latin-opsz-normal-BHZsWIlc.woff2","./assets/literata-vietnamese-opsz-normal-Gqw5JQlq.woff2","./assets/rolldown-runtime-Dl_DZoUm.js","./assets/verovio-CtjD7TP8.js","./assets/verovio-module-hum-CQU6YiM7.js","./assets/verovio.worker-CrL-n7yk.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licenses.txt","./manifest.webmanifest","./pieces/catalog.json","./pieces/ode-to-joy/score.musicxml","./samples/salamander/A0.mp3","./samples/salamander/A1.mp3","./samples/salamander/A2.mp3","./samples/salamander/A3.mp3","./samples/salamander/A4.mp3","./samples/salamander/A5.mp3","./samples/salamander/A6.mp3","./samples/salamander/A7.mp3","./samples/salamander/C1.mp3","./samples/salamander/C2.mp3","./samples/salamander/C3.mp3","./samples/salamander/C4.mp3","./samples/salamander/C5.mp3","./samples/salamander/C6.mp3","./samples/salamander/C7.mp3","./samples/salamander/C8.mp3","./samples/salamander/Ds1.mp3","./samples/salamander/Ds2.mp3","./samples/salamander/Ds3.mp3","./samples/salamander/Ds4.mp3","./samples/salamander/Ds5.mp3","./samples/salamander/Ds6.mp3","./samples/salamander/Ds7.mp3","./samples/salamander/Fs1.mp3","./samples/salamander/Fs2.mp3","./samples/salamander/Fs3.mp3","./samples/salamander/Fs4.mp3","./samples/salamander/Fs5.mp3","./samples/salamander/Fs6.mp3","./samples/salamander/Fs7.mp3","./samples/studio/NOTICE.txt"];
+const PRECACHE = ["./apple-touch-icon.png","./assets/__vite-browser-external-DxsWTguY.js","./assets/glow-DjvTmlLV.js","./assets/handTracker.worker-C1i8Uj1O.js","./assets/index-DIV5KtLh.css","./assets/index-jhoD33_D.js","./assets/literata-cyrillic-ext-opsz-normal-C5tfwALZ.woff2","./assets/literata-cyrillic-opsz-normal-DgmypKXX.woff2","./assets/literata-greek-ext-opsz-normal-DGm64vGR.woff2","./assets/literata-greek-opsz-normal-DFglUmAd.woff2","./assets/literata-latin-ext-opsz-normal-STiTPs0F.woff2","./assets/literata-latin-opsz-normal-BHZsWIlc.woff2","./assets/literata-vietnamese-opsz-normal-Gqw5JQlq.woff2","./assets/rolldown-runtime-Dl_DZoUm.js","./assets/verovio-CtjD7TP8.js","./assets/verovio-module-hum-CQU6YiM7.js","./assets/verovio.worker-CrL-n7yk.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licenses.txt","./manifest.webmanifest","./pieces/catalog.json","./pieces/ode-to-joy/score.musicxml","./samples/salamander/A0.mp3","./samples/salamander/A1.mp3","./samples/salamander/A2.mp3","./samples/salamander/A3.mp3","./samples/salamander/A4.mp3","./samples/salamander/A5.mp3","./samples/salamander/A6.mp3","./samples/salamander/A7.mp3","./samples/salamander/C1.mp3","./samples/salamander/C2.mp3","./samples/salamander/C3.mp3","./samples/salamander/C4.mp3","./samples/salamander/C5.mp3","./samples/salamander/C6.mp3","./samples/salamander/C7.mp3","./samples/salamander/C8.mp3","./samples/salamander/Ds1.mp3","./samples/salamander/Ds2.mp3","./samples/salamander/Ds3.mp3","./samples/salamander/Ds4.mp3","./samples/salamander/Ds5.mp3","./samples/salamander/Ds6.mp3","./samples/salamander/Ds7.mp3","./samples/salamander/Fs1.mp3","./samples/salamander/Fs2.mp3","./samples/salamander/Fs3.mp3","./samples/salamander/Fs4.mp3","./samples/salamander/Fs5.mp3","./samples/salamander/Fs6.mp3","./samples/salamander/Fs7.mp3","./samples/studio/NOTICE.txt"];
 const VISION_ASSETS = ["./assets/vision_bundle-BasFhMzZ.mjs","./assets/vision_wasm_internal-B7HNKJ80.js","./assets/vision_wasm_internal-CXOyrHlk.wasm","./assets/vision_wasm_nosimd_internal-BXijPKV2.wasm","./assets/vision_wasm_nosimd_internal-D_wvub74.js"];
 const SCOPE = new URL(self.registration.scope).pathname;
 const INDEX = `${SCOPE}index.html`;
@@ -12,13 +12,20 @@ self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(SHELL_CACHE)
-      .then((cache) => cache.addAll(PRECACHE.map((url) => new Request(url, { cache: 'reload' })))),
+      .then((cache) => cache.addAll(PRECACHE.map((url) => new Request(url, { cache: 'reload' }))))
+      // Waiting for every tab to close kept people on an old release for days. An open page keeps its
+      // own files (see staleAsset) and decides by itself when to reload (src/update.ts).
+      .then(() => self.skipWaiting()),
   );
 });
 
-// Migrate the user's already visited scores before retiring the previous shell.
+const isStale = (key) => key !== SHELL_CACHE && /^pt-(assets|cache|shell)-/.test(key);
+
+// Migrate the user's already visited scores. The previous shell itself stays until tidy().
 // Never copy old HTML, scripts or off-origin responses into the current caches.
+// Returns the caches it could not read, so that they are not thrown away.
 async function updateCaches() {
+  const deferred = new Set();
   const keys = await caches.keys();
   const runtime = await caches.open(RUNTIME_CACHE);
   for (const key of keys) {
@@ -41,11 +48,9 @@ async function updateCaches() {
         }
       } catch (err) {
         console.warn('Score migration deferred', err.name, err.message);
-        continue;
+        deferred.add(key);
       }
     }
-    if (key.startsWith('pt-assets-') || key.startsWith('pt-cache-') || key.startsWith('pt-shell-'))
-      await caches.delete(key);
   }
   // Camera support is installed lazily. Discard binaries from any prior release.
   const exposed = new Set(VISION_ASSETS.map((url) => new URL(url, self.registration.scope).href));
@@ -58,6 +63,28 @@ async function updateCaches() {
     )
       await runtime.delete(req);
   }
+  return deferred;
+}
+
+// Earlier releases can go once the page that asks is the only one open.
+async function tidy() {
+  const pages = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+  if (pages.filter((page) => new URL(page.url).pathname.startsWith(SCOPE)).length > 1) return;
+  const deferred = await updateCaches();
+  for (const key of await caches.keys()) if (isStale(key) && !deferred.has(key)) await caches.delete(key);
+}
+
+self.addEventListener('message', (event) => {
+  if (event.data === 'pt:tidy') event.waitUntil(tidy());
+});
+
+// A page of the previous release may still load a file that the site no longer has.
+async function staleAsset(req) {
+  for (const key of (await caches.keys()).filter(isStale)) {
+    const found = await (await caches.open(key)).match(req);
+    if (found) return found;
+  }
+  return fetch(req);
 }
 
 self.addEventListener('activate', (event) => {
@@ -128,5 +155,8 @@ self.addEventListener('fetch', (event) => {
           return fetch(req).then((res) => storeInRuntime(req, res).then(() => res));
         }),
     );
+    return;
   }
+
+  if (path.startsWith(SCOPE + 'assets/')) event.respondWith(staleAsset(req));
 });
