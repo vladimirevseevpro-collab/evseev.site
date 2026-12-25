@@ -369,7 +369,8 @@
       "hands": 2,
       "score": "hall-of-the-mountain-king/score.musicxml",
       "licence": "CC0-1.0",
-      "style": "romantic"
+      "style": "romantic",
+      "film": "«Социальная сеть»"
     },
     {
       "slug": "chopin-waltz-op69-2",
@@ -549,7 +550,8 @@
       "hands": 2,
       "score": "the-entertainer/score.musicxml",
       "licence": "public-domain",
-      "style": "jazz"
+      "style": "jazz",
+      "film": "«Афера»"
     },
     {
       "slug": "la-pastorale",
@@ -589,7 +591,8 @@
       "hands": 2,
       "style": "impressionism",
       "score": "satie-gymnopedie-1/score.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Мой ужин с Андре»"
     },
     {
       "slug": "satie-gnossienne-1",
@@ -609,7 +612,8 @@
       "hands": 2,
       "style": "impressionism",
       "score": "debussy-clair-de-lune-opening/score.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Сумерки»"
     },
     {
       "slug": "neoclassical-river-prelude",
@@ -789,7 +793,8 @@
       "hands": 2,
       "style": "classical",
       "score": "lib/mt-canon-in-d.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Обыкновенные люди»"
     },
     {
       "slug": "mt-canon-in-d-3",
@@ -829,7 +834,8 @@
       "hands": 2,
       "style": "romantic",
       "score": "lib/mt-chopin-ballade-no-1-in-g-minor-op-23.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Пианист»"
     },
     {
       "slug": "mt-chopin-nocturne-op-9-no-1",
@@ -849,16 +855,6 @@
       "hands": 2,
       "style": "romantic",
       "score": "lib/mt-chopin-nocturne-op-9-no-2-e-flat-major.musicxml",
-      "licence": "public-domain"
-    },
-    {
-      "slug": "mt-chopin-spring-waltz",
-      "title": "Весенний вальс (Mariage d'Amour)",
-      "composer": "Сенневиль / Шопен",
-      "level": 3,
-      "hands": 2,
-      "style": "romantic",
-      "score": "lib/mt-chopin-spring-waltz.musicxml",
       "licence": "public-domain"
     },
     {
@@ -942,16 +938,6 @@
       "licence": "public-domain"
     },
     {
-      "slug": "mt-hungarian-sonata",
-      "title": "Венгерская соната (Hungarian Sonata)",
-      "composer": "Поль де Сенневиль",
-      "level": 3,
-      "hands": 2,
-      "style": "romantic",
-      "score": "lib/mt-hungarian-sonata.musicxml",
-      "licence": "public-domain"
-    },
-    {
       "slug": "mt-j-s-bach-air-on-the-g-string-piano-arrangement",
       "title": "Ария из Оркестровой сюиты № 3 ре мажор, BWV 1068",
       "composer": "Бах",
@@ -979,7 +965,8 @@
       "hands": 2,
       "style": "classical",
       "score": "lib/mt-lacrimosa-requiem.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Амадей»"
     },
     {
       "slug": "mt-liebestraum-no-3-in-a-major",
@@ -989,16 +976,6 @@
       "hands": 2,
       "style": "romantic",
       "score": "lib/mt-liebestraum-no-3-in-a-major.musicxml",
-      "licence": "public-domain"
-    },
-    {
-      "slug": "mt-mariage-damour",
-      "title": "Брак по любви (Mariage d'Amour)",
-      "composer": "Поль де Сенневиль",
-      "level": 3,
-      "hands": 2,
-      "style": "romantic",
-      "score": "lib/mt-mariage-damour.musicxml",
       "licence": "public-domain"
     },
     {
@@ -1019,7 +996,8 @@
       "hands": 2,
       "style": "romantic",
       "score": "lib/mt-nocturne-no-20-in-c-minor.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Пианист»"
     },
     {
       "slug": "mt-nocturne-in-e-flat-major-op-9-no-2-easy",
@@ -1079,7 +1057,8 @@
       "hands": 2,
       "style": "classical",
       "score": "lib/mt-sonate-no-14-moonlight-1st-movement.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Слон»"
     },
     {
       "slug": "mt-sonate-no-14-moonlight-3rd-movement",
@@ -1109,7 +1088,8 @@
       "hands": 2,
       "style": "romantic",
       "score": "lib/mt-swan-lake.musicxml",
-      "licence": "public-domain"
+      "licence": "public-domain",
+      "film": "«Чёрный лебедь»"
     },
     {
       "slug": "mt-wa-mozart-marche-turque-turkish-march-fingered",
@@ -10200,6 +10180,265 @@
       "style": "impressionism",
       "score": "lib/scriabin-scriabin-op74-no05.krn",
       "licence": "CC-BY-NC-SA-4.0 / Urtext"
+    },
+    {
+      "slug": "ly-blue-danube",
+      "title": "Голубой Дунай (главная тема)",
+      "composer": "Иоганн Штраус",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-blue-danube.musicxml",
+      "licence": "CC-BY-SA-4.0",
+      "film": "«Космическая одиссея 2001 года»"
+    },
+    {
+      "slug": "ly-traviata-brindisi",
+      "title": "Застольная из «Травиаты»",
+      "composer": "Верди",
+      "level": 3,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-traviata-brindisi.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«007: Спектр»"
+    },
+    {
+      "slug": "ly-carmen-prelude",
+      "title": "Кармен: увертюра",
+      "composer": "Бизе",
+      "level": 4,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-carmen-prelude.musicxml",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "slug": "ly-liberty-bell",
+      "title": "Колокол свободы (марш)",
+      "composer": "Суза",
+      "level": 4,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-liberty-bell.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«Летающий цирк Монти Пайтона»"
+    },
+    {
+      "slug": "ly-stars-and-stripes-forever",
+      "title": "Звёзды и полосы навсегда (марш)",
+      "composer": "Суза",
+      "level": 4,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-stars-and-stripes-forever.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-thunder-and-lightning-polka",
+      "title": "Гром и молния (полька)",
+      "composer": "Иоганн Штраус",
+      "level": 4,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-thunder-and-lightning-polka.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-st-louis-rag",
+      "title": "The St. Louis Rag",
+      "composer": "Том Тёрпин",
+      "level": 4,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/ly-st-louis-rag.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-goldberg-aria",
+      "title": "Ария из «Гольдберг-вариаций», BWV 988",
+      "composer": "Бах",
+      "level": 3,
+      "hands": 2,
+      "style": "classical",
+      "score": "lib/ly-goldberg-aria.musicxml",
+      "licence": "CC-BY-SA-4.0",
+      "film": "«Молчание ягнят»"
+    },
+    {
+      "slug": "ly-rachmaninoff-prelude-op3-no2",
+      "title": "Прелюдия до-диез минор, соч. 3 № 2",
+      "composer": "Рахманинов",
+      "level": 4,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-rachmaninoff-prelude-op3-no2.musicxml",
+      "licence": "CC-BY-SA-4.0",
+      "film": "«Блеск»"
+    },
+    {
+      "slug": "ly-rachmaninoff-prelude-op23-no5",
+      "title": "Прелюдия соль минор, соч. 23 № 5",
+      "composer": "Рахманинов",
+      "level": 4,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-rachmaninoff-prelude-op23-no5.musicxml",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "slug": "ly-schubert-impromptu-op90-no3",
+      "title": "Экспромт соль-бемоль мажор, соч. 90 № 3",
+      "composer": "Шуберт",
+      "level": 4,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-schubert-impromptu-op90-no3.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«Гаттака»"
+    },
+    {
+      "slug": "ly-schubert-moment-musical-3",
+      "title": "Музыкальный момент № 3 фа минор",
+      "composer": "Шуберт",
+      "level": 3,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-schubert-moment-musical-3.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-satie-gymnopedie-3",
+      "title": "Гимнопедия № 3 (Gymnopédie No. 3)",
+      "composer": "Эрик Сати",
+      "level": 2,
+      "hands": 2,
+      "style": "impressionism",
+      "score": "lib/ly-satie-gymnopedie-3.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-grieg-troldhaugen",
+      "title": "Свадебный день в Трольдхаугене",
+      "composer": "Григ",
+      "level": 4,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-grieg-troldhaugen.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-chopin-nocturne-op72-no1",
+      "title": "Ноктюрн ми минор, соч. 72 № 1",
+      "composer": "Шопен",
+      "level": 4,
+      "hands": 2,
+      "style": "romantic",
+      "score": "lib/ly-chopin-nocturne-op72-no1.musicxml",
+      "licence": "CC-BY-SA-4.0"
+    },
+    {
+      "slug": "ly-brahms-waltz-op39-no15",
+      "title": "Вальс ля-бемоль мажор, соч. 39 № 15",
+      "composer": "Брамс",
+      "level": 3,
+      "hands": 2,
+      "style": "tango-waltz",
+      "score": "lib/ly-brahms-waltz-op39-no15.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-korobeiniki",
+      "title": "Коробейники",
+      "composer": "Народная",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-korobeiniki.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«Тетрис»"
+    },
+    {
+      "slug": "ly-kalinka",
+      "title": "Калинка",
+      "composer": "Ларионов",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-kalinka.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-dark-eyes",
+      "title": "Очи чёрные",
+      "composer": "Герман",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-dark-eyes.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-plaisir-damour",
+      "title": "Plaisir d'amour (Радость любви)",
+      "composer": "Мартини",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-plaisir-damour.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-londonderry-air",
+      "title": "Londonderry Air (мелодия Danny Boy)",
+      "composer": "Народная",
+      "level": 3,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-londonderry-air.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-oh-susanna",
+      "title": "Oh! Susanna",
+      "composer": "Фостер",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-oh-susanna.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-santa-lucia",
+      "title": "Санта Лючия",
+      "composer": "Коттрау",
+      "level": 2,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-santa-lucia.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ly-can-can",
+      "title": "Канкан из «Орфея в аду»",
+      "composer": "Оффенбах",
+      "level": 3,
+      "hands": 2,
+      "style": "popular",
+      "score": "lib/ly-can-can.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«Мулен Руж!»"
+    },
+    {
+      "slug": "ly-beethoven-symphony7-allegretto",
+      "title": "Симфония № 7: II. Allegretto (начало)",
+      "composer": "Бетховен",
+      "level": 3,
+      "hands": 2,
+      "style": "classical",
+      "score": "lib/ly-beethoven-symphony7-allegretto.musicxml",
+      "licence": "CC0-1.0",
+      "film": "«Король говорит!»"
     }
   ]
 }

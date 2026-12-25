@@ -15,7 +15,7 @@ Selected original MP3 files for three velocity layers, key releases and pedal so
 Audio files are unchanged. See hashes.json for the archived SHA-256 digests.
 
 Партитуры
-В каталоге 905 партитур Humdrum **kern, 103 MusicXML и 12 MEI.
+В каталоге 905 партитур Humdrum **kern, 128 MusicXML и 12 MEI.
 У 12 файлов MEI сохранено историческое расширение .musicxml.
 ./pieces/catalog.json
 
@@ -28,6 +28,51 @@ https://github.com/humdrum-tools/bach-wtc
 https://github.com/humdrum-tools/inventions
 https://github.com/craigsapp/chopin-humdrum-nifc
 https://github.com/musetrainer/library
+
+Mutopia Project
+Ноты ниже набраны участниками Mutopia Project и переведены из LilyPond в MusicXML
+для Piano Trainer: часть оформления опущена, тремоло выписаны нотами, темп местами наш.
+Пьесы под CC-BY-SA-4.0 остаются под той же лицензией:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The Blue Danube — Johann Strauss II, набор Nikos Kouremenos, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/StraussJJ/O314/blue_danube
+Carmen: Prélude — Georges Bizet, набор Alex O'S, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BizetG/prelude
+Goldberg-Variationen: Aria — J. S. Bach, набор JD Erickson, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV988/bwv-988-aria
+Prelude Op. 3 No. 2 — Sergei Rachmaninoff, набор Petro Kostandy, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/RachmaninoffS/O3/rach-prelude-op3-no2
+Prelude Op. 23 No. 5 — Sergei Rachmaninoff, набор Joram Berger, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/RachmaninoffS/O23/rach-prelude23-05
+Nocturne Op. 72 No. 1 — Frédéric Chopin, набор Benjamin D. Esham, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/ChopinFF/O72/nocturne_in_e_minor
+La Traviata: Brindisi — Giuseppe Verdi, набор Alberto Corella, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/VerdiG/Traviata_02
+The Liberty Bell — John Philip Sousa, набор Benjamin Bloomfield, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/TheLibertyBell
+The Stars and Stripes Forever — John Philip Sousa, набор Benjamin Bloomfield, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/TheStarsAndStripesForever
+Impromptu Op. 90 No. 3 — Franz Schubert, набор Ph. Raynaud, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchubertF/D899/SchubertF-D899-3-Impromptu
+Gymnopédie No. 3 — Erik Satie, набор Evin Robertson, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SatieE/gymnopedie_3
+The St. Louis Rag — Tom Turpin, набор Stan Sanderson, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TurpinT/turpin
+Unter Donner und Blitz — Johann Strauss II, набор Stan Sanderson, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/StraussJJ/O324/blitz
+Wedding-day at Troldhaugen — Edvard Grieg, набор David Whipple, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/GriegE/O65/troldhaugen
+Waltz Op. 39 No. 15 — Johannes Brahms, набор Brian D. Rude, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O39/waltz-op39-15
+Moment musical No. 3 — Franz Schubert, набор Claude Chaudron, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchubertF/D780/MomentsNo3
+
+Обработки Piano Trainer, CC0-1.0
+Korobeiniki, Kalinka, Ochi chyornye, Plaisir d'amour, Londonderry Air, Oh! Susanna,
+Santa Lucia, Galop infernal (Offenbach) написаны по мелодиям из общественного достояния.
+Symphony No. 7, II (Beethoven) сведена из партий струнных, набор Stelios Samelis,
+Mutopia Project, общественное достояние.
 
 Библиотека предназначена для некоммерческих занятий. Метки лицензий в каталоге
 справочные. В некоторых файлах указаны дополнительные правообладатели и ограничения.
