@@ -399,7 +399,7 @@
       "level": 3,
       "hands": 2,
       "score": "bach-invention-13/score.musicxml",
-      "licence": "public-domain",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -409,7 +409,7 @@
       "level": 3,
       "hands": 2,
       "score": "bach-invention-14/score.musicxml",
-      "licence": "public-domain",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -419,7 +419,7 @@
       "level": 3,
       "hands": 2,
       "score": "bach-invention-2/score.musicxml",
-      "licence": "public-domain",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -429,7 +429,7 @@
       "level": 3,
       "hands": 2,
       "score": "bach-invention-4/score.musicxml",
-      "licence": "public-domain",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -439,7 +439,7 @@
       "level": 3,
       "hands": 2,
       "score": "bach-invention-8/score.musicxml",
-      "licence": "public-domain",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -499,7 +499,7 @@
       "level": 3,
       "hands": 2,
       "score": "prelude-in-c/score.musicxml",
-      "licence": "CC0-1.0",
+      "licence": "CC-BY-SA-4.0",
       "style": "classical"
     },
     {
@@ -1608,8 +1608,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven01.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven01/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven02",
@@ -1618,8 +1618,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven02.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven02/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven03",
@@ -1628,8 +1628,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven03.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven03/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven04",
@@ -1638,8 +1638,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven04.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven04/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven05",
@@ -1648,8 +1648,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven05.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven05/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven06",
@@ -1658,8 +1658,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven06.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven06/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven07",
@@ -1668,8 +1668,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven07.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven07/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven08",
@@ -1678,8 +1678,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven08.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven08/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven09",
@@ -1688,8 +1688,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven09.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven09/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven10",
@@ -1698,8 +1698,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven10.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven10/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven11",
@@ -1708,8 +1708,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven11.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven11/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven12",
@@ -1718,8 +1718,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven12.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven12/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven13",
@@ -1728,8 +1728,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven13.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven13/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven14",
@@ -1738,8 +1738,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven14.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven14/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-inven15",
@@ -1748,8 +1748,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/inventions-inven15.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "inventions-inven15/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "inventions-sinfo01",
@@ -1908,8 +1908,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f01.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f01/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f02",
@@ -1918,8 +1918,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f02.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f02/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f03",
@@ -1928,8 +1928,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f03.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f03/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f04",
@@ -1938,8 +1938,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f04.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f04/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f05",
@@ -1948,8 +1948,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f05.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f05/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f06",
@@ -1958,8 +1958,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f06.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f06/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f07",
@@ -1968,8 +1968,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f07.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f07/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f08",
@@ -1978,8 +1978,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f08.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f08/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f09",
@@ -1988,8 +1988,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f09.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f09/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f10",
@@ -1998,8 +1998,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f10.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f10/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f11",
@@ -2008,8 +2008,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f11.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f11/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f12",
@@ -2018,8 +2018,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f12.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f12/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f13",
@@ -2028,8 +2028,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f13.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f13/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f14",
@@ -2038,8 +2038,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f14.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f14/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f15",
@@ -2048,8 +2048,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f15.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f15/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f16",
@@ -2058,8 +2058,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f16.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f16/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f17",
@@ -2068,8 +2068,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f17.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f17/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f18",
@@ -2078,8 +2078,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f18.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f18/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f19",
@@ -2088,8 +2088,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f19.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f19/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f20",
@@ -2098,8 +2098,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f20.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f20/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f21",
@@ -2108,8 +2108,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f21.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f21/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f22",
@@ -2118,8 +2118,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f22.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f22/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f23",
@@ -2128,8 +2128,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f23.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f23/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1f24",
@@ -2138,8 +2138,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1f24.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1f24/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p01",
@@ -2148,8 +2148,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p01.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p01/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p02",
@@ -2158,8 +2158,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p02.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p02/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p03",
@@ -2168,8 +2168,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p03.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p03/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p04",
@@ -2178,8 +2178,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p04.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p04/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p05",
@@ -2188,8 +2188,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p05.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p05/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p06",
@@ -2198,8 +2198,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p06.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p06/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p07",
@@ -2208,8 +2208,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p07.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p07/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p08",
@@ -2218,8 +2218,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p08.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p08/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p09",
@@ -2228,8 +2228,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p09.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p09/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p10",
@@ -2238,8 +2238,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p10.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p10/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p11",
@@ -2248,8 +2248,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p11.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p11/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p12",
@@ -2258,8 +2258,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p12.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p12/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p13",
@@ -2268,8 +2268,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p13.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p13/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p14",
@@ -2278,8 +2278,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p14.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p14/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p15",
@@ -2288,8 +2288,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p15.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p15/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p16",
@@ -2298,8 +2298,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p16.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p16/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p17",
@@ -2308,8 +2308,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p17.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p17/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p18",
@@ -2318,8 +2318,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p18.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p18/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p19",
@@ -2328,8 +2328,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p19.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p19/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p20",
@@ -2338,8 +2338,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p20.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p20/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p21",
@@ -2348,8 +2348,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p21.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p21/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p22",
@@ -2358,8 +2358,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p22.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p22/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p23",
@@ -2368,8 +2368,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p23.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p23/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc1p24",
@@ -2378,8 +2378,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc1p24.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc1p24/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f01",
@@ -2388,8 +2388,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f01.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f01/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f02",
@@ -2398,8 +2398,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f02.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f02/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f03",
@@ -2408,8 +2408,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f03.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f03/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f04",
@@ -2418,8 +2418,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f04.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f04/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f05",
@@ -2428,8 +2428,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f05.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f05/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f06",
@@ -2438,8 +2438,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f06.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f06/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f07",
@@ -2448,8 +2448,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f07.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f07/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f08",
@@ -2458,8 +2458,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f08.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f08/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f09",
@@ -2468,8 +2468,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f09.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f09/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f10",
@@ -2478,8 +2478,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f10.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f10/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f11",
@@ -2488,8 +2488,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f11.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f11/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f12",
@@ -2498,8 +2498,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f12.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f12/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f13",
@@ -2508,8 +2508,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f13.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f13/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f14",
@@ -2518,8 +2518,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f14.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f14/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f15",
@@ -2528,8 +2528,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f15.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f15/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f16",
@@ -2538,8 +2538,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f16.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f16/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f17",
@@ -2548,8 +2548,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f17.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f17/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f18",
@@ -2558,8 +2558,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f18.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f18/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f19",
@@ -2568,8 +2568,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f19.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f19/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f20",
@@ -2578,8 +2578,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f20.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f20/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f21",
@@ -2588,8 +2588,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f21.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f21/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f22",
@@ -2598,8 +2598,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f22.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f22/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f23",
@@ -2608,8 +2608,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f23.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f23/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2f24",
@@ -2618,8 +2618,8 @@
       "level": 4,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2f24.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2f24/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p01",
@@ -2628,8 +2628,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p01.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p01/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p02",
@@ -2638,8 +2638,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p02.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p02/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p03",
@@ -2648,8 +2648,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p03.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p03/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p04",
@@ -2658,8 +2658,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p04.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p04/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p05",
@@ -2678,8 +2678,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p06.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p06/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p07",
@@ -2698,8 +2698,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p08.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p08/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p09",
@@ -2708,8 +2708,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p09.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p09/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p10",
@@ -2718,8 +2718,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p10.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p10/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p11",
@@ -2768,8 +2768,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p15.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p15/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p16",
@@ -2778,8 +2778,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p16.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p16/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p17",
@@ -2798,8 +2798,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p18.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p18/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p19",
@@ -2808,8 +2808,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p19.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p19/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p20",
@@ -2818,8 +2818,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p20.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p20/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p21",
@@ -2838,8 +2838,8 @@
       "level": 2,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p22.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p22/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p23",
@@ -2848,8 +2848,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p23.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p23/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "bach-wtc-wtc2p24",
@@ -2858,8 +2858,8 @@
       "level": 3,
       "hands": 2,
       "style": "classical",
-      "score": "lib/bach-wtc-wtc2p24.krn",
-      "licence": "CC-BY-NC-SA-4.0 / Urtext"
+      "score": "bach-wtc-wtc2p24/score.musicxml",
+      "licence": "CC-BY-SA-4.0"
     },
     {
       "slug": "hummel-prelude67-01",

@@ -15,8 +15,8 @@ Selected original MP3 files for three velocity layers, key releases and pedal so
 Audio files are unchanged. See hashes.json for the archived SHA-256 digests.
 
 Партитуры
-В каталоге 905 партитур Humdrum **kern, 128 MusicXML и 12 MEI.
-У 12 файлов MEI сохранено историческое расширение .musicxml.
+В каталоге 802 партитуры Humdrum **kern, 234 MusicXML и 6 MEI.
+У 6 файлов MEI сохранено историческое расширение .musicxml.
 ./pieces/catalog.json
 
 Источники и участники оцифровки
@@ -28,6 +28,16 @@ https://github.com/humdrum-tools/bach-wtc
 https://github.com/humdrum-tools/inventions
 https://github.com/craigsapp/chopin-humdrum-nifc
 https://github.com/musetrainer/library
+
+Knute Snortum
+«Хорошо темперированный клавир» (88 прелюдий и фуг из обоих томов) и
+двухголосные инвенции И. С. Баха набрал Knute Snortum, Copyright © 2023–2025, CC-BY-SA-4.0.
+Для Piano Trainer ноты переведены из LilyPond в MusicXML, опечатки исправлены по другим
+изданиям, темп поставлен наш. Изменённые файлы остаются под той же лицензией:
+https://creativecommons.org/licenses/by-sa/4.0/
+https://github.com/ksnortum/bach-well-tempered-1
+https://github.com/ksnortum/bach-well-tempered-2
+https://github.com/ksnortum/bach-15-two-part-inventions
 
 Mutopia Project
 Ноты ниже набраны участниками Mutopia Project и переведены из LilyPond в MusicXML
@@ -83,14 +93,12 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 Тренажёр обрабатывает партитуры в памяти, разворачивает повторы и восстанавливает высоты
 нот из Kern. В транскрипции NIFC 013-1a-KI, такт 107, уточнена высота си в партии
-левой руки. В прелюдии Баха BWV 873 уточнены форшлаги в тактах 17 и 50 и убран
-повторный бас фа-диез в такте 50. В сонате Бетховена № 28, II, выровнено окончание
+левой руки. В сонате Бетховена № 28, II, выровнено окончание
 голосов при последнем переходе к Fine. В сонате № 21, III, добавлено снятие педали
 в такте 113. В сонате Моцарта K. 333, III, пропущена одиночная команда педали
 в такте 44, отсутствующая в печатном источнике. Архивные файлы каталога не изменены.
 
 Издания для сверки
-https://github.com/ksnortum/bach-well-tempered-2/blob/main/includes/prelude-4-bwv-873-parts.ily
 https://github.com/craigsapp/beethoven-piano-sonatas
 https://github.com/craigsapp/mozart-piano-sonatas
 
