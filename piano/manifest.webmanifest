@@ -1,6 +1,6 @@
 {
-  "name": "Piano Trainer",
-  "short_name": "Piano",
+  "name": "Klavihand",
+  "short_name": "Klavihand",
   "description": "Концертный нотоплеер и тренажёр фортепиано с разбором по нотам, метрономом, ритм-режимом и записью.",
   "start_url": "./",
   "scope": "./",

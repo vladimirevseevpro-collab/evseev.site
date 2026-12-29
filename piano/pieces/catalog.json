@@ -11498,7 +11498,7 @@
     {
       "slug": "ar-midnight-train-boogie",
       "title": "Ночной поезд (буги-вуги)",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 3,
       "hands": 2,
       "style": "blues",
@@ -11509,7 +11509,7 @@
     {
       "slug": "ar-jukebox-saturday",
       "title": "Суббота у автомата (рок-н-ролл)",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 3,
       "hands": 2,
       "style": "blues",
@@ -11520,7 +11520,7 @@
     {
       "slug": "ar-blue-lantern",
       "title": "Синий фонарь (минорный блюз)",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 3,
       "hands": 2,
       "style": "blues",
@@ -11530,7 +11530,7 @@
     {
       "slug": "ar-lemonade-twist",
       "title": "Лимонадный твист",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 2,
       "hands": 2,
       "style": "blues",
@@ -11541,7 +11541,7 @@
     {
       "slug": "ar-last-dance-at-the-diner",
       "title": "Последний танец (баллада 50-х)",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 2,
       "hands": 2,
       "style": "popular",
@@ -11595,7 +11595,7 @@
     {
       "slug": "ar-umbrella-swing",
       "title": "Под одним зонтом (свинг)",
-      "composer": "Piano Trainer",
+      "composer": "Klavihand",
       "level": 3,
       "hands": 2,
       "style": "jazz",
