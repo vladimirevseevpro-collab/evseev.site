@@ -1,0 +1,1 @@
+async function e(e){for(let t=0;;t++)try{let t=await fetch(e);if(!t.ok)throw Error(e+`: `+t.status);await t.arrayBuffer();return}catch(e){if(t+1>=3)throw e;await new Promise(e=>setTimeout(e,400*2**t))}}async function t(t){let n=document.getElementById(`lazy-parts`)?.textContent;if(!n)return;let r=JSON.parse(n)[t]??[];await Promise.all(r.map(e))}export{t};
