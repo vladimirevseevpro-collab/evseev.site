@@ -1,4 +1,4 @@
-import{$ as e,C as t,D as n,G as r,O as i,Y as a,c as o,et as s,h as c,s as l,v as u,w as d}from"./three.module-BZ9Bo37E.js";import{a as f,t as p}from"./body-DtCJ2kJ7.js";var m={value:new e(0,-1e6)},h={value:new e(-1e6,-2e6)},g=`
+import{$ as e,C as t,D as n,G as r,O as i,Y as a,c as o,et as s,h as c,s as l,v as u,w as d}from"./three.module-BZ9Bo37E.js";import{a as f,t as p}from"./body-yqKM_ccA.js";var m={value:new e(0,-1e6)},h={value:new e(-1e6,-2e6)},g=`
 uniform vec2 xray;
 float seenThrough() { return xray.x * smoothstep(xray.y - 1.0, xray.y + 1.0, gl_FragCoord.x); }
 `,_=`${g}
