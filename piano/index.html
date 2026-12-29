@@ -13,52 +13,19 @@
   <link rel="manifest" href="./manifest.webmanifest" />
   <link rel="icon" type="image/svg+xml" href="./icon.svg" />
   <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-  <script type="module" crossorigin src="./assets/index-DkUcSQbR.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-7UOvstA3.css">
+  <script type="module" crossorigin src="./assets/index-C7MQ80BT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DgO1cn9S.css">
 </head>
 <body>
   <header class="bar">
     <button id="pieceBtn" class="title" aria-haspopup="dialog" aria-expanded="false" aria-controls="sheet">
-      <span class="library-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16m5-16v16m5-16v16m3-15 5 14"/></svg>Библиотека</span><span class="composer" id="composer"></span>
-      <span class="name"><span id="pieceName"></span>
-        <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5 6 7.5 9 4.5" /></svg>
-      </span>
+      <span class="library-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v16m5-16v16m5-16v16m3-15 5 14"/></svg><span class="sr">Библиотека</span></span>
+      <span class="name" id="pieceName"></span>
+      <span class="composer" id="composer"></span>
     </button>
-
-    <div class="seg" id="hands" role="radiogroup" aria-label="Руки" data-pos="1">
-      <button aria-checked="false" tabindex="-1" data-hands="left" role="radio">Левая</button>
-      <button aria-checked="true" data-hands="both" role="radio" class="on">Обе</button>
-      <button aria-checked="false" tabindex="-1" data-hands="right" role="radio">Правая</button>
-      <i class="seg-thumb" aria-hidden="true"></i>
-    </div>
-
-    <div class="tools">
-      <div class="stepper" aria-label="Темп">
-        <button id="slower" aria-label="Медленнее"><svg viewBox="0 0 16 16"><path d="M4 8h8" /></svg></button>
-        <button id="tempoVal" class="tempo-val" type="button" title="Сбросить темп на 100%" aria-label="Темп 100%, нажать для сброса">100%</button>
-        <button id="faster" aria-label="Быстрее"><svg viewBox="0 0 16 16"><path d="M4 8h8M8 4v8" /></svg></button>
-      </div>
-      <button id="loopBtn" aria-label="Петля A–B" class="demo-btn loop-btn" type="button" aria-pressed="false" title="Петля A–B + Лестница темпа (+5% за чистый проход)">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7h10l-2.5-2.5M15 13H5l2.5 2.5" /></svg>
-        <span>Петля A–B</span>
-      </button>
-      <button id="demo" class="demo-btn" type="button" aria-pressed="false" title="Слушать пьесу" aria-label="Слушать пьесу">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 11v-1a6 6 0 0 1 12 0v1" /><rect x="2.5" y="11" width="3" height="5" rx="1.5" /><rect x="14.5" y="11" width="3" height="5" rx="1.5" /></svg>
-        <svg class="stop-icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="4" width="12" height="12" rx="2.5"/><path class="pause-bars" d="M7 5v10M13 5v10"/></svg>
-        <span id="demoLabel">Слушать</span>
-      </button>
-      <button id="sound" class="icon" type="button" aria-label="Громкость" title="Громкость" aria-expanded="false" aria-controls="volume">
-        <svg class="i-sound-on" viewBox="0 0 20 20"><path d="M4 8h3l4-3.5v11L7 12H4z" /><path d="M13.8 7.5a3.5 3.5 0 0 1 0 5" /><path class="far" d="M15.8 5.5a6.3 6.3 0 0 1 0 9" /></svg>
-        <svg class="i-sound-off" viewBox="0 0 20 20"><path d="M4 8h3l4-3.5v11L7 12H4z" /><path d="M13.5 8l4 4M17.5 8l-4 4" /></svg>
-      </button>
-      <button id="restart" class="icon" aria-label="Сначала" title="Сначала">
-        <svg viewBox="0 0 20 20"><path d="M4.5 10a5.5 5.5 0 1 0 1.7-4" /><path d="M5.5 2.8v3.6h3.6" /></svg>
-      </button>
-      <button id="start" class="play" aria-label="Играть">
-        <svg class="i-play" viewBox="0 0 20 20"><path d="M7 4.8v10.4L15.2 10z" /></svg>
-        <svg class="i-pause" viewBox="0 0 20 20"><path d="M7 5v10M13 5v10" /></svg>
-      </button>
-    </div>
+    <button id="settingsBtn" class="round" type="button" aria-label="Вид, звук и пианино" title="Вид, звук и пианино" aria-expanded="false" aria-controls="settings">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 6h5.500m5 0H18M2 14h8.500m5 0H18"/><circle cx="10" cy="6" r="2.500"/><circle cx="13" cy="14" r="2.500"/></svg>
+    </button>
   </header>
 
   <div id="progress" role="slider" tabindex="0" aria-label="Позиция в пьесе" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
@@ -104,87 +71,22 @@
 
   <footer>
     <div class="meta">
-      <div class="meta-left">
-        <button id="metroToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Метроном (клавиша M)">
-          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M5 12.5h6L9.4 2H6.6z" /><path d="M8 9.5l3.2-5" /></svg>
-          <span>Метроном</span>
-        </button>
-        <button id="modeToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Режим: Ожидание (ждёт ноту) или Ритм (в темпе)">
-          <svg viewBox="0 0 16 14" aria-hidden="true"><circle cx="8" cy="7" r="5" /><path d="M8 4v3.2l2.2 1.3" /></svg>
-          <span>Ожидание</span>
-        </button>
-        <button id="viewToggle" class="kbd-toggle" type="button" title="Вид (клавиша V)" aria-haspopup="true" aria-expanded="false" aria-controls="view">
-          <svg viewBox="0 0 16 14" aria-hidden="true"><rect x="2" y="2" width="5" height="10" rx="1" /><rect x="9" y="2" width="5" height="10" rx="1" /></svg>
-          <span>Лента</span>
-        </button>
-        <div id="staffSize" role="group" aria-label="Размер нот">
-          <button id="staffSmaller" type="button" aria-label="Мельче" title="Мельче"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8" /></svg></button>
-          <span aria-hidden="true">Размер</span>
-          <button id="staffBigger" type="button" aria-label="Крупнее" title="Крупнее"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8M8 4v8" /></svg></button>
-        </div>
-        <button id="hintsToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Номера пальцев и подсказки в виде «Только ноты»" aria-label="Подсказки">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.6 10.600C4 9.400 3.400 8 3.400 6.400a4.600 4.600 0 0 1 9.200 0c0 1.600-.6 3-2.200 4.200v1.600H5.600zM6.200 14.400h3.600" /></svg>
-          <span>Подсказки</span>
-        </button>
-        <button id="handsToggle" class="kbd-toggle" type="button" aria-pressed="true" title="Показывать руки над клавиатурой">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 9.2V4.4a1 1 0 0 1 2 0V8V2.6a1 1 0 0 1 2 0V8V3.2a1 1 0 0 1 2 0V8.4V5a1 1 0 0 1 2 0v5c0 3-1.6 4.6-4.2 4.6-2 0-3-1-4-2.6L2.400 9.600a1 1 0 0 1 1.600-1z" /></svg>
-          <span>3D-руки</span>
-        </button>
-        <button id="footToggle" class="kbd-toggle" type="button" aria-pressed="true" title="Показывать ногу на педали">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.500v7.200c0 1.200.6 1.800 1.800 1.800h8.400c.9 0 1.300-.5 1.100-1.200-.3-1-1.300-1.500-2.700-1.900C9.500 7.900 8 7 7.600 5.400V2.500M3 11.500v2h3v-2" /></svg>
-          <span>3D-нога</span>
-        </button>
-        <button id="mannerBtn" class="kbd-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="manner">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 10.500c2.500-7 4.500-7 5.500-2.500s3 4 7.500-3.500" /></svg>
-          <span>Манера</span>
-        </button>
-        <button type="button" class="kbd-toggle" id="devicesToggle" aria-expanded="false" aria-controls="devices" aria-label="Ещё инструменты и устройства">
-          <svg viewBox="0 0 20 16" aria-hidden="true"><path d="M1 4h3m5 0h10M1 12h10m5 0h3"/><circle cx="6.5" cy="4" r="2.5"/><circle cx="13.5" cy="12" r="2.5"/></svg><span>Ещё</span>
-        </button>
-        <div id="devices" role="group" aria-label="Инструменты и устройства">
-        <button id="xrayToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Показывать кости и мышцы внутри рук">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.300 9.300 9.300 5.300M9.300 5.300a1.800 1.800 0 1 1 2.500-2.100 1.800 1.800 0 1 1-1.100 3.500zM5.300 9.300a1.800 1.800 0 1 0-1.100 3.500 1.800 1.800 0 1 0 2.500-2.100z" /></svg>
-          <span>Рентген</span>
-        </button>
-        <button id="midi" class="kbd-toggle midi" type="button" title="Подключение пианино по USB / MIDI (выбирается автоматически при подключении провода)">
-          <i></i><span>USB MIDI</span>
-        </button>
-        <button id="micToggle" class="kbd-toggle mic-toggle" type="button" aria-pressed="false" title="Слушать живое пианино через микрофон">
-          <svg viewBox="0 0 16 14" aria-hidden="true"><rect x="5.5" y="1" width="5" height="7.5" rx="2.5" /><path d="M3.2 6.2a4.8 4.8 0 0 0 9.6 0M8 11v2M5.5 13h5" /></svg>
-          <i class="mic-meter" aria-hidden="true"></i>
-          <span>Микрофон</span>
-        </button>
-        <button id="kbdToggle" class="kbd-toggle" type="button" aria-pressed="false" title="Играть с клавиатуры ПК (A–K, Z/X)">
-          <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="1" width="14" height="10" rx="2" /><path d="M4 4h1M7.5 4h1M11 4h1M4 7.5h8" /></svg>
-          <span>Клавиатура ПК</span>
-        </button>
-        <button id="pedalInd" class="kbd-toggle pedal-ind" type="button" aria-pressed="false" title="Правая педаль (сустейн)">
-          <svg viewBox="0 0 16 12" aria-hidden="true"><path d="M5 2h6l1.5 7.5a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5z" /><path d="M2 11h12" /></svg>
-          <span>Педаль</span>
-        </button>
-        <button id="zoomKeys" class="kbd-toggle" type="button" aria-pressed="false" title="Крупные клавиши для тренировки" aria-label="Крупные клавиши">
-          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5 18 18M5.5 8h5M8 5.5v5"/></svg><span>Крупные клавиши</span>
-        </button>
-        <button id="mixerBtn" type="button" class="kbd-toggle" aria-label="Настроить звук" aria-haspopup="dialog" aria-controls="mixer" title="Настроить звук">
-          <svg viewBox="0 0 20 18" aria-hidden="true"><path d="M4 2v3m0 4v7M10 2v8m0 4v2M16 2v1m0 4v9"/><circle cx="4" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="5" r="2"/></svg>
-          <span>Звук</span>
-        </button>
-        <button id="partsBtn" type="button" class="kbd-toggle" aria-haspopup="dialog" aria-controls="parts" title="Что играть: партии из MIDI" hidden>
-          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M2 3h8M2 7h12M2 11h6" /></svg>
-          <span>Партии</span>
-        </button>
-        <button id="latencyBtn" type="button" class="kbd-toggle" aria-haspopup="dialog" aria-controls="latency" title="Настроить задержку клавиш и микрофона">
-          <svg viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="5"/><path d="M8 5.5V8l1.8 1.2M6 1h4"/></svg>
-          <span>Задержка</span>
-        </button>
-        <button id="camToggle" class="kbd-toggle cam-toggle" type="button" aria-pressed="false" title="Камера для самопроверки. Видео остаётся на устройстве.">
-          <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="2" width="10" height="8" rx="1.8" /><path d="M11 4.8l4-2v6.4l-4-2z" /></svg>
-          <span>Камера</span>
-        </button>
-        </div>
+      <button id="tempoBtn" class="dock-btn" type="button" title="Темп, рука, метроном, повтор" aria-expanded="false" aria-controls="practice"><b>100%</b><small>темп</small></button>
+      <div class="transport">
+        <button type="button" id="restart" class="dock-btn" aria-label="Сначала" title="Сначала">
+        <svg viewBox="0 0 20 20"><path d="M4.5 10a5.5 5.5 0 1 0 1.7-4" /><path d="M5.5 2.8v3.6h3.6" /></svg>
+      </button>
+        <button id="demo" class="dock-btn" type="button" aria-pressed="false" title="Слушать пьесу" aria-label="Слушать пьесу">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 11v-1a6 6 0 0 1 12 0v1" /><rect x="2.5" y="11" width="3" height="5" rx="1.5" /><rect x="14.5" y="11" width="3" height="5" rx="1.5" /></svg>
+        <svg class="stop-icon" viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="4" width="12" height="12" rx="2.5"/><path class="pause-bars" d="M7 5v10M13 5v10"/></svg>
+        <span id="demoLabel">Слушать</span>
+      </button>
+        <button id="start" class="play" aria-label="Играть">
+        <svg class="i-play" viewBox="0 0 20 20"><path d="M7 4.8v10.4L15.2 10z" /></svg>
+        <svg class="i-pause" viewBox="0 0 20 20"><path d="M7 5v10M13 5v10" /></svg>
+      </button>
       </div>
-      <span id="streak"></span>
-      <span id="stat"></span>
+      <div class="place"><span id="streak"></span><span id="stat"></span></div>
     </div>
     <div id="deck">
     <div id="keys" role="toolbar" aria-label="Фортепиано. Стрелки влево и вправо выбирают ноту, вверх и вниз меняют октаву. Пробел или Enter играют ноту."></div>
@@ -235,23 +137,137 @@
       </div>
       <div id="libBody" class="lib-body" role="region" aria-label="Пьесы"></div>
       <div class="lib-settings">
-        <button id="fingToggle" class="pill" type="button" aria-pressed="true">Аппликатура</button>
         <button id="saveFingers" class="pill" type="button" title="Скачать открытые ноты (MusicXML или Kern) с номером пальца у каждой ноты" hidden>Скачать с пальцами</button>
-        <button id="fxToggle" class="pill" type="button" aria-pressed="true">Эффекты</button>
         <button id="licBtn" class="pill" type="button">Лицензии</button>
       </div>
     </aside>
   </div>
 
-  <div id="volume" class="popover" role="group" aria-label="Громкость" hidden>
-    <button id="mute" class="icon" type="button" aria-pressed="false">
+  <!-- How the piece is practised: at the tempo button. -->
+  <div id="practice" class="popover panel" role="group" aria-label="Темп и занятие" hidden>
+    <div class="tempo">
+      <button id="slower" class="round" type="button" aria-label="Медленнее"><svg viewBox="0 0 16 16"><path d="M3 8h10" /></svg></button>
+      <button id="tempoVal" type="button" title="Сбросить темп на 100%" aria-label="Темп 100%, нажать для сброса">100%</button>
+      <button id="faster" class="round" type="button" aria-label="Быстрее"><svg viewBox="0 0 16 16"><path d="M3 8h10M8 3v10" /></svg></button>
+      <input id="tempoRange" type="range" min="30" max="150" step="5" value="100" aria-label="Темп" />
+    </div>
+    <div class="seg" id="hands" role="radiogroup" aria-label="Руки" data-pos="1">
+      <button aria-checked="false" tabindex="-1" data-hands="left" role="radio">Левая</button>
+      <button aria-checked="true" data-hands="both" role="radio" class="on">Обе</button>
+      <button aria-checked="false" tabindex="-1" data-hands="right" role="radio">Правая</button>
+      <i class="seg-thumb" aria-hidden="true"></i>
+    </div>
+    <div class="group">
+        <button id="modeToggle" class="opt" type="button" aria-pressed="false" title="Режим: Ожидание (ждёт ноту) или Ритм (в темпе)">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><circle cx="8" cy="7" r="5" /><path d="M8 4v3.2l2.2 1.3" /></svg>
+          <span>Играть в темпе</span>
+          <small>Ноты ждут вас</small>
+          </button>
+        <button id="metroToggle" class="opt" type="button" aria-pressed="false" title="Метроном (клавиша M)">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M5 12.5h6L9.4 2H6.6z" /><path d="M8 9.5l3.2-5" /></svg>
+          <span>Метроном</span>
+          </button>
+        <button id="loopBtn" class="opt" type="button" aria-pressed="false" title="Петля A–B + Лестница темпа (+5% за чистый проход)">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7h10l-2.5-2.5M15 13H5l2.5 2.5" /></svg>
+          <span>Петля A–B</span>
+          <small>2 или 4 такта, темп растёт</small>
+          </button>
+    </div>
+  </div>
+
+  <!-- What the screen shows, how it sounds, which piano is listened to. -->
+  <div id="settings" class="popover panel" role="group" aria-label="Вид, звук и пианино" hidden>
+    <header>
+      <h2>Настройки</h2>
+      <button id="settingsClose" class="round" type="button" aria-label="Закрыть настройки"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" /></svg></button>
+    </header>
+    <div id="view" role="radiogroup" aria-label="Вид"></div>
+    <div class="group">
+        <div id="staffSize" role="group" aria-label="Размер нот">
+          <button id="staffSmaller" type="button" aria-label="Мельче" title="Мельче"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8" /></svg></button>
+          <span aria-hidden="true">Размер</span>
+          <button id="staffBigger" type="button" aria-label="Крупнее" title="Крупнее"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 8h8M8 4v8" /></svg></button>
+        </div>
+        <button id="hintsToggle" class="opt" type="button" aria-pressed="false" title="Номера пальцев и подсказки в виде «Только ноты»" aria-label="Подсказки">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.6 10.600C4 9.400 3.400 8 3.400 6.400a4.600 4.600 0 0 1 9.200 0c0 1.600-.6 3-2.200 4.200v1.600H5.600zM6.200 14.400h3.600" /></svg>
+          <span>Подсказки</span>
+          </button>
+        <button id="handsToggle" class="opt" type="button" aria-pressed="true" title="Показывать руки над клавиатурой">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.2 9.2V4.4a1 1 0 0 1 2 0V8V2.6a1 1 0 0 1 2 0V8V3.2a1 1 0 0 1 2 0V8.4V5a1 1 0 0 1 2 0v5c0 3-1.6 4.6-4.2 4.6-2 0-3-1-4-2.6L2.400 9.600a1 1 0 0 1 1.600-1z" /></svg>
+          <span>3D-руки</span>
+          </button>
+        <button id="xrayToggle" class="opt" type="button" aria-pressed="false" title="Показывать кости и мышцы внутри рук">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5.300 9.300 9.300 5.300M9.300 5.300a1.800 1.800 0 1 1 2.500-2.100 1.800 1.800 0 1 1-1.100 3.500zM5.300 9.300a1.800 1.800 0 1 0-1.100 3.500 1.800 1.800 0 1 0 2.500-2.100z" /></svg>
+          <span>Рентген</span>
+          </button>
+        <button id="footToggle" class="opt" type="button" aria-pressed="true" title="Показывать ногу на педали">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.500v7.200c0 1.200.6 1.800 1.800 1.800h8.400c.9 0 1.300-.5 1.100-1.200-.3-1-1.300-1.500-2.700-1.900C9.500 7.900 8 7 7.600 5.400V2.500M3 11.500v2h3v-2" /></svg>
+          <span>3D-нога</span>
+          </button>
+        <button id="fingToggle" class="opt" type="button" aria-pressed="true">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5.500 9.500 4v12M7 16h5"/></svg>
+          <span>Номера пальцев</span>
+          </button>
+        <button id="zoomKeys" class="opt" type="button" aria-pressed="false" title="Крупные клавиши для тренировки" aria-label="Крупные клавиши">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M12.5 12.5 18 18M5.5 8h5M8 5.5v5"/></svg><span>Крупные клавиши</span>
+          </button>
+        <button id="fxToggle" class="opt" type="button" aria-pressed="true">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.500Q10.800 9.200 17.500 10 10.800 10.800 10 17.500 9.200 10.800 2.500 10 9.200 9.200 10 2.500Z"/></svg>
+          <span>Эффекты</span>
+          </button>
+    </div>
+    <h3>Звук</h3>
+    <div class="group">
+        <div id="volume" role="group" aria-label="Громкость">
+          <button id="mute" class="opt-icon" type="button" aria-pressed="false">
       <svg class="i-sound-on" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8h3l4-3.5v11L7 12H4z" /><path d="M13.8 7.5a3.5 3.5 0 0 1 0 5M15.8 5.5a6.3 6.3 0 0 1 0 9" /></svg>
       <svg class="i-sound-off" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 8h3l4-3.5v11L7 12H4z" /><path d="M13.5 8l4 4M17.5 8l-4 4" /></svg>
     </button>
-    <input id="volumeRange" type="range" min="0" max="100" step="1" aria-label="Громкость" />
-    <output for="volumeRange"></output>
+          <input id="volumeRange" type="range" min="0" max="100" step="1" aria-label="Громкость" />
+          <output for="volumeRange"></output>
+        </div>
+        <button id="mannerBtn" class="opt" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="manner">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1.5 10.500c2.500-7 4.500-7 5.500-2.500s3 4 7.500-3.500" /></svg>
+          <span>Манера игры</span>
+          <output> </output>
+          </button>
+        <button id="mixerBtn" type="button" class="opt" aria-haspopup="dialog" aria-controls="mixer" title="Настроить звук">
+          <svg viewBox="0 0 20 18" aria-hidden="true"><path d="M4 2v3m0 4v7M10 2v8m0 4v2M16 2v1m0 4v9"/><circle cx="4" cy="7" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="16" cy="5" r="2"/></svg>
+          <span>Рояль, метроном, эхо</span>
+          </button>
+    </div>
+    <h3>Пианино</h3>
+    <div class="group">
+        <button id="midi" class="opt midi" type="button" title="Подключение пианино по USB / MIDI (выбирается автоматически при подключении провода)">
+          <i></i><span>USB MIDI</span>
+          </button>
+        <button id="micToggle" class="opt" type="button" aria-pressed="false" title="Слушать живое пианино через микрофон">
+          <svg viewBox="0 0 16 14" aria-hidden="true"><rect x="5.5" y="1" width="5" height="7.5" rx="2.5" /><path d="M3.2 6.2a4.8 4.8 0 0 0 9.6 0M8 11v2M5.5 13h5" /></svg>
+          <i class="mic-meter" aria-hidden="true"></i>
+          <span>Микрофон</span>
+          </button>
+        <button id="latencyBtn" type="button" class="opt" aria-haspopup="dialog" aria-controls="latency" title="Настроить задержку клавиш и микрофона">
+          <svg viewBox="0 0 16 14" aria-hidden="true" fill="none" stroke="currentColor"><circle cx="8" cy="8" r="5"/><path d="M8 5.5V8l1.8 1.2M6 1h4"/></svg>
+          <span>Задержка</span>
+          </button>
+        <button id="partsBtn" type="button" class="opt" aria-haspopup="dialog" aria-controls="parts" title="Что играть: партии из MIDI" hidden>
+          <svg viewBox="0 0 16 14" aria-hidden="true"><path d="M2 3h8M2 7h12M2 11h6" /></svg>
+          <span>Партии</span>
+          </button>
+        <button id="pedalInd" class="opt pedal-ind" type="button" aria-pressed="false" title="Правая педаль (сустейн)">
+          <svg viewBox="0 0 16 12" aria-hidden="true"><path d="M5 2h6l1.5 7.5a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5z" /><path d="M2 11h12" /></svg>
+          <span>Педаль</span>
+          </button>
+        <button id="kbdToggle" class="opt" type="button" aria-pressed="false" title="Играть с клавиатуры ПК (A–K, Z/X)">
+          <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="1" width="14" height="10" rx="2" /><path d="M4 4h1M7.5 4h1M11 4h1M4 7.5h8" /></svg>
+          <span>Клавиатура ПК</span>
+          </button>
+        <button id="camToggle" class="opt" type="button" aria-pressed="false" title="Камера для самопроверки. Видео остаётся на устройстве.">
+          <svg viewBox="0 0 16 12" aria-hidden="true"><rect x="1" y="2" width="10" height="8" rx="1.8" /><path d="M11 4.8l4-2v6.4l-4-2z" /></svg>
+          <span>Камера</span>
+          </button>
+    </div>
   </div>
-  <div id="view" class="popover choice" role="radiogroup" aria-label="Вид" hidden></div>
   <div id="manner" class="popover choice" role="radiogroup" aria-label="Манера игры" hidden></div>
   <dialog id="mixer" aria-labelledby="mixTitle">
     <header>
@@ -349,6 +365,6 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <script type="application/json" id="lazy-parts">{"hands":["./assets/body-D_wKXcPO.js","./assets/view-CM0HLsuJ.js","./assets/three.module-anM6859T.js","./assets/surface-Bsrqmu2g.js"],"foot":["./assets/view-BLVl3BhH.js","./assets/three.module-anM6859T.js","./assets/surface-Bsrqmu2g.js"],"glow":["./assets/glow-l_ghfaw6.js","./assets/three.module-anM6859T.js"]}</script>
+  <script type="application/json" id="lazy-parts">{"hands":["./assets/body-DEDs2ZKZ.js","./assets/view-Cmbe-Tb1.js","./assets/three.module-anM6859T.js","./assets/surface-C3czPvBr.js"],"foot":["./assets/view-DumO-RnN.js","./assets/three.module-anM6859T.js","./assets/surface-C3czPvBr.js"],"glow":["./assets/glow-B_jkoIub.js","./assets/three.module-anM6859T.js"]}</script>
 </body>
 </html>
