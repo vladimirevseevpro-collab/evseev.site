@@ -9,6 +9,9 @@
 !!!NIFC-shelfmark: PL-Wbfc 963/n
 !!!OMD: Prestissimo.
 **kern	**kern	**dynam	**kern	**text	**dynam
+*>[A,B,B,C]	*>[A,B,B,C]	*>[A,B,B,C]	*>[A,B,B,C]	*>[A,B,B,C]	*>[A,B,B,C]
+*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]
+*>A	*>A	*>A	*>A	*>A	*>A
 *part2	*part2	*part2	*part1	*	*part1
 *I"PIANO.	*	*	*I"CANTO.	*	*
 *staff3	*staff2	*	*staff1	*	*
@@ -16,6 +19,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*	*k[b-e-a-]	*	*
 *c:	*c:	*	*c:	*	*
 *M2/4	*M2/4	*	*M2/4	*	*
+*MM168	*MM168	*MM168	*MM168	*MM168	*MM168
 *	*	*	*	*	*
 =1	=1	=1	=1	=1	=1
 !	!	!LO:DY:rj	!	!	!
@@ -101,10 +105,12 @@
 !LO:TX:t=𝄋	!	!	!	!	!
 !	!LO:TX:a:t=𝄋	!	!	!	!
 =9||	=9||	=9||	=9||	=9||	=9||
+*>B	*>B	*>B	*>B	*>B	*>B
 *	*	*	*	*^	*
 *	*	*	*	*	*^	*
 *	*	*	*	*	*	*^	*
 !!!OMD: Agitato vivo [quarter] = 108.
+*MM108	*MM108	*MM108	*MM108	*MM108	*MM108	*MM108	*MM108	*MM108
 8CCL	8e-L	.	8e-	Wiatr	Czy	Gdzie-	O	.
 !	!	!LO:DY:b=2	!	!	!	!	!	!
 16CCJk	8a-J 8A-^	sf	8e-	za-	nie	-żeś,	pu-	.
@@ -197,6 +203,7 @@
 8An 8F#X	4DD	.	.	.	.	.	.	.	.
 [8DJ	.	.	.	.	.	.	.	.	.
 =22	=22	=22	=22	=22	=22	=22	=22	=22	=22
+*MM168	*MM168	*MM168	*MM168	*MM168	*MM168	*MM168	*MM168	*MM168	*MM168
 !	!	!LO:TX:a:B:t=tempo Io prestiss.	!	!	!	!	!	!	!
 [2Bn [2G 2D_	16GGLL	[2d	.	4d	.	.	.	.	.
 .	16FF#X	.	.	.	.	.	.	.	.
@@ -305,7 +312,9 @@
 !LO:TX:t=𝄋	!	!	!	!	!
 !	!LO:TX:a:t=𝄋	!	!	!	!
 ==32|!	==32|!	==32|!	==32|!	==32|!	==32|!
+*>C	*>C	*>C	*>C	*>C	*>C
 !!!OMD: Agitato vivo.
+*MM108	*MM108	*MM108	*MM108	*MM108	*MM108
 8CCL	8e-L	.	8e-	Gdy	.
 !	!	!LO:DY:b=2	!	!	!
 16CCJk	8a-J 8A-^	sf	8e-	u-	.

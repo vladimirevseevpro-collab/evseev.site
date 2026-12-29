@@ -399,8 +399,10 @@
 .	16cc#	.
 .	16ddJJ	.
 !	!LO:TX:b:i:t=m.s.	!
+*	*lh	*
 8rff>	16a#LL<	.
 .	16bJJ	.
+*	*Xlh	*
 8r	16e#LL	.
 .	16f#JJ	.
 =26	=26	=26
@@ -436,8 +438,10 @@
 .	16ff#	.
 .	16cc#	.
 .	16ddJJ	.
+*	*lh	*
 8r>ff	16a#LL<	.
 .	16bJJ	.
+*	*Xlh	*
 8r	16e#LL	.
 .	16f#JJ	.
 =28	=28	=28
@@ -999,8 +1003,10 @@
 .	16f#	.
 .	16gJJ	.
 !	!LO:TX:b:i:t=m.s.	!
+*	*lh	*
 8r>ff	16d#LL<	.
 .	16eJJ	.
+*	*Xlh	*
 8r	16A#LL	.
 .	16BJJ	.
 =62	=62	=62
@@ -1035,8 +1041,10 @@
 .	16b	.
 .	16f#	.
 .	16gJJ	.
+*	*lh	*
 8r>ff	16d#LL<	.
 .	16eJJ	.
+*	*Xlh	*
 8r	16A#LL	.
 .	16BJJ	.
 =64	=64	=64

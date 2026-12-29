@@ -93,10 +93,10 @@
 12BB- 12B-	.	.
 .	8d-J 8dd-	.
 12FFJ 12F	.	.
-12EEnL 12E-	8raa	8rc
-12EE 12E-	.	.
+12EEnL 12En	8raa	8rc
+12EE 12En	.	.
 .	8c 8cc	8a-
-12EEJ 12E-	.	.
+12EEJ 12En	.	.
 =10	=10	=10
 12FFL 12F	8e-L 8ee-	4a-
 12BB- 12B-	.	.
@@ -195,7 +195,7 @@
 [8GG-X [8G-X	.	.
 .	12A-J 12a-	.
 =21	=21	=21
-8GG-] 8G	12A-L 12a-	4rc
+8GG-]	12A-L 12a-	4rc
 .	12B-- 12b--	.
 4FF-X 4F-X	.	.
 .	12B-XJ 12b-X	.

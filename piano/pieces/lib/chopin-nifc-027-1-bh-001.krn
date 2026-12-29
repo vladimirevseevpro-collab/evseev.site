@@ -16,8 +16,8 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *c#:	*c#:	*
 *M4/4	*M4/4	*
+*MM84	*MM84	*MM84
 *met(c)	*met(c)	*
-*MM84	*MM84	*
 =1-	=1-	=1-
 !LO:TX:b:t=P:problem:"6" w sekstoli na dole	!	!
 *ped	*	*
@@ -520,6 +520,7 @@
 !!LO:PB:g=original
 ==29||	==29||	==29||
 *M3/4	*M3/4	*
+*MM162	*MM162	*MM162
 *	*	*
 !	!LO:TX:B:a:t=P: Piú Mosso [half dotted] 54.:problem	!
 *	*^	*
@@ -1155,7 +1156,7 @@
 *	*v	*v	*
 *cue	*	*
 !LO:TX:b:i:t=con forza.	!	!
-(4B# 4BB;	2.ryy	<
+(4B# 4BB#;	2.ryy	<
 4c# N4C#	.	.
 4c## 4C##N	.	[
 4.e 4.E	2yy	>
@@ -1163,7 +1164,7 @@
 *Xtuplet	*	*
 *rscale:2	*	*
 20cn# 20Cn#L	2.ryy	.
-20B# 20BB	.	.
+20B# 20BB#	.	.
 20A 20AA	.	.
 20G# 20GG#	.	.
 20F## 20FF##	.	.
@@ -1192,6 +1193,7 @@
 !!LO:PB:g=original
 =||84	=||84	=||84
 *M4/4	*M4/4	*
+*MM84	*MM84	*MM84
 *met(c)	*met(c)	*
 *ped	*	*
 *Xtuplet	*	*
@@ -1253,7 +1255,7 @@
 *Xped	*	*
 12CC#J	.	.
 *ped	*	*
-12AAL	)2ff#(	.
+12AAL	[)2ff#(	.
 12C#	.	.
 12A	.	.
 12C#	.	.
@@ -1263,7 +1265,7 @@
 !!LO:LB:g=original
 =88	=88	=88
 *ped	*	*
-12AAL	4ff#	.
+12AAL	4ff#]	.
 12Dn	.	.
 12A	.	.
 12D	8.eenyL	.
@@ -1476,6 +1478,7 @@
 12CC#J	.	.
 =99	=99	=99
 *ped	*	*
+*MM50	*MM50	*MM50
 !	!LO:TX:a:B:t=ADAGIO.	!
 12FF#L	2a#X 2g#X 2c#	.
 12C#	.	.

@@ -8,7 +8,7 @@
 *staff2	*staff1	*staff1/2
 *Icemba	*Icemba	*
 *I"L.52 (K.165)	*I"L.52 (K.165)	*
-*>[A,A1,A,A2,B,B2,B,B2]	*>[A,A1,A,A2,B,B2,B,B2]	*>[A,A1,A,A2,B,B2,B,B2]
+*>[A,A1,A,A2,B,B1,B,B2]	*>[A,A1,A,A2,B,B1,B,B2]	*>[A,A1,A,A2,B,B1,B,B2]
 *>norep[A,A2,B,B2]	*>norep[A,A2,B,B2]	*>norep[A,A2,B,B2]
 *>A	*>A	*>A
 *clefF4	*clefG2	*

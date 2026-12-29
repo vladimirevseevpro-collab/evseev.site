@@ -16,6 +16,7 @@
 *k[f#c#g#d#a#]	*k[f#c#g#d#a#]	*
 *B:	*B:	*
 *M4/4	*M4/4	*
+*MM63	*MM63	*MM63
 *	*I"Largo.	*
 *met(c)	*met(c)	*
 =1	=1	=1
@@ -755,7 +756,7 @@ N(>12GG#\L	2ryy	.
 *Xped	*	*	*	*
 .	.	.	12g#\J	.
 !	!	!	!LO:N:vis=3	!
-2E/) 2AA/	.	2b	12b\L	.
+2E/) 2AA/	.	2cc#	12cc#\L	.
 !	!LO:N:vis=6.	!	!	!
 .	6g#/	.	12g#\	.
 .	.	.	12f#\	]
@@ -995,9 +996,9 @@ N(>12GG#L	2rddyy	.
 !!LO:PB:g=original
 =61	=61	=61	=61	=61
 !	!	!LO:N:vis=3	!	!
-1D# N(<1DD#]	2b/	12b\L	6ryy	.
+1D# N(<1DD#	2b/	12b\L	6ryy	.
 .	.	12g#\	.	.
-.	.	12f#]	6f#/	.
+.	.	12f#	6f#/	.
 .	.	12c#\	.	.
 .	.	12B\	4B/	.
 .	.	12f#\J	.	.
@@ -1027,7 +1028,7 @@ N(>12GG#L	2rddyy	.
 !	!	!	!LO:N:vis=6	!
 .	12B/	.	6B\	.
 .	.	8ryy	.	.
-.	12f#/J	.	.	.
+.	12g#/J	.	.	.
 =63	=63	=63	=63	=63
 !	!LO:N:vis=3	!	!	!
 2C#/] 2CC#/]	12a/L	2a/	6ryy	.
@@ -1109,7 +1110,7 @@ N(>12GG#L	2rddyy	.
 .	.	12F##<X	12F##<\	.
 .	.	12D#<	6D#<\	.
 .	.	12A#<J	.	.
-*v	*v	*	*	*
+*	*v	*v	*	*
 *	*v	*v	*
 =68	=68	=68
 2DD# 2GGG#)	12d#L	>
@@ -1489,7 +1490,7 @@ N(>12FFL	2ryy	.
 4GG#\	4d#) 4B#X< 4F#<	.
 4rD	(>/4b#X	.
 4rD	4B#X	.
-N(>4A## 4E#X\ 4GG#\	4c##Xt	.
+N(>4A##t 4E#X\ 4GG#\	4c##Xt	.
 .	8qqB##X/L	.
 .	8qqc##/J	.
 =94	=94	=94
@@ -1497,7 +1498,7 @@ N(>4A## 4E#X\ 4GG#\	4c##Xt	.
 4rBB	(>4g#	.
 4rBB	4G#</	.
 !	!LO:TX:t=P:trill directly above the note:problem	!
-[<4C##X\ 4GG#\	4A#<T>/ 4E#X</	.
+[<4C##X\ 4GG#\	4B<T>/ 4E#X</	.
 !	!LO:TX:t=P:incorrect display:problem	!
 .	16qqG##<X/LL	.
 .	16qqA#</JJ	.
@@ -1534,7 +1535,7 @@ N(>4A## 4E#X\ 4GG#\	4c##Xt	.
 *	*v	*v	*v	*
 =98	=98	=98
 *ped	*	*
-2FFF#)	2ccc)# 2ee 2a	]
+2FFF#)	2ccc)# 2ee 2a#	]
 *Xped	*	*
 2rD	4r	<
 *ped	*	*
@@ -1634,7 +1635,7 @@ N(>4A## 4E#X\ 4GG#\	4c##Xt	.
 .	60cc#	.
 *Xped	*	*
 .	60dd#	.
-(>12FF#J	60ee#y	.
+(>12FF#J	60eey	.
 .	60ff#	.
 .	60aa#	.
 .	60gg#	.
@@ -1738,14 +1739,14 @@ N(>4A## 4E#X\ 4GG#\	4c##Xt	.
 4EE#X\	4g#) 4c# 4B 4G#<	.
 4rD	(>4gg#	.
 4rD	4g#/	.
-(>4F# 4E	4a#t 4f# 4c#	.
+(>4F# 4E	4a#t 4f#T 4c#	.
 .	16qqg#/LL	.
 .	16qqa#/JJ	.
 =110	=110	=110
 4F# 4D#	4b 4f# 4B)	.
 4B 4G# 4C#)	(>4ee\	.
 4rD	4e	.
-4D#\ 4C#\	4f##Xt 4d# 4A#<	.
+4D#\ 4C#\	4f##Xt 4d#t 4A#<	.
 .	16qqe#X/LL	.
 .	16qqf##/JJ	.
 !!LO:LB:g=original

@@ -15,6 +15,7 @@
 *k[b-e-a-d-]	*	*k[b-e-a-d-]	*	*
 *A-:	*	*A-:	*	*
 *M3/4	*	*M3/4	*	*
+*MM66	*MM66	*MM66	*MM66	*MM66
 =1	=1	=1	=1	=1
 *^	*	*	*	*
 !	!LO:TX:B:a:t=PIANO.	!	!	!	!
@@ -299,6 +300,7 @@
 16BB#yJ	.	.	.	.
 =21	=21	=21	=21	=21
 *^	*	*	*	*
+*MM84	*MM84	*MM84	*MM84	*MM84	*MM84
 4ryy	4GG#X\	.	4d#X 4B#X 4F#X	.	.
 2En	2CC#X	.	4c#X/	.	.
 !	!	!	!LO:TX:a:B:t=a tempo giusto.	!	!
@@ -1589,7 +1591,7 @@ N(<4BB)\	[<4A	.	(>16B<LL	4rFyy	.	>
 .	.	.	.	16a-Jk 16c-X	.	.
 12e-L 12E-\	4rgyy	.	8.b-L) 8.g 8.B-	4rEyy	.	.
 12d- 12D-	.	.	.	.	.	.
-12c-J 12C	.	.	.	.	.	.
+12c-J 12C-	.	.	.	.	.	.
 .	.	.	(>16ee-Jk 16a- 16e-	.	.	.
 *v	*v	*	*	*	*	*
 =107	=107	=107	=107	=107	=107
@@ -2212,6 +2214,7 @@ N(<4BB)\	[<4A	.	(>16B<LL	4rFyy	.	>
 *Xped	*	*	*	*
 =148||	=148||	=148||	=148||	=148||
 *k[f#c#g#d#a#]	*	*k[f#c#g#d#a#]	*	*
+*MM56	*MM56	*MM56	*MM56	*MM56
 !	!	!LO:TX:a:iB:t=più lento	!	!
 *ped	*	*	*	*
 (<4BB\ 4FF#\ 4BBB\	.	4f# 4d# 4B< 4F#<	.	pp <
@@ -3116,6 +3119,7 @@ N[>2.B 2.F#	(<8BBBL	.	4e	.	.	fz
 =226	=226	=226	=226	=226
 *^	*	*	*	*
 *	*	*	*Xtuplet	*	*
+*MM76	*MM76	*MM76	*MM76	*MM76	*MM76
 !	!	!	!LO:TX:a:t=a tempo primo	!	!
 4ryy	8.D-\L 8.DD-\)	.	(>24Bn<LL 24F<	.	<
 .	.	.	24A-<	.	.

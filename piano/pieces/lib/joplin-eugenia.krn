@@ -12,7 +12,7 @@
 *clefF4	*clefG2	*
 *k[b-e-]	*k[b-e-]	*
 *M2/4	*M2/4	*
-*MM90	*MM90	*
+*MM72	*MM72	*MM72
 =1-	=1-	=1-
 16FLL	16fLL	.
 16B-	16b-	.
@@ -547,7 +547,7 @@
 16A-LL AA-	16b-LL]	16dLL]	.
 16B- BB-	16dd	16b-J	.
 16A- AA-	16ff	8ddJ	.
-16FJJ FF	16aaJJ	.	.
+16FJJ FF	16aa-JJ	.	.
 *	*v	*v	*
 !!LO:LB:g=original
 =55!|:	=55!|:	=55!|:
@@ -818,8 +818,8 @@
 16BB-JJ	16B-JJ	.
 =85	=85	=85
 8GL	8gL	.
-[8GJ	8gJ	.
-16GLL<]	16gLL	.
+[8GJ	[8gJ	.
+16GLL<]	16gLL]	.
 16F	16f	.
 16C	16g en	.
 16FFJJ	16anJJ e-	.

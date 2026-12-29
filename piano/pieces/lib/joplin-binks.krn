@@ -13,8 +13,8 @@
 *clefF4	*clefG2	*
 *k[b-e-]	*k[b-e-]	*
 *M3/4	*M3/4	*
+*MM144	*MM144	*MM144
 *kcancel	*kcancel	*
-*MM132	*MM132	*MM132
 =1-	=1-	=1-
 (8BB-L	(8B-L	mp
 8D	8d	.
@@ -1005,6 +1005,7 @@
 4r	4r	.
 4r	4r	.
 =142	=142	=142
+*MM80	*MM80	*MM80
 !	!LO:TX:c:i:t=adagio	!
 2.EE- EEE-	2.b- g- e- B-	.
 =143	=143	=143

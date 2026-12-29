@@ -17,6 +17,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *A-:	*A-:	*
 *M3/4	*M3/4	*
+*MM88	*MM88	*MM88
 =1	=1	=1
 *ped	*	*
 !	!LO:TX:a:t=P:"Maestoso." nie wyświetla się:problem	!
@@ -25,7 +26,7 @@
 *Xped	*	*
 8r	8r	.
 !	!	!LO:DY:rj
-(<16C#XLL	(>16An<LL 16E-<	p <
+(<16C#XLL	(>16An<LL 16En<	p <
 !	!LO:TX:a:t=P:crescendo wznosi się nad górnym łukiem:problem	!
 16DnJJ	16B-<JJ 16F<	.
 16D#XLL	16Bn<LL 16F#X<	.
@@ -77,7 +78,7 @@
 16EnLL	16cn<LL 16G<	.
 16E#X	16c#X< 16G#X<	.
 16F#y	16dn< 16An<	.
-16GnJJ	16e-X<JJ 16Bn<	.
+16GnJJ	16e-X<JJ 16B-<	.
 =6	=6	=6
 8A-'>\)	8f-X'> 8c-X'>)	[
 8r	8r	.
@@ -120,7 +121,7 @@
 (<16F#XLL	(>16dn<LL 16An<	p <
 16GJJ	16e-<JJ 16B-<	.
 16G#XLL	16enLL 16Bn	.
-16A-	16f 16c	.
+16An	16f 16c	.
 16B-X	16g 16d-X	.
 16BnJJ	16g#XJJ 16dn	[[
 !!LO:LB:g=original
@@ -437,7 +438,7 @@
 *Xped	*	*
 .	.	.
 *ped	*	*
-8G-XL: 8BB-: 8EE-:	(<16.b-LL 16.g 16.B-	.
+8G-XL: 8BB-: 8EE-:	(<16.b-LL 16.g- 16.B-	.
 *Xped	*	*
 .	32ccJJk 32c	.
 *ped	*	*
@@ -678,7 +679,7 @@
 16e-JJ)	.	32reee	.
 *	*	*X8va	*
 !	!	!LO:TX:a:i:t=loco	!
-.	.	(>32ee-JJk 32e-	[
+.	.	(>32eee-JJk 32ee-	[
 *clefF4	*	*	*
 *ped	*	*	*
 !LO:N:vis=4	!	!	!
@@ -755,7 +756,7 @@
 .	16ddd-JJ 16dd-	.
 !LO:S:s=1:note:problem:note-level slur	!	!
 8a-) 8e- 8A-	8ccc 8aa-X 8cc)	[
-(<16bnLL 16a- 16dn 6Bn	(>16fffLL 16aa- 16ff	>
+(<16bnLL 16a- 16dn 16Bn	(>16fffLL 16aa- 16ff	>
 32rg	32raa	.
 32ccJJk 32a- 32e- 32c	32eee-JJk 32aa- 32ee-	.
 8cc 8a- 8e- 8c)	8eee-) 8aa- 8ee-	]
@@ -829,7 +830,7 @@
 =47	=47	=47
 *	*8va	*
 *ped	*	*
-8b->'>)	8bbb-'>)	.
+8bb->'>)	8bbb-'>)	.
 .	(<8qcccc/	.
 !LO:TX:t=P:mixed beam:problem	!	!
 8EE-'</L 8EEE-'</	(>16bbb-LL 16ggg 16ddd-)	.
@@ -839,10 +840,10 @@
 .	.	.
 *clefG2	*	*
 (>\8ee- 8cc\ 8g\ 8e-\	(>8cccc 8ggg 8ccc	.
-8ff\ 8cc\ 8f\	8aaa 8ccc 8aa-	.
+8ff\ 8cc\ 8f\	8aaa- 8ccc 8aa-	.
 *	*X8va	*
 !	!LO:TX:a:i:t=loco	!
-8cc\J 8a-\ 8c\	8eee-J 8aa 8ee-	.
+8cc\J 8a-\ 8c\	8eee-J 8aa- 8ee-	.
 =48	=48	=48
 8dd-'> 8a-'> 8d-'>)\	8fff'>) 8aa-'> 8ff'>	.
 *clefF4	*	*
@@ -926,7 +927,7 @@
 32G	32g	.
 32BnJJJ	32bnJJJ	.
 32c>LLL	32ccLLL/	.
-32e->	32een	.
+32en>	32een	.
 32g>	32gg	.
 32b>JJJ	32bbnJJJ	.
 *clefG2	*	*
@@ -1200,7 +1201,7 @@
 *Xped	*	*
 .	.	.
 *ped	*	*
-8an: 8e-: 8F:	8ccc: 8ff: 8ee-: 8cc:	.
+8an: 8e-: 8c: 8F:	8ccc: 8ff: 8ee-: 8cc:	.
 *Xped	*	*
 .	.	.
 *ped	*	*
@@ -1368,7 +1369,7 @@
 8EE-L 8EEE-	(>16aanLL 16ee- 16an	.
 .	16bb- 16b-	.
 *clefG2	*	*
-(<8gJ 8e- 8d- 8B-	16ccc 16cc	.
+(<8gJ 8e- 8d- 8B-	16ccc 16gg 16cc	.
 *Xped	*	*
 .	.	.
 .	16ddd-JJ 16dd-	.
@@ -1453,7 +1454,7 @@
 =79	=79	=79
 *	*8va	*
 *ped	*	*
-8b->'>	8bbb-'>	.
+8bb->'>	8bbb-'>	.
 .	(<8qcccc/	.
 !LO:TX:t=P:mixed beam:problem	!	!
 8EE-'</L 8EEE-'</	(>16bbb-LL 16ggg 16ddd-)	.
@@ -1682,7 +1683,7 @@
 16ELL 16EE	16cc#LL 16g# 16c#)	.	.
 16D# 16DD#	(>16dd# 16g# 16d#	.	.
 16C# 16CC#	16ee 16g# 16e	.	.
-16BBJJ 16BBB	16ff#JJ 16a 16f#	.	.
+16BBJJ 16BBB	16ff#JJ 16b 16f#	.	.
 !	!LO:TX:a:t=P:note position:problem	!	!
 16ELL 16EE	4gg# 4ee 4g#)	8.bL	.
 16D# 16DD#	.	.	.
@@ -2233,7 +2234,7 @@
 *Xped	*	*
 8d 8D	16an	.
 .	16b-JJ	.
-8B- 8G	16gLL	.
+8B- 8G	16gMLL	.
 .	16f#X	.
 8dJ 8D	16g	.
 .	16aJJ	.
@@ -2372,7 +2373,7 @@
 *Xped	*	*
 .	16dd-JJ	.
 8d- 8B-	16b-M>LL	.
-.	16a-	.
+.	16an	.
 8fJ 8F)	16b-	.
 .	16dd-JJ	.
 =143	=143	=143
@@ -2409,7 +2410,7 @@
 !LO:TX:t=P:mixed beam:problem	!	!
 8DD-'<L/	16b-XLL	fz
 .	16a-X	.
-8c\J 8D-\	16g	.
+8c\J 8C\	16g	.
 *Xped	*	*
 .	16fnJJ	.
 =145	=145	=145
@@ -2444,7 +2445,7 @@
 !LO:TX:t=P:mixed beam:problem	!	!
 8DD-L/	16b-XLL	fz
 .	16a-	.
-8c\J 8D-\	16g	.
+8c\J 8C\	16g	.
 *Xped	*	*
 .	16fnJJ	.
 =147	=147	=147
@@ -2587,7 +2588,7 @@
 *ped	*	*
 !	!	!LO:DY:rj
 8AA-'< 8AAA-'<	(>8.fffL 8.ddd- 8.ff	f
-(>8e-L 8E-	.	.
+(>8e-L 8c 8E-	.	.
 .	16eee-Jk 16ccc 16ee-	.
 *Xped	*	*
 8a-J) 8c 8A-	8eee- 8ccc 8ee-)	.
@@ -2796,7 +2797,7 @@
 8C^>\L 8CC\	(>16gLL	.
 .	16ggm>	.
 *Xped	*	*
-8e-J 8cn 8B-	16ff 16f	.
+8enJ 8cn 8B-	16ff 16f	.
 .	16ggJJ 16g)	.
 *ped	*	*
 !LO:TX:t=P:mixed beam:problem	!	!
@@ -2822,7 +2823,7 @@
 8cc'< 8a-'< 8e-'< 8c'<)	8eee-'> 8aa-'> 8ee-'>)	]
 .	8qeee-/ 8qee-	.
 *ped	*	*
-8an: 8e-: 8c: 8Any:	(>16.ddd-XLL 16.aan 16.dd-X	.
+8an: 8e-: 8c: 8F:	(>16.ddd-XLL 16.aan 16.dd-X	.
 *Xped	*	*
 .	32cccJJk 32cc	.
 *clefF4	*	*
@@ -2894,7 +2895,7 @@
 =169	=169	=169
 *	*8va	*
 *ped	*	*
-8b->'>)	8bbb-'>)	.
+8bb->'>)	8bbb-'>)	.
 .	(<8qcccc/	[
 !LO:TX:t=P:mixed beam:problem	!	!
 8EE-/L 8EEE-/	(>16bbb-LL) 16ggg 16ddd-	.
@@ -2910,10 +2911,10 @@
 8cc\J 8a-\ 8c\	8eee-^<J 8aa- 8ee-	.
 =170	=170	=170
 8dd-L 8a- 8d-	8fff^<L 8aa- 8ff	.
-8cc 8a- 8c	8eee-^< 8ee-	.
+8cc 8a- 8c	8eee-^< 8aa- 8ee-	.
 8a- 8e- 8A-	8ccc^< 8ee- 8cc	.
 *clefF4	*	*
-8f 8F	8aa-^< 8cc 8a-	.
+8f 8c 8F	8aa-^< 8cc 8a-	.
 8d- 8A- 8D-	8ff^< 8a- 8f	.
 8d-J 8B- 8E-	8ee-^<J 8g 8e-	.
 !!LO:LB:g=original

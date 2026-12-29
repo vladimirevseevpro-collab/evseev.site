@@ -235,7 +235,7 @@
 =12	=12	=12	=12	=12	=12
 (<16CCLL	.	(2aa-\ [>2ee-\ [>2cc\ 2a-\	.	.	>
 !	!	!	!	!LO:HP:b=2	!
-16FF	.	.	.	<	.
+16GG	.	.	.	<	.
 16C	.	.	.	.	.
 16DJJ	.	.	.	[	.
 !	!	!	!	!LO:HP:b=2	!
@@ -437,7 +437,7 @@
 *	*	*	*	*	*below
 !!LO:LB:g=original
 =22	=22	=22	=22	=22	=22
-(<16CCLL	.	(>2aa-\ [2ee-\ 2cc\ 2a-\	.	]	.
+(<16CCLL	.	(>2aa-\ [2ee-\ [2cc\ 2a-\	.	]	.
 !	!	!	!	!LO:HP:b=2	!
 16GG	.	.	.	<	.
 16C	.	.	.	.	.
@@ -447,7 +447,7 @@
 16D	.	.	.	.	.
 16C	.	.	.	.	<
 16GGJJ)	.	.	.	]	.
-(<16CCLL	.	8gg 8ee-] 8cc 8g)	.	.	[
+(<16CCLL	.	8gg 8ee-] 8cc] 8g)	.	.	[
 !	!	!	!	!LO:HP:b=2	!
 16GG	.	.	.	<	.
 16C	.	16r	.	.	<
@@ -592,7 +592,7 @@
 16C##X	5	.	.	.
 16D#JJ	.	.	.	.
 16G#LL	.	8.dd#XL 8.bn 8.g#X 8.d#X	.	<
-16B-	1	.	.	.
+16Bn	1	.	.	.
 16F##X	.	.	.	.
 16G#JJ)	1	16ee#XJk 16e#X	.	[
 !!LO:LB:g=original
@@ -604,16 +604,16 @@
 (>16A#XLL	.	.	.	.
 16d#	1	.	.	.
 16C##X	5	.	.	.
-16DJJ	.	.	.	.
+16D#JJ	.	.	.	.
 16F#\LL	.	.	.	.
 16A#	1	.	.	.
 16GG##X	.	.	.	.
 16AA#XJJ	.	.	.	.
 *	*	*	*	*above
-16D\LL	.	8.ff#L 8.f#	.	<
+16D#\LL	.	8.ff#L 8.f#	.	<
 16F#	1	.	.	.
 16EE#X	.	.	.	.
-16FFJJ)	1	16gg#XJk 16g#X	.	[
+16FF#JJ)	1	16gg#XJk 16g#X	.	[
 *	*	*	*	*below
 =31	=31	=31	=31	=31
 8FFF#X	5	2.aan 2.ff#X 2.cc#X 2.an	.	.
@@ -624,13 +624,13 @@
 16GG#X	5	.	.	.
 16AAJJ	.	.	.	.
 16C#LL	.	.	.	.
-16F	1	.	.	.
+16F#	1	.	.	.
 16BB#X\	5	.	.	.
 16C#JJ	.	.	.	.
-16FLL	.	8.cc#L 8.a 8.f 8.c	.	<
-16A-	1	.	.	.
+16F#LL	.	8.cc#L 8.a 8.f# 8.c#	.	<
+16An	1	.	.	.
 16E#X\	.	.	.	.
-16FJJ)	1	16dd#XJk 16d#X	.	[
+16F#JJ)	1	16dd#XJk 16d#X	.	[
 !!LO:LB:g=original
 =32	=32	=32	=32	=32
 16CC#X	5	2.een 2.cc#X 2.g#X 2.en	.	.
@@ -644,7 +644,7 @@
 16ELL	.	.	.	.
 16G#	.	.	.	.
 16FF##X	.	.	.	.
-16GGJJ	.	.	.	.
+16GG#JJ	.	.	.	.
 !	!	!LO:N:vis=8..	!	!
 16C#LL	.	8.ee/L 8.e/	.	<
 16E	1	.	.	.
@@ -750,7 +750,7 @@
 16d->	.	.	.	.
 16A-JJ	4	.	.	.
 16F\LL	1	.	.	.
-16D	2	.	.	.
+16D-	2	.	.	.
 16AA-	.	.	.	.
 16FFJJ	.	.	.	.
 16DD-XLL	2	4aa-/ 4ff/] 4a-/)	.	]
@@ -892,7 +892,7 @@
 16BnLL	.	16bnLL	.	.
 16G	.	16g	.	.
 16A-	.	16a-	.	.
-16GJJ	.	16fJJ	.	.
+16GJJ	.	16gJJ	.	.
 16FLL	.	16fLL	.	.
 16D	.	16d	.	.
 16E-	.	16e-	.	.
@@ -1081,22 +1081,22 @@
 =55	=55	=55	=55	=55
 *	*^	*	*	*
 (>16BBBnLL	.	5	8ddd'>: 8aa'>: 8dd'>: 8an'>:)	.	.
-16BB-	.	1	.	.	.
+16BBn	.	1	.	.	.
 16D	.	4	8r	.	.
 16GJJ	.	2	.	.	.
 16dLL	1	.	4gg^> 4dd^> 4g^>	.	.
 16G	.	.	.	.	.
 16D	.	.	.	.	.
-16BB-JJ)	.	.	.	.	.
+16BBnJJ)	.	.	.	.	.
 (<16BBB-XLL	5	.	12r	.	.
 16BB-X	1	.	.	.	.
 .	.	.	12ggL 12dd-X 12g	.	.
 16D-X	.	.	.	.	.
 .	.	.	12ggJ 12dd- 12g	.	.
 16GJJ	.	.	.	.	.
-16dLL	.	.	(>12ggL 12dd- 12g	.	.
+16d-LL	.	.	(>12ggL 12dd- 12g	.	.
 16G	.	.	.	.	.
-.	.	.	12aa 12dd- 12a	.	.
+.	.	.	12aa- 12dd- 12a-	.	.
 16D-	.	.	.	.	.
 .	.	.	24r	.	.
 16BB-JJ)	.	.	.	.	.
@@ -1332,7 +1332,7 @@
 16Gn	4	.	.	.	.	.
 16B-JJ	3	.	.	.	[	.
 !	!	!	!	!	!LO:HP:b=2	!
-16dLL	.	2	.	.	>	.
+16d-LL	.	2	.	.	>	.
 16c	.	1	.	.	.	.
 16B-	.	.	.	.	.	.
 16A-JJ	.	.	.	.	.	.
@@ -1560,7 +1560,7 @@
 =77	=77	=77	=77	=77
 *	*	*^	*	*
 !	!	!LO:TX:a:B:t=Sotto voce	!	!	!
-8CC	.	1cc	8c	.	.
+8CC	.	[1cc	8c	.	.
 (>16d-XLL	.	.	8rc	.	.
 16cJJ	.	.	.	.	.
 16B-LL	.	.	4rc	.	.
@@ -1569,7 +1569,7 @@
 16GJJ	.	.	.	.	.
 16EnLL	.	.	2rcc	.	.
 16C\	.	.	.	.	.
-16D	.	.	.	.	.
+16D-	.	.	.	.	.
 16CJJ	.	.	.	.	.
 16BB-LL	.	.	.	.	.
 16GG	.	.	.	.	.
@@ -1579,7 +1579,7 @@
 =78	=78	=78	=78	=78	=78
 !	!	!	!	!	!LO:DY:b=2
 !	!	!LO:TX:t=P:koniec łuku, który nie ma początku:problem	!	!	!LO:DY:rj
-16FFLL	.	(2cc	1a- 1f	.	pp<
+16FFLL	.	(2cc]	1a- 1f	.	pp<
 16CC	.	.	.	.	.
 16FF	.	.	.	.	.
 16CCJJ	.	.	.	.	.
@@ -1645,7 +1645,7 @@
 16aa-LL	.	16aaa-LL	.	ff
 16ggJJ	.	16gggJJ	.	.
 !	!	!LO:TX:B:t=ed appassionnato	!	!
-16ee-LL	.	16eee-LL	.	.
+16eenLL	.	16eeenLL	.	.
 16cc	.	16ccc	.	.
 16dd-X	.	16ddd-X	.	.
 16ccJJ	.	16cccJJ	.	.
@@ -1655,16 +1655,16 @@
 16g	.	16gg	.	.
 16a-	.	16aa-	.	.
 16gJJ	.	16ggJJ	.	.
-16e-LL	.	16ee-LL	.	.
+16enLL	.	16eenLL	.	.
 16c	.	16cc	.	.
-16d	.	16dd-	.	.
+16d-	.	16dd-	.	.
 16cJJ	.	16ccJJ	.	.
 *clefF4	*	*	*	*
 =82	=82	=82	=82	=82
 16B-LL	.	16b-LL	.	.
 16G	.	16g	.	.
 16A-	.	16a-	.	.
-16GJJ	.	16fJJ	.	.
+16GJJ	.	16gJJ	.	.
 16EnLL	.	16enLL	.	.
 16C\	.	16c	.	.
 16D-X	.	16d-X	.	.
@@ -1675,7 +1675,7 @@
 16GGJJ	.	16G<JJ	.	.
 16EEnLL	.	16E<LL	.	.
 16CC\	.	16C<	.	.
-16DD	.	16D<	.	.
+16DD-	.	16D-<	.	.
 16CCJJ	.	16C<JJ	.	.
 =83	=83	=83	=83	=83
 !LO:TX:b:t=P:con 8va zapisane jako 8 pod 2FF i 2FF:problem	!	!	!	!

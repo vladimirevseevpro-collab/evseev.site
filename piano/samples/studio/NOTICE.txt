@@ -7,5 +7,8 @@ MP3 source and naming from the @tonejs/piano sample library
 https://tambien.github.io/Piano/audio/
 https://github.com/Tonejs/Piano
 
-Selected original MP3 files for three velocity layers, key releases and pedal sounds.
-Audio files are unchanged. See hashes.json for the archived SHA-256 digests.
+Selected MP3 files for five velocity layers, key releases and pedal sounds.
+Layers v3, v8, v15, releases and pedals are the unchanged MP3 files of that library.
+Layers v5 and v11 were converted for this app from the FLAC originals (MP3, 44.1 kHz, LAME V3), nothing else changed:
+https://github.com/sfzinstruments/SalamanderGrandPiano
+See hashes.json for the archived SHA-256 digests.

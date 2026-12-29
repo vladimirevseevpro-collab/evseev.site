@@ -15,9 +15,9 @@
 *	*	*I"[half] = 69	*	*
 *k[]	*	*k[]	*	*
 *M4/4	*	*M4/4	*	*
+*MM69	*MM69	*MM69	*MM69	*MM69
 *a:	*	*a:	*	*
 *met(c)	*	*met(c)	*	*
-*MM138	*	*MM138	*	*
 =1	=1	=1	=1	=1
 1r	.	(<4e	.	p
 .	.	8.eL	.	.
@@ -50,48 +50,49 @@
 *	*	*Xtuplet	*	*	*
 !	!	!	!	!LO:DY:vg=1	!
 *	*	*ped	*	*	*
-4AAA'<)	.	(>24fffLL	5	f	fz
+*MM138	*MM138	*MM138	*MM138	*MM138	*MM138
+4AAA'<)	.	(>24ffffLL	5	f	fz
 !	!	!LO:TX:b:i:t=risoluto.	!	!	!
-.	.	24ccc	.	.	.
-.	.	24eee	4	.	.
-.	.	24aa	1	.	.
-.	.	24ddd#X	3	.	.
-.	.	24cccJJ	.	.	.
-(>8.eL 8.c 8.A	.	24dddnLL	5	.	.
-.	.	24aa	.	.	.
-.	.	24ccc#X	4	.	.
-.	.	24aa	2	.	.
-.	.	24cccn	5	.	.
+.	.	24cccc	.	.	.
+.	.	24eeee	4	.	.
+.	.	24aaa	1	.	.
+.	.	24dddd#X	3	.	.
+.	.	24ccccJJ	.	.	.
+(>8.eL 8.c 8.A	.	24ddddnLL	5	.	.
+.	.	24aaa	.	.	.
+.	.	24cccc#X	4	.	.
+.	.	24aaa	2	.	.
+.	.	24ccccn	5	.	.
 16eJk 16c 16A	.	.	.	.	.
-.	.	24eeJJ	1	.	.
-4e 4c 4A	.	24bbLL	5	.	.
-.	.	24ee	2	.	.
-.	.	24bb-X	4	.	.
-.	.	24cc	1	.	.
-.	.	24aa	5	.	.
+.	.	24eeeJJ	1	.	.
+4e 4c 4A	.	24bbbLL	5	.	.
+.	.	24eee	2	.	.
+.	.	24bbb-X	4	.	.
+.	.	24ccc	1	.	.
+.	.	24aaa	5	.	.
 *	*	*Xped	*	*	*
 .	.	.	.	.	.
-.	.	24eeJJ	2	.	.
-4f 4c 4A	.	24gg#XLL	4	.	.
-.	.	24cc	1	.	.
-.	.	24ggn	5	.	.
-.	.	24cc	2	.	.
-.	.	24ff#X	4	.	.
-.	.	24aJJ	.	.	.
+.	.	24eeeJJ	2	.	.
+4f 4c 4A	.	24ggg#XLL	4	.	.
+.	.	24ccc	1	.	.
+.	.	24gggn	5	.	.
+.	.	24ccc	2	.	.
+.	.	24fff#X	4	.	.
+.	.	24aaJJ	.	.	.
 *	*	*	*	*v	*v
 =6	=6	=6	=6	=6
-4e 4c 4A	.	24ffnLL	.	.
-.	.	24cc	.	.
-.	.	24ee	.	.
-.	.	24a	.	.
-.	.	24dd#X	.	.
-.	.	24ccJJ	.	.
-4c 4A 4E	.	24ddnLL<	.	.
-.	.	24a	.	.
-.	.	24cc#X	.	.
-.	.	24a	.	.
-.	.	24ccn	.	.
-.	.	24eJJ	.	.
+4e 4c 4A	.	24fffnLL	.	.
+.	.	24ccc	.	.
+.	.	24eee	.	.
+.	.	24aa	.	.
+.	.	24ddd#X	.	.
+.	.	24cccJJ	.	.
+4c 4A 4E	.	24dddnLL<	.	.
+.	.	24aa	.	.
+.	.	24ccc#X	.	.
+.	.	24aa	.	.
+.	.	24cccn	.	.
+.	.	24eeJJ	.	.
 !	!	!LO:TX:a:t=Loco	!	!
 2e 2c 2A)	.	24bbLL	.	.
 .	.	24ee	.	.
@@ -155,7 +156,7 @@
 .	.	.	24A<	.	.	.
 .	.	.	24E<JJ	.	.	.
 .	.	.	24G#X<LL	.	.	.
-.	.	.	24BB-y<	.	.	.
+.	.	.	24Cn<	.	.	.
 .	.	.	24A<	.	.	.
 .	.	.	24E<	.	.	.
 .	.	.	24c<	.	.	.
@@ -209,15 +210,15 @@
 .	.	24bb	.	.	.
 12dJ 12E	.	24ddd	.	.	]
 *	*	*Xped	*	*	*
-.	.	24eeJJ	.	.	.
+.	.	24ffJJ	.	.	.
 4c 4E)	.	24dddLL	.	.	.
 .	.	24aa	.	.	.
 .	.	24ccc	.	.	.
-.	.	24ee	.	.	.
+.	.	24ff	.	.	.
 .	.	24dd	.	.	.
 .	.	24aJJ	.	.	.
 (<4AA^> 4AAA	.	24ccLL	.	.	.
-.	.	24e	.	.	.
+.	.	24f	.	.	.
 .	.	24d	.	.	.
 .	.	24A<	.	.	.
 .	.	24c<	.	.	.
@@ -249,7 +250,7 @@
 *	*	*	*ped	*	*
 4b 4a 4d#X 4B	4ryy	.	24ggg#LL	4	.
 .	.	.	24ddd#	.	.
-.	.	.	24fff	.	.
+.	.	.	24fff#	.	.
 *	*	*	*X8va	*	*
 !	!	!	!LO:TX:a:t=Loco	!	!
 .	.	.	24bb	1	.
@@ -260,7 +261,7 @@
 .	.	.	24b	.	.
 .	.	.	24g#	.	.
 .	.	.	24d#y	.	.
-.	.	.	24f	.	.
+.	.	.	24f#	.	.
 *	*	*	*Xped	*	*
 .	.	.	24BJJ)	.	.
 *v	*v	*	*	*	*
@@ -273,14 +274,14 @@
 .	.	24aa	.	.
 .	.	24eeJJ	.	.
 *Xtuplet	*	*	*	*
-(>12gL 12B	.	24gg#XLL	.	.
+(>12g#L 12B	.	24gg#XLL	.	.
 .	.	24bb	.	.
 *Xped	*	*	*	*
 12f##X 12A#X	.	24aaa	.	.
 *	*	*8va	*	*
 .	.	24eee	.	.
 *ped	*	*	*	*
-12gJ 12B	.	24ggg#y	.	.
+12g#J 12B	.	24ggg#y	.	.
 *tuplet	*	*	*	*
 .	.	24bbJJ	.	.
 4e'> 4G#X'> 4E'>)	.	4eeee'>)	.	.
@@ -347,7 +348,7 @@
 !!LO:LB:g=original
 =15	=15	=15	=15	=15
 *	*^	*	*	*
-4CC`<	.	3	24ffnLL	.	>
+4CC`< 4CCC	.	3	24ffnLL	.	>
 .	.	.	24b-X	.	.
 .	.	.	24ee	.	.
 .	.	.	24g	.	.
@@ -363,7 +364,7 @@
 4E 4GG	.	.	24bnLL	.	.
 .	.	.	24g	.	.
 .	.	.	24b-X	.	.
-.	.	.	24e-y	.	.
+.	.	.	24en	.	.
 .	.	.	24a	.	.
 .	.	.	24cJJ	.	.
 4F 4GG	.	.	24g#XLL	.	.
@@ -398,7 +399,7 @@
 .	.	.	24B-X	.	.	.
 .	.	.	24d#X	.	.	.
 .	.	.	24G<	.	.	[
-.	.	.	24e-	.	.	.
+.	.	.	24e	.	.	.
 .	.	.	24B-JJ)	.	1	.
 *v	*v	*	*	*	*	*
 *	*	*	*v	*v	*
@@ -426,7 +427,7 @@
 .	.	24ggg	.	.
 *	*	*X8va	*	*
 !	!	!LO:TX:a:t=Loco	!	!
-.	.	24b-	1	.
+.	.	24bb-	1	.
 .	.	24aa	.	.
 .	.	24ee-yJJ	.	.
 (<4C#X^> 4CC#X	.	24ggLL<	.	.
@@ -592,7 +593,7 @@
 .	.	24gggJJ	.	.
 4r	.	24cccc#XLL	.	.
 .	.	24eee	1	.
-.	.	24dddd#y	.	.
+.	.	24ddddn	.	.
 .	.	24ggg	2	.
 *	*	*Xped	*	*
 .	.	24dddd#X	.	.
@@ -655,7 +656,7 @@
 .	.	24ff#X	.	.
 .	.	24b	.	.
 .	.	24ffn	.	.
-.	.	24bJJ)	.	.
+.	.	24gJJ)	.	.
 !!LO:LB:g=original
 =25	=25	=25	=25	=25
 *	*	*ped	*	*
@@ -679,7 +680,7 @@
 .	.	24g#X	.	.
 *	*	*Xped	*	*
 .	.	24eJJ	.	.
-4C 4EE	.	24g#LL	.	.
+4C 4EE	.	24gnLL	.	.
 .	.	24c	.	.
 .	.	24f#X	.	.
 .	.	24c	.	.
@@ -707,7 +708,7 @@
 .	.	.	24E<JJ	.	.
 .	.	.	24Gn<LL	.	.
 .	.	.	24BB<	.	.
-.	.	.	24F<	.	.
+.	.	.	24F#<	.	.
 .	.	.	24E<	.	.
 .	.	.	24G<	.	.
 .	.	.	24C<JJ)	.	.
@@ -752,35 +753,35 @@
 *	*	*ped	*	*	*
 !LO:TX:t=P:bottom octave written as "8":problem	!	!	!	!	!
 4DD#X/) 4DDD#X	.	(>24B<LL	.	.	.
-.	.	24F<	.	.	.
+.	.	24F#<	.	.	.
 .	.	24A<	.	.	.
 .	.	24c	.	.	.
 .	.	24b	.	.	.
-.	.	24fJJ	.	.	.
+.	.	24f#JJ	.	.	.
 !LO:TX:t=P:note-head-side tuplet number:problem	!	!	!	!	!
 (>12dnL 12D#X	.	24aLL	.	.	.
 .	.	24cc	.	.	.
 12.c 12.D#	.	24bb	.	.	.
-.	.	24ff	.	.	.
+.	.	24ff#	.	.	.
 .	.	24aa	.	.	.
 *	*	*Xped	*	*	*
-24BJk 24D#)	.	24bJJ	.	.	.
+24BJk 24D#)	.	24ccJJ	.	.	.
 *	*	*ped	*	*	*
 4B 4E	.	24aaLL	.	.	.
 .	.	24ee	.	.	.
 .	.	24gg	.	.	.
-.	.	24b	.	.	.
+.	.	24cc	.	.	.
 .	.	24a	.	.	.
 .	.	24eJJ	.	.	.
 !LO:TX:t=P:bottom octave written as "8":problem	!	!	!	!	!
 4EE 4EEE	.	24gLL	.	.	.
-.	.	24B	.	.	.
+.	.	24c	.	.	.
 .	.	24A<	.	.	.
 .	.	24E<	.	.	.
 .	.	24G<	.	.	.
 *	*	*Xped	*	*	*
 !	!	!LO:TX:t=P:palcowanie pod nutą:problem	!	!	!
-.	.	24F<JJ)	.	1	.
+.	.	24F#<JJ)	.	1	.
 !!LO:LB:g=original
 =29	=29	=29	=29	=29	=29
 *^	*	*	*	*	*
@@ -827,11 +828,11 @@
 *	*	*Xped	*	*
 .	.	24bJJ	.	.
 *Xtuplet	*	*	*	*
-(>12d#XL 12F	.	24dd#yLL	.	.
+(>12d#XL 12F#	.	24dd#yLL	.	.
 .	.	24ff#X	.	.
 12c##X 12E#X	.	24eee	.	.
 .	.	24bb	.	.
-12d#J 12F	.	24ddd#X	.	.
+12d#J 12F#	.	24ddd#X	.	.
 *tuplet	*	*	*	*
 .	.	24ff#JJ	.	.
 4B'> 4D#X'> 4BB'>)	.	4bbb'>)	.	.
@@ -875,7 +876,7 @@
 .	.	24ee	.	.
 .	.	24aa#	.	.
 .	.	24ggJJ	.	.
-4G 4E 4BB	.	24aa#LL	.	.
+4G 4E 4BB	.	24aanLL	.	.
 .	.	24ee	.	.
 .	.	24gg#X	.	.
 .	.	24ee	.	.
@@ -901,7 +902,7 @@
 .	.	.	24f	.	.
 .	.	.	24a#X	.	.
 .	.	.	24gJJ	.	.
-8.BBL	(<2.DD	.	24anLL	.	.
+8.BBL	[(<2.DD	.	24anLL	.	.
 .	.	.	24d	.	.
 .	.	.	24a-X	.	.
 .	.	.	24f	.	.
@@ -916,7 +917,7 @@
 .	.	.	24BJJ	.	.
 4C\	.	.	24e-XLL	.	.
 !LO:TX:b:t=P:pozostałości drugiego łuku:problem	!	!	!	!	!
-.	.	.	24F<	.	.
+.	.	.	24F#<	.	.
 .	.	.	24d	.	.
 .	.	.	24G<	.	.
 .	.	.	24c#X	.	.
@@ -924,7 +925,7 @@
 !!LO:PB:g=original
 =34	=34	=34	=34	=34	=34
 *	*	*	*	*^	*
-4BB	4DD	.	24cn<LL	.	.	.
+4BB	4DD]	.	24cn<LL	.	.	.
 .	.	.	24G<	.	.	.
 .	.	.	24B<	.	.	.
 .	.	.	24F<	.	.	.
@@ -935,18 +936,18 @@
 .	.	.	24A-X<	.	.	.
 .	.	.	24F<	.	.	.
 .	.	.	24G<	.	.	.
-.	.	.	24BB-y<JJ	.	.	.
+.	.	.	24BB<JJ	.	.	.
 2DD)	.	.	24F#X<LL	.	.	.
 .	.	.	24Fn<	.	.	.
 .	.	.	24G<	.	.	.
-.	.	.	24BB-<	.	.	.
+.	.	.	24BB<	.	.	.
 .	.	.	24G#X<	.	.	.
 .	.	.	24F<JJ	.	.	.
 .	.	.	24An<LL	.	.	.
 .	.	.	24D<	.	.	.
 .	.	.	24A#X<	.	.	.
 .	.	.	24G<	.	.	.
-.	.	.	24B-<	.	.	.
+.	.	.	24Bn<	.	.	.
 !	!	!	!LO:TX:t=P:palcowanie pod nutą:problem	!	!	!
 .	.	.	24F<JJ)	.	1	.
 *v	*v	*	*	*	*	*
@@ -1101,7 +1102,7 @@
 .	.	24ff	.	.
 .	.	24eee	.	.
 .	.	24gg	.	.
-.	.	24ddd-	.	.
+.	.	24ddd	.	.
 *	*	*Xped	*	*
 .	.	24ffJJ	.	.
 !!LO:LB:g=original
@@ -1194,7 +1195,7 @@
 =43	=43	=43	=43	=43
 *	*^	*	*	*
 !LO:TX:t=P:diminuendolike accent:problem	!	!	!	!	!
-(>24ccLL^<	.	1	(>4bb-X 4gg 4b-	.	.
+(>24ccLL^<	.	1	(>4bb-X 4gg	.	.
 24g	.	.	.	.	.
 24b-X	.	.	.	.	.
 24e	.	.	.	.	.
@@ -1267,7 +1268,7 @@
 *	*	*	*Xped	*	*
 .	.	.	24ggJJ	.	.
 *ped	*	*	*	*	*
-4e-	4E-X	.	24fffLL	.	.
+4e- 4c	4E-X	.	24fffLL	.	.
 .	.	.	24ccc	.	.
 .	.	.	24eee-	.	.
 .	.	.	24aa-X	.	.
@@ -1305,15 +1306,15 @@
 *ped	*	*	*	*	*
 4ryy	4c\ 4E-\] 4AA-X\)	.	24bb-LL	.	.
 .	.	.	24ee-	.	.
-.	.	.	24aa	.	.
+.	.	.	24aa-	.	.
 .	.	.	24cc	.	.
 .	.	.	24gg	.	.
 .	.	.	24ee-JJ	.	.
-4r	4r	.	24aaLL	.	.
+4r	4r	.	24aa-LL	.	.
 .	.	.	24cc	.	.
 .	.	.	24bb-	.	.
 .	.	.	24ee-	.	.
-.	.	.	24aa	.	.
+.	.	.	24aa-	.	.
 *Xped	*	*	*	*	*
 .	.	.	24ccJJ	.	.
 =47	=47	=47	=47	=47	=47
@@ -1333,7 +1334,7 @@
 .	16BJk	.	.	.	.
 .	.	.	24ff#yJJ	.	.
 *ped	*	*	*	*	*
-4B	4BB	.	24eeeLL	.	.
+4B 4G#	4BB	.	24eeeLL	.	.
 .	.	.	24gg#X	.	.
 .	.	.	24ddd#X	.	.
 .	.	.	24ee	.	.
@@ -1357,7 +1358,7 @@
 .	.	.	24ee#X	.	.
 .	.	.	24dd#JJ	.	.
 *Xtuplet	*	*	*	*	*
-(<12FL	.	.	24ff#LL	.	.
+(<12F#L	.	.	24ff#LL	.	.
 .	.	.	24a	.	.
 12G#X	.	.	24aa	.	.
 *Xped	*	*	*	*	*
@@ -1369,7 +1370,7 @@
 .	.	.	24b	.	.
 .	.	.	24ffn	.	.
 .	.	.	24g#X	.	.
-.	.	.	24ee#	.	.
+.	.	.	24een	.	.
 .	.	.	24bJJ	.	.
 4r	4ryy	.	24dd#LL	.	.
 .	.	.	24g#	.	.
@@ -1434,7 +1435,7 @@
 .	.	24bb-X	.	.
 .	.	24ggJJ	.	.
 !LO:TX:t=P:note-head-side tuplet number:problem	!	!	!	!
-(<12FL 12FF	.	24aa-LL	5	.
+(<12FL 12FF	.	24aanLL	5	.
 .	.	24ee-	.	.
 12F#X 12FF#X	.	24aa-X	4	.
 .	.	24ee-	.	.
@@ -1649,17 +1650,17 @@
 *	*	*	*ped	*	*
 2d\)	.	.	24ggg#LL	.	.
 .	.	.	24ddd	.	.
-.	.	.	24fff	.	.
+.	.	.	24fff#	.	.
 .	.	.	24bb	.	.
-.	.	.	24ggg#	.	.
-.	.	.	24dddJJ	.	.
+.	.	.	24gg#	.	.
+.	.	.	24ddJJ	.	.
 *	*	*	*X8va	*	*
 !	!	!	!LO:TX:a:t=Loco	!	!
-.	.	.	24ffLL<	.	.
+.	.	.	24ff#LL<	.	.
 .	.	.	24b	.	.
 .	.	.	24g#	.	.
 .	.	.	24d	.	.
-.	.	.	24f	.	.
+.	.	.	24f#	.	.
 .	.	.	24BJJ)	.	.
 *	*	*	*Xped	*	*
 .	.	.	.	.	.
@@ -1674,7 +1675,7 @@
 .	.	24g#X	1	.
 .	.	24ff#y	5	.
 .	.	24cc#yJJ	2	.
-8.GL	.	24eeLL	3	.
+8.G#L	.	24eeLL	3	.
 .	.	24gg#X	1	.
 .	.	24fff#X	.	.
 .	.	24ccc#X	.	.
@@ -1716,7 +1717,7 @@
 .	.	.	24f	.	.
 .	.	.	24g#X	.	.
 .	.	.	24d	.	.
-.	.	.	24cc#y	.	.
+.	.	.	24cc	.	.
 .	.	.	24g#JJ	.	.
 !	!LO:TX:t=P:ligatura do 1EE rozpoczyna się za 4Gn:problem	!	!	!	!
 .	4Gn^<	.	24bLL>	.	.
@@ -1776,7 +1777,7 @@
 24F	.	24aaa	.	.
 24BJJ	.	24fffJJ	.	.
 24G#LL	.	24ggg#XLL	.	.
-24d	.	24bb-y	.	.
+24d	.	24bbn	.	.
 24G#	.	24gggn	.	.
 24d	.	24ddd	.	.
 24B	.	24fff#X	.	.
@@ -1793,7 +1794,7 @@
 24g#X	.	.	24gg#X	.	.
 24d	.	.	24ddd#X	.	.
 24g#JJ	.	.	24bbJJ	.	.
-24fLL	.	.	24ddd#LL	.	.
+24fLL	.	.	24dddnLL	.	.
 24b	.	.	24gg#	.	.
 24f	.	5	24ccc#X	.	.
 24b	.	.	24gg#	.	.
@@ -1979,7 +1980,7 @@
 .	.	24aaJJ	.	.	.
 *	*	*	*	*v	*v
 =70	=70	=70	=70	=70
-4e 4A	.	24fffnLL	.	.
+4e 4c 4A	.	24fffnLL	.	.
 .	.	24ccc	.	.
 .	.	24eee	.	.
 .	.	24aa	.	.
@@ -2048,7 +2049,7 @@
 .	.	.	24c#X	.	.	.
 .	.	.	24A	.	.	.
 .	.	.	24cn	.	.	.
-.	.	.	24G<JJ	.	.	.
+.	.	.	24E<JJ	.	.	.
 2EE)	.	.	24B<LL	.	.	.
 .	.	.	24E<	.	.	.
 .	.	.	24B-X<	.	.	.
@@ -2106,16 +2107,16 @@
 12d 12F	.	24eee	.	.
 .	.	24bb	.	.
 12dJ 12E	.	24ddd	.	.
-.	.	24eeJJ	.	.
+.	.	24ffJJ	.	.
 *	*	*Xped	*	*
 4c 4E)	.	24dddLL	.	.
 .	.	24aa	.	.
 .	.	24ccc	.	.
-.	.	24ee	.	.
+.	.	24ff	.	.
 .	.	24dd	.	.
 .	.	24aJJ	.	.
 (<4AA^> 4AAA	.	24ccLL	.	.
-.	.	24e	.	.
+.	.	24f	.	.
 .	.	24d	.	.
 .	.	24A<	.	.
 .	.	24c<	.	.
@@ -2143,7 +2144,7 @@
 *	*	*	*ped	*	*
 4b 4a 4d#X 4B	4ryy	.	24ggg#LL	.	.
 .	.	.	24ddd#X	.	.
-.	.	.	24fff	.	.
+.	.	.	24fff#	.	.
 *	*	*	*X8va	*	*
 !	!	!	!LO:TX:a:t=Loco	!	!
 .	.	.	24bb	.	.
@@ -2154,7 +2155,7 @@
 .	.	.	24b	.	.
 .	.	.	24g#	.	.
 .	.	.	24d#y	.	.
-.	.	.	24f	.	.
+.	.	.	24f#	.	.
 *	*	*	*Xped	*	*
 .	.	.	24BJJ	.	.
 *v	*v	*	*	*	*
@@ -2167,14 +2168,14 @@
 .	.	24aa	.	.
 .	.	24eeJJ	.	.
 *Xtuplet	*	*	*	*
-(>12gL 12B	.	24gg#XLL	.	.
+(>12g#L 12B	.	24gg#XLL	.	.
 .	.	24bb	.	.
 *Xped	*	*	*	*
 12f##X 12A#X	.	24aaa	.	.
 *	*	*8va	*	*
 .	.	24eee	.	.
 *ped	*	*	*	*
-12gJ 12B	.	24ggg#y	.	.
+12g#J 12B	.	24ggg#y	.	.
 .	.	24bbJJ	.	.
 4e'> 4G#X'> 4E'>)	.	4eeee)	.	.
 *	*	*X8va	*	*
@@ -2348,7 +2349,7 @@
 12EJ)	.	24cccc#X	.	.
 .	.	24ccc#JJ	.	.
 *	*	*ped	*	*
-4b-X: 4d#y: 4B-X: 4F:	.	24eeee-XLL	4	.
+4b-X: 4dn: 4B-X: 4F:	.	24eeee-XLL	4	.
 .	.	24bbb-X	.	.
 .	.	24dddd	5	.
 .	.	24ddd	.	.
@@ -2561,14 +2562,14 @@
 *	*	*Xped	*	*
 *	*	*X8va	*	*
 !	!	!LO:TX:a:t=Loco	!	!
-16BBB^<LL	.	24ccc#yLL	.	.
+16AAA^<LL	.	24cccnLL	.	.
 .	.	24ee	.	.
 16EE	.	.	.	.
 .	.	24bb	.	.
 16C	.	24ee	.	.
 .	.	24bb-X	.	.
 16EEJJ	.	.	.	.
-.	.	24cc#yJJ	.	.
+.	.	24ccnJJ	.	.
 !!LO:LB:g=original
 =90-	=90-	=90-	=90-	=90-
 *	*	*ped	*	*
@@ -2664,7 +2665,7 @@
 .	.	24AA<	.	.
 12CC#X'<J	.	24C#X<	.	.
 .	.	24AA<JJ	.	.
-12CC#'<L<	.	24Cn<LL	.	.
+12CCn'<L<	.	24Cn<LL	.	.
 .	.	24EE<	.	.
 12BBB'<	.	24BB<	.	.
 .	.	24EE<	.	.
@@ -2682,9 +2683,9 @@
 2AA\ 2EE\ 2AAA\	.	2a^> 2e 2c 2A<	.	.
 2AA\ 2FF\ 2AAA\	.	2a^> 2d 2B 2A<	.	.
 =95	=95	=95	=95	=95
-1AA 1EE 1AAA	.	1a^> 1e 1c 1A<	.	.
+[1AA 1EE [1AAA	.	1a^> 1e 1c 1A<	.	.
 *cue	*	*cue	*	*
-8AAAL<	.	(>8AA<L	.	.
+8AAAL<]	.	(>8AA<L]	.	.
 8BBB	.	8BB<	.	.
 8CC	.	8C<	.	.
 8DD	.	8D<	.	.

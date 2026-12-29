@@ -13076,27 +13076,20 @@
         </note>
       <note default-x="104.08" default-y="-90.00">
         <chord/>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>D</step><alter>-1</alter><octave>4</octave></pitch>
         <duration>24</duration>
         <voice>5</voice>
         <type>quarter</type>
-        <accidental>natural</accidental>
+        <accidental>flat</accidental>
         <stem>down</stem>
         <staff>2</staff>
         </note>
       <note default-x="117.24" default-y="-85.00">
         <chord/>
-        <pitch>
-          <step>E</step>
-          <alter>-1</alter>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>E</step><octave>4</octave></pitch>
         <duration>24</duration>
         <voice>5</voice>
-        <type>quarter</type>
+        <type>quarter</type><accidental>natural</accidental>
         <stem>down</stem>
         <staff>2</staff>
         </note>
@@ -15246,14 +15239,10 @@
         <sound tempo="120"/>
         </direction>
       <note default-x="126.70" default-y="-30.00">
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>G</step><alter>1</alter><octave>5</octave></pitch>
         <duration>12</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>eighth</type><accidental>sharp</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">begin</beam>

@@ -164,7 +164,7 @@
 .	(<8g/L	.	16ddLL 16b	.	<
 .	.	.	16gg 16b	.	.
 !	!LO:TX:t=P:wyświetlają się dwa klucze:problem	!	!	!	!
-.	8f#X	.	16ee 16cc	.	.
+.	8f#X	.	16ee- 16cc	.	.
 .	.	.	16aa 16cc	.	.
 8reeeyy	8fnJ)	.	16aa-X 16dd	.	.
 .	.	.	16bbJJ 16dd	.	[
@@ -236,9 +236,9 @@
 =15	=15	=15	=15	=15
 (>8eL	.	16ggLL 16ee	.	<
 .	.	16ccc 16ee	.	.
-8c	.	16aa#X 16gg	.	.
+8d	.	16aa#X 16gg	.	.
 .	.	16eee 16gg	.	.
-8BJ	.	16bb 16gg	.	.
+8cJ	.	16bb 16gg	.	.
 .	.	16eeeJJ 16gg	.	.
 *clefF4	*	*	*	*
 8A#XL	.	16ccc#XLL 16gg	.	.
@@ -463,26 +463,26 @@
 8f#J	.	16dd 16cc	.	.
 .	.	16aaJJ 16cc	.	.
 =30	=30	=30	=30	=30
-4.g)	.	16ddLL 16b	.	[[
+[4.g)	.	16ddLL 16b	.	[[
 .	.	16gg 16b	.	.
 .	.	16dd 16b	.	.
 .	.	16gg 16b	.	.
 .	.	16dd 16b	.	.
 .	.	16ggJJ 16b	.	.
-(>8gL	.	16ddLL 16b-X	.	.
+(>8gL]	.	16ddLL 16b-X	.	.
 .	.	16gg 16b-	.	.
 8d	.	16dd 16b-	.	.
 .	.	16gg 16b-	.	.
 8eJ	.	16cc 16b-	.	.
 .	.	16ggJJ 16b-)	.	.
 =31	=31	=31	=31	=31
-4.f)	.	(>16ccLL 16a	.	.
+[4.f)	.	(>16ccLL 16a	.	.
 .	.	16ff 16a	.	.
 .	.	16cc 16a	.	.
 .	.	16ff 16a	.	.
 .	.	16cc 16a	.	.
 .	.	16ffJJ 16a	.	.
-(>8fL	.	16ccLL 16a	.	.
+(>8fL]	.	16ccLL 16a	.	.
 .	.	16ff 16a	.	.
 8c	.	16cc 16a	.	.
 .	.	16ff 16a	.	.
@@ -519,8 +519,8 @@
 .	8GG	.	16f#X 16e-X	.	2	.
 .	.	.	16cc 16e-	.	1	>
 *	*	*	*	*v	*v	*
-8rfyy	8GJ	.	16fn 16d#	.	.
-.	.	.	16bJJ 16d#	.	]]
+8rfyy	8GJ	.	16fn 16dn	.	.
+.	.	.	16bJJ 16dn	.	]]
 =34	=34	=34	=34	=34	=34
 .	8qqCC/	.	.	.	.
 8rByy	2.C\	.	16gLL 16e	.	.
@@ -738,8 +738,8 @@
 .	.	16bb-X 16dd-	.	.
 8a-X 8A-X	.	16ee-X 16cc	.	.
 .	.	16aa-X 16cc	.	.
-8c#XJ 8C#X	.	16een 16b	.	.
-.	.	16ggJJ 16b	.	.
+8c#XJ 8C#X	.	16een 16b-	.	.
+.	.	16ggJJ 16b-	.	.
 =49	=49	=49	=49	=49
 8dL 8D	.	16ddLL 16a	.	.
 .	.	16ff#X 16a	.	.
@@ -804,7 +804,7 @@
 .	.	16A< 16F<	.	.
 .	.	16d< 16F<	.	.
 8rEE	.	16B< 16G<	.	.
-.	.	16f<JJ 16G<	.	.
+.	.	16e<JJ 16G<	.	.
 4rEE	.	16c<LL 16A<^>	.	.
 !	!	!	!	!LO:DY:a
 .	.	16f< 16A<	.	.
@@ -846,7 +846,7 @@
 2.GG\ 2.CC\	.	8c</ 8E</	.	.
 .	.	16c<LL 16E<	2 5	.
 .	.	16E<	1	.
-.	.	16e 16B<	2 5	.
+.	.	16e 16G<	2 5	.
 .	.	16G<JJ	1	.
 .	.	16gLL 16c	.	.
 .	.	16c	.	.

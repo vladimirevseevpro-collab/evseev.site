@@ -7,7 +7,7 @@
 <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list><part id="P1">
 <measure number="0" implicit="yes">
 <attributes><divisions>6</divisions><key><fifths>4</fifths></key><time><beats>4</beats><beat-type>4</beat-type></time><staves>2</staves><clef number="1"><sign>G</sign><line>2</line></clef><clef number="2"><sign>F</sign><line>4</line></clef></attributes>
-<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>50</per-minute></metronome></direction-type><staff>1</staff><sound tempo="50"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>36</per-minute></metronome></direction-type><staff>1</staff><sound tempo="36"/></direction>
 <direction placement="below"><direction-type><dynamics><ff/></dynamics></direction-type><staff>1</staff></direction>
 <note><pitch><step>A</step><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><articulations><accent/></articulations></notations></note>
 <note><pitch><step>G</step><alter>1</alter><octave>3</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><articulations><accent/></articulations></notations></note>
@@ -625,7 +625,7 @@
 </measure>
 <measure number="14">
 <attributes><clef number="1"><sign>G</sign><line>2</line></clef></attributes>
-<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>192</per-minute></metronome></direction-type><staff>1</staff><sound tempo="192"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>138</per-minute></metronome></direction-type><staff>1</staff><sound tempo="138"/></direction>
 <direction placement="below"><direction-type><dynamics><mf/></dynamics></direction-type><staff>1</staff></direction>
 <note><pitch><step>E</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><slur number="2" type="start"/><articulations><tenuto/></articulations></notations></note>
 <note><pitch><step>D</step><alter>1</alter><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>quarter</type><staff>1</staff><notations><articulations><tenuto/></articulations></notations></note>
@@ -1457,7 +1457,7 @@
 <note><rest measure="yes"/><duration>24</duration><voice>5</voice><staff>2</staff></note>
 </measure>
 <measure number="43">
-<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>62</per-minute></metronome></direction-type><staff>1</staff><sound tempo="62"/></direction>
+<direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>45</per-minute></metronome></direction-type><staff>1</staff><sound tempo="45"/></direction>
 <forward><duration>12</duration></forward>
 <direction placement="below"><direction-type><dynamics><ff/></dynamics></direction-type><staff>1</staff></direction>
 <backup><duration>12</duration></backup>

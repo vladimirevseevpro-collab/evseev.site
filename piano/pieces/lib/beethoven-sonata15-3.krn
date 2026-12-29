@@ -84,11 +84,15 @@
 2.r	2.dd 2.ff#	f
 =18	=18	=18
 !	!LO:TX:i:t=m.g.	!
+*	*lh	*
 2.r	2.d 2.f#	f
+*	*Xlh	*
 !!LO:LB:g=original
 =19	=19	=19
 !	!LO:TX:i:t=m.d.	!
+*rh	*	*
 2.D 2.F#	2.r	f
+*Xrh	*	*
 =20	=20	=20
 2.DD 2.FF#	2.r	f
 =21	=21	=21
@@ -116,10 +120,14 @@
 2.r	2.cc# 2.aa	f
 =26	=26	=26
 !	!LO:TX:i:t=m.g.	!
+*	*lh	*
 2.r	2.c# 2.a	f
+*	*Xlh	*
 =27	=27	=27
 !	!LO:TX:i:t=m.d.	!
+*rh	*	*
 2.C# 2.A	2.r	f
+*Xrh	*	*
 =28	=28	=28
 2.CC# 2.AA	2.r	f
 !!LO:LB:g=original
@@ -215,10 +223,14 @@
 2.r	2.dd 2.ff#	p
 =50	=50	=50
 !	!LO:TX:i:t=m.g.	!
+*	*lh	*
 2.r	2.d 2.f#	.
+*	*Xlh	*
 =51	=51	=51
 !	!LO:TX:i:t=m.d.	!
+*rh	*	*
 2.D 2.F#	2.r	p
+*Xrh	*	*
 =52	=52	=52
 2.DD 2.FF#	2.r	.
 !!LO:LB:g=original
@@ -247,7 +259,9 @@
 2.F# 2.A 2.d	2.f# 2.a 2.dd	ff
 =59	=59	=59
 !	!LO:TX:i:t=m.d.	!
+*rh	*	*
 2.FF# 2.AA 2.D	2.r	sf
+*Xrh	*	*
 =60	=60	=60
 2.FFF# 2.AAA 2.DD	2.r	sf
 =61	=61	=61

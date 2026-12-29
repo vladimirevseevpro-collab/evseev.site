@@ -16,7 +16,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
-*MM69	*MM69	*
+*MM69	*MM69	*MM69
 *kcancel	*kcancel	*kcancel
 !	!LO:TX:t=semplice e tranquillo.	!
 4r	(4cc	.
@@ -368,6 +368,7 @@
 *v	*v	*v	*	*
 !!LO:PB:g=original
 =25||	=25||	=25||
+*MM84	*MM84	*MM84
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *^	*	*
 *	*	*Xtuplet	*
@@ -947,6 +948,7 @@
 *	*v	*v	*
 !!LO:PB:g=original
 =||49	=||49	=||49
+*MM69	*MM69	*MM69
 *k[b-]	*k[b-]	*
 *kcancel	*kcancel	*kcancel
 *M3/4	*M3/4	*

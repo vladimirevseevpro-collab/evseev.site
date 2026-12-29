@@ -18,7 +18,7 @@
 *k[]	*k[]	*
 *C:	*C:	*
 *M4/4	*M4/4	*
-*MM132	*MM132	*
+*MM150	*MM150	*
 *>A	*>A	*>A
 =1-	=1-	=1-
 1C 1G	2c 2e	p
@@ -308,7 +308,7 @@
 16G	.	.
 16D	.	.
 16GJJ	.	.
-16FLL	(8.bb 8.dddTL	.
+16FLL	(8.bbt 8.dddTL	.
 16G	.	.
 16D	.	.
 16GJJ	32cccLL	.
@@ -318,7 +318,7 @@
 16G	.	.
 16E	.	.
 16GJJ	.	.
-16CLL	.	.
+16ELL	.	.
 16G	.	.
 16F	(48eeeLLL	.
 .	48ddd	.
@@ -330,7 +330,7 @@
 16G	.	.
 16F#	8dd (8ffJ	.
 16GJJ	.	.
-16CLL	8eeL)	.
+16CLL	8eeL) 8cc	.
 16G	.	.
 16F#	8cc (8eeJ	.
 16GJJ	.	.
@@ -553,17 +553,17 @@
 =45	=45	=45
 !	!LO:TURN:lacc=none	!
 4D 4F# 4A	(8dSSsL	p
-.	8c#	.
+.	8c#SS	.
 4r	8d	.
 .	8eJ	.
 2r	8f#SsSL	.
-.	8e	.
+.	8eSS	.
 .	8f#)	.
 .	8gJ	.
 =46	=46	=46
 !	!LO:TURN:lacc=none	!
 1r	(8aSSsL<	.
-.	8g#	.
+.	8g#SS	.
 .	8a	.
 .	8bJ	.
 .	8ddL	.
@@ -643,7 +643,7 @@
 4r	8d	.
 .	8eJ	.
 2r	8dL	.
-.	8c#	.
+.	8c	.
 .	8Bn	.
 .	8AJ	.
 !!LO:LB:g=original
@@ -1313,7 +1313,7 @@ b-q8	bb-q8	.
 .	16d#	.
 .	16f#XJJ	.
 .	16G<LL	.
-.	16B<	.
+.	16A<	.
 .	16e	.
 .	16gJJ	.
 .	16F#<LL	.
@@ -1630,15 +1630,15 @@ b-q8	bb-q8	.
 .	.	8b'J	.	.
 =145	=145	=145	=145	=145
 4G]	4E)	(4g	4g	.
-2G	(4C	4cc)	4e	.
+[2G	(4C	4cc)	4e	.
 .	4D	(16bLL	4f	.
 .	.	16cc	.	.
 .	.	16b	.	.
 .	.	16ccJJ)	.	.
-4G	4F)	8dd'L	4d	.
+4G_	4F)	8dd'L	4d	.
 .	.	8b'J	.	.
 =146	=146	=146	=146	=146
-2G	(4E	(>4g	2ryyy	.
+2G]	(4E	(>4g	2ryyy	.
 .	4C	4cc/	.	.
 2A	4F	4d	2c 2d	.
 .	4D)	4a)	.	.
@@ -1775,7 +1775,7 @@ b-q8	bb-q8	.
 16G	.	.
 16D	.	.
 16GJJ	.	.
-16FLL	(8.bb 8.dddTL	.
+16FLL	(8.bbt 8.dddTL	.
 16G	.	.
 16D	.	.
 16GJJ	32cccLL	.
@@ -1786,7 +1786,7 @@ b-q8	bb-q8	.
 16G	.	.
 16E	.	.
 16GJJ	.	.
-16CLL	.	.
+16ELL	.	.
 16G	.	.
 16E	(48eeeLLL	.
 .	48ddd	.
@@ -1967,7 +1967,7 @@ b-q8	bb-q8	.
 8cL	4cc' 4ee-' 4gg' 4ccc'	f
 8e- 8g	.	.
 8e- 8g	(16cccLL	.
-.	16bb	.
+.	16bb-	.
 8e- 8gJ	16aa-	.
 .	16ggJJ	.
 8e- 8gL	16ffLL	.
@@ -2021,17 +2021,17 @@ b-q8	bb-q8	.
 .	16f#JJ)	.
 =180	=180	=180
 4G 4B 4d	(8gSSSL	p
-.	8f#	.
+.	8f#SS	.
 4r	8g	.
 .	8aJ	.
 2r	8bSsSL>	.
-.	8a#	.
+.	8a#SS	.
 .	8b	.
 .	8ccJ)	.
 !!LO:LB:g=original
 =181	=181	=181
 1r	(8ddSSSL	.
-.	8cc#	.
+.	8cc#SS	.
 .	8dd	.
 .	8eeJ	.
 .	8ggL	.
@@ -2490,11 +2490,11 @@ ccq8	cccq8	.
 4.AA-]	8A-L	.
 .	8E-J	.
 .	[4C	.
-8AA	.	.
+8AA-	.	.
 8EE-L	2C]	.
 8CCJ	.	.
 8AAA-L	.	.
-8AAJ	.	.
+8AA-J	.	.
 =225	=225	=225
 8BBB-L	2r	.
 8EEn	.	.

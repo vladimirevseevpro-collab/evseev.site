@@ -10,7 +10,7 @@
 **kern	**kern	**dynam
 *staff2	*staff1	*staff1/2
 *Ipiano	*Ipiano	*Ipiano
-*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E2,F,G,G1,G,G2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E2,F,G,G1,G,G2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E2,F,G,G1,G,G2]
+*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E,E2,F,G,G1,G,G2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E,E2,F,G,G1,G,G2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,C1,C,C2,D,E,E1,E,E2,F,G,G1,G,G2]
 *>norep[I,A,A2,B,B2,C,C2,D,E,E2,F,G,G2]	*>norep[I,A,A2,B,B2,C,C2,D,E,E2,F,G,G2]	*>norep[I,A,A2,B,B2,C,C2,D,E,E2,F,G,G2]
 *>I	*>I	*>I
 *clefF4	*clefG2	*clefG2
@@ -550,7 +550,7 @@
 .	16ccJJ	.
 =69	=69	=69
 8FL	8.ggL a	.
-8fJ A	.	.
+8fJ c A	.	.
 .	16ffJk	.
 8CL	[4a	.
 8fJ c A	.	.
@@ -585,7 +585,7 @@
 8cJ A	.	.
 .	16ccJk	.
 8CL	8.aL< f	.
-8AJ	.	.
+8cJ A	.	.
 .	16ccJk	.
 =74	=74	=74
 8FL	16r	<
@@ -697,7 +697,7 @@
 .	16ffJJ dd	.
 8CL	16ggLK ee	.
 .	8ccc ee	.
-8fJ c A	.	.
+8eJ c G	.	.
 .	16cccJk ee	.
 =88	=88	=88
 8FFL	8aa ff a	.
@@ -708,7 +708,7 @@
 8CL	8aa ff a	.
 8eJ c G	4.gg ee g	.
 8EL	.	.
-8eJ c A	.	.
+8eJ c G	.	.
 !!LO:LB:g=z
 =90	=90	=90
 8A AAL	16cccLL ee cc	<

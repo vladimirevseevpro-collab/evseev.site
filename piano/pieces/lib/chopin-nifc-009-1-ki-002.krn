@@ -31,12 +31,12 @@
 8gJ 8e- 8B-)	.	.	.	.
 *ped	*	*	*	*
 !LO:TX:b:t=P:there is hand written dot above 8C, maybe to show that there should be 8E-. Staccatto is blurred:problem	!	!	!	!
-8C'L	.	(8ggL]	.	.
+8E-'L	.	(8ggL]	.	.
 !!!SIC@EN: 8C instead of 8E-
 (8d 8A-	.	8ff	.	.
 *Xped	*	*	*	*
 !!!SIC@EN: 8d- instead of 8c-
-8a-J 8d- 8c)	.	8ggJ	.	.
+8a-J 8d 8c-)	.	8ggJ	.	.
 *ped	*	*	*	*
 8EE-'L	.	4.ff	.	.
 (>8e- 8G	.	.	.	.
@@ -146,14 +146,14 @@
 .	.	16bn	.	.	.
 8en 8G	.	16cc	.	.	.
 !	!	!LO:TX:a:t=P:hand written flat:problem	!	!	!
-.	.	(16dd^	.	.	.
+.	.	(16dd-^	.	.	.
 !!!SIC@EN: 16dd instead of 16dd-
 8gJ 8e 8B-	.	16cc)	.	.	.
 .	.	(16ff^J	.	.	<
 8CL	.	16eenL)	.	.	.
 .	.	(16aa-^	.	.	.
 8e 8G	.	16gg)	.	.	.
-.	.	(16ddd	.	.	.
+.	.	(16ddd-	.	.	.
 !!!SIC@EN: 16ddd instead of 16ddd-
 *Xped	*	*	*	*	*
 8b-J 8e 8c	.	16ccc	.	.	.
@@ -272,14 +272,14 @@
 8FFL	.	4.ff 4.an	.	.
 8e-X 8F	.	.	.	.
 *Xped	*	*	*	*
-8fJ 8e- 8c	.	.	.	.
+8anJ 8e- 8c	.	.	.	.
 !!!SIC@EN: 8f instead of 8an
 *ped	*	*	*	*
 8GGL	.	4.dd 4.b-	.	.
-8d- 8G	.	.	.	.
+8dn 8G	.	.	.	.
 !!!SIC@EN: 8d- instead of 8dn
 *Xped	*	*	*	*
-8gJ 8d- 8B-	.	.	.	.
+8b-J 8dn 8B-	.	.	.	.
 !!!SIC@EN: 8g instead of 8b- and 8d- instead of 8d
 =12	=12	=12	=12	=12
 *ped	*	*	*	*
@@ -312,7 +312,7 @@
 8e- 8G	.	.	.	.
 *Xped	*	*	*	*
 !	!	!LO:TX:a:t=P:hand written mark resembling natural sign:problem	!	!
-8gJ 8e- 8B-	.	(16a-\LL	.	.
+8gJ 8e- 8B-	.	(16an\LL	.	.
 !!!SIC@EN: 16a- instead of 16an
 .	.	16b-JJ	.	.
 8E-L	.	16cc-XLL	.	.
@@ -345,7 +345,7 @@
 .	.	16ggJJ	.	.
 8FFL	.	4.bb-X)	.	.
 8d-X 8F	.	.	.	.
-8e-J 8d- 8B-	.	.	.	.
+8eJ 8d- 8B-	.	.	.	.
 !!!SIC@EN: 8e- instead of 8e
 8FFL	.	4aa-	.	>
 8c 8F	.	.	.	.
@@ -436,14 +436,14 @@
 8c 8E	.	.	.	.
 8gJ 8c 8B-	.	8gg	.	.
 8FFL	.	4.ff 4.an	.	>
-8eny 8F	.	.	.	.
+8e-X 8F	.	.	.	.
 !!!SIC@EN: 8eny instead of 8e-X
-8anJ 8e 8c	.	.	.	.
+8anJ 8e- 8c	.	.	.	.
 !!!SIC@EN: 8e instead of 8e-
 8GGL	.	4.dd 4.b-	.	]
-8d- 8G	.	.	.	.
+8dn 8G	.	.	.	.
 !!!SIC@EN: 8d- instead of 8d
-8b-J 8d- 8B-	.	.	.	.
+8b-J 8dn 8B-	.	.	.	.
 !!!SIC@EN: 8d- instead of 8d
 =20	=20	=20	=20	=20
 8CCL	.	4.ee- 4.g	.	.
@@ -470,7 +470,7 @@
 8EE-'L	.	4gg	.	p
 8e- 8G	.	.	.	.
 !	!	!LO:TX:a:t=P:hand written natural preceding 16a-:problem	!	!
-8gJ 8e- 8B-	.	(16a-\LL	.	.
+8gJ 8e- 8B-	.	(16an\LL	.	.
 !!!SIC@EN: 16a- instead of 16an
 .	.	16b-JJ	.	.
 8E-'L	.	16cc-X^>LL	.	.
@@ -701,7 +701,7 @@
 !	!	!LO:TX:b:i:t=stretto.	!	!
 8e- 8F	.	8ddddL 8ddd	.	.
 *Xped	*	*	*	*
-8fJ 8e- 8c-	.	8cccc-yJ 8ccc-	.	.
+8fJ 8e- 8cn	.	8ccccnJ 8cccn	.	.
 !!!SIC@EN: 8cccc-y 8ccc- instead of 8ccccn 8cccn and 8c- instead of 8cn
 !!LO:LB:g=original
 =31	=31	=31	=31	=31
@@ -726,7 +726,7 @@
 !LO:TX:a:t=P:8e-L 8c should be above 4F:problem	!	!	!	!	!
 8e-L 8c	4F	.	8fffL 8ff	.	.
 *Xped	*	*	*	*	*
-8fJ 8e- 8c	.	.	8cccc-J 8ccc-	.	.
+8fJ 8e- 8c	.	.	8ccccnJ 8cccn	.	.
 !!!SIC@EN: 8cccc- 8ccc- instead of 8ccccn 8cccn
 *v	*v	*	*	*	*
 =32	=32	=32	=32	=32

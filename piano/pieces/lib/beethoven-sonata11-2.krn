@@ -12,7 +12,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *E-:	*E-:	*
 *M9/8	*M9/8	*
-*MM60	*MM60	*
+*MM46	*MM46	*
 =1-	=1-	=1-
 !	!LO:TX:i:a:t=con molto espressione	!
 !	!	!LO:DY:b=2:rj
@@ -174,7 +174,7 @@
 8E-L	8G] 8B-] 8e-] 8gL]	.
 8G	(>8B-'> 8e-'> 8g'>	.
 8B-J	8e-'> 8g'>J)	.
-4BB- 4B-	((8e- 8gtL	.
+4BB- 4B-	((8e-T 8gtL	.
 .	(<16qfL	.
 .	16qgJ	.
 .	8f 8a-)	.
@@ -249,7 +249,7 @@
 *	*	*v	*v	*
 =20	=20	=20	=20
 4D	8BB-L	(8b-SSsL	.
-.	8BB-	16b-L	.
+.	8BB-	16b-SSL	.
 .	.	16cc	.
 8r	8BB-J	16dd	.
 .	.	16ee-JJ)	.
@@ -1019,7 +1019,7 @@
 *	*	*v	*v	*
 =67	=67	=67	=67
 4G	8E-L	(8ee-SSsL	.
-.	8E-	16ee-L	.
+.	8E-	16ee-SSL	.
 .	.	16ff	.
 8rc	8E-J	16gg	.
 .	.	16aa-JJ)	.

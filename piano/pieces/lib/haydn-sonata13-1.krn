@@ -220,7 +220,7 @@
 .	(8qqdP	.
 8A`L	4c#Xp)	.
 8AA`J	.	.
-16A 16c#LL	(4aa	p
+16A 16c#LL	(4aaT	p
 16A 16c#	.	.
 16A 16c#	.	.
 16A 16c#JJ	.	.
@@ -331,7 +331,7 @@
 .	48eeJJJ	.
 =15	=15	=15
 !LO:TUP:b	!	!
-24dLL	8ffnL	.
+24dLL	8ffnTL	.
 24fn	.	.
 24aJJ	.	.
 *Xtuplet	*	*
@@ -347,7 +347,7 @@
 .	48ggLL	.
 24aJJ	48ffn	.
 .	48eeJJJ	.
-24dLL	8ffL	.
+24dLL	8ffTL	.
 24f	.	.
 24aJJ	.	.
 24c#LL	8eeJ)	.
@@ -364,7 +364,7 @@
 .	48eeJJJ	.
 !!LO:LB:g=z
 =16	=16	=16
-24dLL	8ffnL)	.
+24dLL	8ffnTL)	.
 24fn	.	.
 24aJJ	.	.
 24dLL	(16.ddL	f
@@ -498,7 +498,7 @@
 24G#LL	.	.
 24B	.	.
 24dJJ	.	.
-24G#LL	(8.ffL]	.
+24G#LL	(8.ffL]T	.
 24B	.	.
 24dJJ	.	.
 24G#LL	.	.
@@ -723,7 +723,7 @@
 .	.	24cc	.
 16d 16gJJ	.	.	.
 .	.	24bJJ)	.
-(8gL	4d	(8bL	.
+(8gL	4d	(8btL	.
 8f#J)	.	8a`J)	.
 4r	4ryy	8r	.
 !	!	!	!LO:DY:rj
@@ -836,7 +836,7 @@
 *clefG2	*	*	*
 8g	8c#	16b`	.
 .	.	16b`JJ	>
-(8gL	4d	(8bL	]
+(8gL	4d	(8btL	]
 8f#J)	.	16aL)	mf
 .	.	(16ff#JJ	.
 8r	8ryy	32ggLLL	.
@@ -846,7 +846,7 @@
 8g	8c#	16bb)	.
 .	.	16b`JJ	.
 =36	=36	=36	=36
-(8gL	4d	(8bL	.
+(8gL	4d	(8btL	.
 8f#J)	.	8aJ)	.
 16r	4ryy	8.aaL	f
 (32dLLL	.	.	.
@@ -932,7 +932,7 @@
 .	(8gqqp	>
 8D`L	4f#)	.
 8DD`J	.	]
-16D 16F#LL	(4dd	p
+16D 16F#LL	(4ddT	p
 16D 16F#	.	.
 16D 16F#	.	.
 16D 16F#JJ	.	.
@@ -1038,7 +1038,7 @@
 .	48aaJJJ	.
 !!LO:LB:g=z
 =44	=44	=44
-24GLL	8bb-L	.
+24GLL	8bb-TL	.
 24B-	.	.
 24dJJ	.	.
 24F#LL	8aaJ)	.
@@ -1053,7 +1053,7 @@
 .	48cccLL	.
 24dJJ	48bb-	.
 .	48aaJJJ	.
-24GLL	8bb-L	.
+24GLL	8bb-TL	.
 24B-	.	.
 24dJJ	.	.
 24F#LL	8aaJ)	.
@@ -1068,7 +1068,7 @@
 24dJJ	48bb-	.
 .	48aaJJJ	.
 =45	=45	=45
-24GLL	8bb-L)	.
+24GLL	8bb-TL)	.
 24B-	.	.
 24dJJ	.	f
 24GLL	(16.ggL	.

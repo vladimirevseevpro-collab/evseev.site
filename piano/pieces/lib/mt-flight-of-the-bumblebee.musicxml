@@ -2750,13 +2750,12 @@
         <chord/>
         <pitch>
           <step>F</step>
-          <alter>1</alter>
           <octave>3</octave>
           </pitch>
         <duration>2</duration>
         <voice>5</voice>
         <type>eighth</type>
-        <accidental>sharp</accidental>
+        <accidental>natural</accidental>
         <stem>down</stem>
         <staff>2</staff>
         </note>

@@ -16,7 +16,7 @@
 *k[f#c#]	*k[f#c#]	*
 *D:	*D:	*
 *M3/4	*M3/4	*
-*MM240	*MM240	*
+*MM188	*MM188	*MM188
 =1-	=1-	=1-
 4DD	2.r	p
 4DD	.	.
@@ -1579,6 +1579,7 @@
 .	[4dd	pp
 *clefG2	*	*
 =268	=268	=268
+*MM60	*MM60	*MM60
 [2.An [2.e [2.g	4dd]	.
 .	(8cc#L	.
 .	8eeJ	.
@@ -1589,6 +1590,7 @@
 !!LO:LB:g=original
 =270	=270	=270
 !!!OMD: Tempo 1<sup>o</sup>
+*MM188	*MM188	*MM188
 4DD\	2.r	.
 4DD\	.	.
 4DD\	.	.

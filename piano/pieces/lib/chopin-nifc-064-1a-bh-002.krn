@@ -16,6 +16,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *c#:	*c#:	*
 *M3/4	*M3/4	*
+*MM168	*MM168	*MM168
 *	*	*
 4r	[<(>4g#	>
 =1	=1	=1
@@ -282,6 +283,7 @@
 *Xped	*	*
 4r	(>4g#	.
 =33	=33	=33
+*MM234	*MM234	*MM234
 *ped	*	*
 4BB#X	8gg#L	>
 .	8aa	.
@@ -321,7 +323,7 @@
 *ped	*	*
 4FF#	(<8cc#L/	>
 .	8dd#	.
-4A 4D#	8cc#	.
+4c# 4F#	8cc#	.
 .	8a	.
 4r	8d#	.
 *Xped	*	*
@@ -568,6 +570,7 @@
 *kcancel	*kcancel	*
 =||	=||	=||
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
+*MM126	*MM126	*MM126
 !	!LO:TX:a:B:t=Più lento.	!
 .	.	.
 4r	(>4f	.
@@ -609,7 +612,7 @@
 .	8dd-	.
 =72	=72	=72
 *^	*	*
-(>2.c\	(>4g\	8ccL	.
+(>2.c\	(>4g-\	8ccL	.
 .	.	8dd-	.
 .	4E-	8ff	.
 .	.	8ee-	.
@@ -781,6 +784,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 !LO:CL:ed	!	!
 *clefF4	*	*
+*MM234	*MM234	*MM234
 !	!LO:TX:a:B:t=Più mosso.	!
 .	.	.
 *ped	*	*
@@ -1068,6 +1072,7 @@
 4r	(>[<4g#	.
 !!LO:PB:g=original
 =129	=129	=129
+*MM168	*MM168	*MM168
 !	!LO:TX:a:B:t=Tempo Iᵒ.	!
 .	.	.
 *ped	*	*
@@ -1339,6 +1344,7 @@
 4r	(>4g#	.
 !!LO:PB:g=original
 =161	=161	=161
+*MM234	*MM234	*MM234
 *ped	*	*
 4BB#X	8gg#L	>
 .	8aa	.

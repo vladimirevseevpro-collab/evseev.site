@@ -13,7 +13,7 @@
 *k[b-]	*k[b-]	*
 *d:	*d:	*
 *M6/8	*M6/8	*
-*MM40	*MM40	*
+*MM30	*MM30	*MM30
 =1-	=1-	=1-
 *	*^	*
 !	!	!	!LO:DY:rj
@@ -341,7 +341,7 @@
 !!LO:LB:g=original
 =28	=28	=28	=28
 *	*	*^	*
-(4.E	(16ELL	4.ryy	[8ccL	<
+([4.E	(16ELL	4.ryy	[8ccL	<
 .	16A	.	.	.
 .	16e	.	(16.ccL]	.
 .	16d#	.	.	.
@@ -352,7 +352,7 @@
 .	.	.	32ccJJk	.
 .	.	(16bqLL	.	.
 .	.	16ccqJJ	.	.
-16BnLL	4E)	(4dd)	8re	ff >
+16BnLL	4E])	(4dd)	8re	ff >
 16A	.	.	.	.
 16G#	.	.	16re	.
 16F	.	.	(16dLL	]
@@ -622,7 +622,7 @@
 .	.	8c#	.	.
 .	.	8dJ	.	.
 (8FF 8AAL	4.DD (4.D	8fL	8F 8AL	.
-8GG 8BB-	.	8c#	8G	.
+8GG 8BB-	.	8c#	8G 8B-	.
 8FF 8AAJ)	.	8dJ)	8F 8AJ	.
 =45	=45	=45	=45	=45
 4.DD 4.EE 4.GG 4.BB- 4.D	4.ryy	(8dL	4.E 4.G 4.B-	rfz
@@ -666,7 +666,7 @@
 8G- 8B- 8e-L	(8ee-L	8b-L	.
 8G- 8B- 8e-	8dd	8b-	.
 8G- 8B- 8e-J	8ee-SSsJ	8b-J	.
-8G- 8B- 8e-L	8gg-L	8b-L	.
+8G- 8B- 8e-L	8gg-SSL	8b-L	.
 8G- 8B- 8e-	8dd	8b-	.
 8G- 8B- 8e-J	8ee-J)	8b-J	.
 =51	=51	=51	=51

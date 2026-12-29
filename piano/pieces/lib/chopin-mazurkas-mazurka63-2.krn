@@ -16,7 +16,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*k[b-e-a-d-]
 *f:	*f:	*f:
 *M3/4	*M3/4	*M3/4
-*MM120	*MM120	*MM120
+*MM100	*MM100	*MM100
 =1-	=1-	=1-
 *ped	*	*
 4C	4r	p
@@ -202,10 +202,12 @@
 =25	=25	=25	=25
 *^	*	*	*
 !LO:TX:a:i:t=m.d.	!	!LO:TX:i:b:t=riten.	!	!
+*rh	*	*	*	*
 (8A-L	4rGG	2d- (>2e-	2ryy	.
 8G	.	.	.	.
 8F	4rGG	.	.	.
 8GJ	.	.	.	.
+*Xrh	*	*	*	*
 4ryy	4EE-^ 4E-^)	4f	[4d-	.
 *v	*v	*	*	*
 !!LO:LB:g=original

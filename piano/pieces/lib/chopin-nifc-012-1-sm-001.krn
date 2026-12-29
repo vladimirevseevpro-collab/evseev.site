@@ -18,6 +18,7 @@
 *B-:	*	*B-:	*	*
 *kcancel	*	*kcancel	*	*
 *M4/4	*	*M4/4	*	*
+*MM116	*MM116	*MM116	*MM116	*MM116
 *met(c)	*	*met(c)	*	*
 =1	=1	=1	=1	=1
 *ped	*	*	*	*
@@ -561,6 +562,7 @@
 1e-; 1c 1F	.	1a;)	.	.
 !!LO:PB:g=original
 =33||	=33||	=33||	=33||	=33||
+*MM108	*MM108	*MM108	*MM108	*MM108
 *	*	*I"THEME.	*	*
 *M6/8	*	*M6/8	*	*
 !	!	!LO:TX:a:B:t=Allegro moderato.	!	!
@@ -1568,6 +1570,7 @@
 8r	.	(>8gg-X^<	.	.
 !!LO:PB:g=original
 =119||	=119||	=119||	=119||	=119||
+*MM56	*MM56	*MM56	*MM56	*MM56
 *k[b-e-a-d-g-]	*	*k[b-e-a-d-g-]	*	*
 *ped	*	*	*	*
 !	!	!LO:TX:a:t=[quarter].=43.	!	!
@@ -2242,6 +2245,7 @@
 .	.	48anJJJ)	.	.
 !!LO:LB:g=original
 =147||	=147||	=147||	=147||	=147||
+*MM132	*MM132	*MM132	*MM132	*MM132
 *kcancel	*	*kcancel	*	*
 *k[b-e-]	*	*k[b-e-]	*	*
 *^	*	*	*	*

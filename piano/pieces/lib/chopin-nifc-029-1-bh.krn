@@ -16,6 +16,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*	*
 *A-:	*A-:	*	*
 *M4/4	*M4/4	*	*
+*MM160	*MM160	*MM160	*MM160
 *met(c)	*met(c)	*	*
 =1	=1	=1	=1
 *Xtuplet	*Xtuplet	*	*
@@ -312,7 +313,7 @@
 12E-J	12a-J	.	.
 12BB-L\	12gL\	.	.
 12d-X	12ff	.	.
-12GJ	12eenJ	.	.
+12E-J	12eenJ	.	.
 12DnL\	4ee-X)	.	[
 12d-X	.	.	.
 12E-J	.	.	.
@@ -462,7 +463,7 @@
 .	12e-	12ccn	.	.
 .	12A-J	12ee-J	.	.
 *	*ped	*	*	*
-4D-y	12D-yL\	12dd--L\	.	.
+4Dny	12DnyL\	12dd--L\	.	.
 .	12f-	12cc-X	.	.
 *	*Xped	*	*	*
 .	12A-J	12ff-J	.	.
@@ -569,6 +570,7 @@
 4rBBB	4AA-<^>/	.	.
 4GG^<\	4ryy	.	.
 =35	=35	=35	=35
+*MM100	*MM100	*MM100	*MM100
 !	!LO:TX:a:i:t=sostenuto.	!	!
 4rD	(>/2c	.	f
 *ped	*	*	*
@@ -1113,6 +1115,7 @@
 .	16qqc#X/LL	.	.
 .	16qqd/JJ	.	[
 =83	=83	=83	=83
+*MM160	*MM160	*MM160	*MM160
 12AA-L\	(>12e-M>^<L/	.	.
 12c	12dn	.	.
 12E-J	12e-J	.	.
@@ -1129,7 +1132,7 @@
 !!LO:PB:g=original
 =84	=84	=84	=84
 12AA-L\	(>12e-M>^<L/	.	.
-12c	12d-	.	.
+12c	12d	.	.
 12E-J	12e-J	.	.
 .	.	.	<
 12DnL\	12cc\L	.	.
@@ -1576,7 +1579,7 @@
 .	12e-	12ryy	12ccny	.	.
 .	12A-J	6ee-/	12ee-J	.	.
 2.ryy	12DnL\	.	12dd--L\	.	.
-.	12en^>	12ryy	12ccn	.	.
+.	12en^>	12ryy	12cc-	.	.
 !	!	!LO:N:vis=6	!	!	!
 .	12A-J	12een/	12eenJ	.	.
 .	8f\	8ryy	8ff\)	.	.

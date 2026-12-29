@@ -16,7 +16,7 @@
 *k[f#]	*k[f#]	*
 *G:	*G:	*
 *M2/4	*M2/4	*
-*MM104	*MM104	*
+*MM80	*MM80	*MM80
 !	!	!LO:DY:t=%s legato
 4r	16r	p
 .	(16dLL	.
@@ -58,8 +58,8 @@
 .	.	16g#J	.
 !	!LO:N:vis=8	!	!
 16GLL	[[16G	8.aJ)	.
-16cJJ	16c	.	.
-4c 4e	4G]]	.	.
+16cJJ	[16c	.	.
+4c] 4e	4G]]	.	.
 .	.	(16aLL	.
 .	.	16ccc')	.
 .	.	16bb'JJ	.
@@ -477,9 +477,9 @@
 .	32ddd	.
 .	32ccc#JJJ	.
 8r	32dddLLL	.
-.	32eee	.
-.	32fff#	.
-.	32eeeJJJ	.
+.	32ccc#	.
+.	32ddd	.
+.	32ccc#JJJ	.
 4r	32dddLLL	.
 .	32ccc#	.
 .	32bb	.
@@ -658,7 +658,7 @@
 16AJJ	.	.	.
 16F#LL	8DJ]	8d) 8ddJ)	.
 16A	.	.	.
-16G	8D	8e 8cc#t	.
+16G	8D	8eT 8cc#t	.
 16AJJ	.	.	.
 *v	*v	*	*
 .	(bq16LL	.
@@ -1191,7 +1191,7 @@
 16r	(8.ggL	<
 (16BnLL	.	.
 16d	.	.
-16gJJ)	16ffnJk)	.
+16fnJJ)	16ffnJk)	.
 *clefF4	*	*
 16r	(16ee-LL	.
 (16cLL	16dd	.
@@ -2222,13 +2222,13 @@
 !	!LO:N:vis=8	!	!
 16GGLL	[[16GG	.	.
 16AAJJ	[16AA	.	.
-4AA] [4F#z	4GG__	16cccLL]	.
+4AA_ [4F#z	4GG__	16cccLL]	.
 .	.	16bb'	.
 .	.	16aa'	.
 .	.	16gg'JJ	.
 !!LO:LB:g=original
 =195	=195	=195	=195
-2AA 2F#_	(2GG]	16ff#'LL	>
+2AA_ 2F#_	(2GG_	16ff#'LL	>
 .	.	16ee'	.
 .	.	16dd'	.
 .	.	16cc'JJ	.
@@ -2237,7 +2237,7 @@
 .	.	16g'	.
 .	.	16f#'JJ	.
 =196	=196	=196	=196
-2AA) 2F#]	2GG	(16eLL	p
+2AA]) 2F#]	2GG]	(16eLL	p
 .	.	16d	.
 .	.	16c#	.
 .	.	16dJJ	.
@@ -2258,8 +2258,8 @@
 8G' 8g'))	8b')	.
 8r	8r	.
 4dd 4ff#	16r	pp
-.	(16dddLL	.
-.	16eee#	.
+.	(16ddd#LL	.
+.	16eeen	.
 .	16cccJJ)	.
 =199	=199	=199
 ((2dd 2ff#	(4.ccc	.

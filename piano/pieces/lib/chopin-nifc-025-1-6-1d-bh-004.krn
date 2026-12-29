@@ -419,7 +419,7 @@
 8dn`>J 8A-`>	[<8ddn	8a- 8f	.
 =37	=37	=37	=37
 8C`>L	8dd]	8re	.
-8c`>J	4cc	8g 8e	.
+8c`>J 8G`>	4cc	8g 8e	.
 8BBn`>L	.	8re	.
 8d`>J 8A-X`>	4dd	8a-X 8f	.
 8C`>L	.	8re	>
@@ -546,7 +546,7 @@
 8C`>L	8bb]	8r	]
 8f`>J 8A`>	4aa)	8ff 8a	.
 8C`>L	.	8ra	.
-8e`>J 8A`>	(4eee	8aa 8cc	<
+8e`>J 8A`>	(4eee	8aa 8ee	<
 8BB`>L	.	8ra	.
 8d`>J 8F`>	4ddd	8aa 8dd	.
 8EE`>L<	.	8ra	.
@@ -579,7 +579,7 @@
 8AA`>L	.	8ra	.
 8c`>J 8E`>	4aa	8ee 8a	<
 8BB`>L	.	8ra	.
-8d`>J 8E`>	4ee	8b 8e	.
+8d`>J 8G#X`> 8E`>	4ee	8b 8e	.
 *ped	*	*	*
 8C#X`>L	.	8ra	.
 *Xped	*	*	*
@@ -601,7 +601,7 @@
 !!LO:LB:g=original
 =54	=54	=54	=54
 8AA`>L<	8r	8rcccyy	p
-8A`>J 8E`>	(2..a^	8c	.
+8A`>J 8E`>	[(2..a^	8c	.
 8D`>L	.	8rd	.
 8A`>J 8F`>	.	8f 8d	.
 8AA`>L<	.	8rd	.
@@ -609,7 +609,7 @@
 8D`>L	.	8rd	.
 8A`>J 8F`>	.	&(>8f 8d	.
 =55	=55	=55	=55
-8AA`>L<	4.a&)	8rc	pp
+8AA`>L<	4.a&)]	8rc	pp
 8A`>J 8E`>	.	4e 4c	.
 *ped	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!
@@ -630,7 +630,7 @@
 *ped	*	*	*
 8AA`>L<	8b]	8g#X]L 8d]	.
 *Xped	*	*	*
-8A`>J 8E`>	2..a)	8cJ	.
+8A`>J 8E`>	[2..a)	8cJ	.
 8D`>L	.	8rc	.
 8A`>J 8F`>	.	8f 8d	.
 8AA`>L<	.	8rd	.
@@ -640,7 +640,7 @@
 !!LO:LB:g=original
 =57	=57	=57	=57
 *	*	*	*^
-8AA`>L<	(4.a)	8rc	.	.
+8AA`>L<	(4.a)]	8rc	.	.
 !	!	!	!	!LO:HP:a
 8A`>J 8E`>	.	8e 8c	.	<
 8C`>L	.	8rd	.	.
@@ -710,10 +710,10 @@
 8EE`>L<	.	.
 *Xped	*	*
 !	!LO:TX:t=P:cross-measure beam:problem	!
-8Bn`>J 8E`>	([8g#X 8d	]
+8Bn`>J 8E`>	([8g#X [8d	]
 =61	=61	=61
 *	*^	*
-8AA`>L<	8g#X)]	8dL	.
+8AA`>L<	8g#X)]	8dL]	.
 8A`>J 8E`>	2a	8cJ	.
 !	!LO:TX::t=dimin._:problem:dynamics with extention lines:problem	!	!
 !	!	!	!LO:HP:i:t=dimin.

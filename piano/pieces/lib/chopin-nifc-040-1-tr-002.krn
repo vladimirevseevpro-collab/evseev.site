@@ -16,6 +16,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M3/4	*M3/4	*
+*MM80	*MM80	*MM80
 *	*	*
 =1	=1	=1
 !	!LO:TX:t=P:problem:"ALL. MAESTOSO." po lewej stronie akolady	!
@@ -211,7 +212,7 @@
 .	8ccL 8g 8c	.
 4.E-\ 4.EE-\	8cc 8a- 8c	.
 .	8cc 8f 8c	.
-.	8b- 8f# 8B-	]
+.	8b- 8fn 8B-	]
 8D\ 8DD\)	8b-J 8f# 8B-	.
 =24	=24	=24
 !	!	!LO:HP:b=2 
@@ -243,7 +244,7 @@
 *	*v	*v	*
 =27	=27	=27
 8CCL 8CCC	8ccL 8e-)	.
-16rFF	8g 8e- 8G	.
+16rFF	8g 8e- 8c 8G	.
 16GGJk 16GGG	.	.
 4.E-/ 4.EE-/	8g 8c 8G	.
 .	8g 8c 8G	.
@@ -285,7 +286,7 @@
 .	.	8g- 8c	.
 !LO:S:s=1:note:problem:note-level slur	!	!	!
 4.AA- 4.AAA-)	8b-L	8g- 8c	.
-.	8a-	8g-	.
+.	8a-	8g- 8c	.
 .	8dd	8f 8d-X	.
 (>8AA- 8AAA-	8ccJ	8fJ 8d-	.
 =32	=32	=32	=32
@@ -595,7 +596,7 @@
 16EE-	16E-<	.
 16DDJJ	16D<JJ	.
 =56	=56	=56
-8CC\L	8C</)	]
+8CC\L 8CCC	8C</)	]
 16rFF	8g 8e- 8c 8G<	.
 16GGJk 16GGG	.	.
 4.E-\ 4.EE-\	8gL 8c 8G<	.
@@ -822,7 +823,7 @@
 .	.	16f	.
 8E-J	.	16e-	.
 .	.	16b-JJ	.
-*v	*v	*	*
+*	*v	*v	*
 =81	=81	=81
 8dnL 8Bn	16ddnLL 16bn	.
 .	16bb-X 16gg	.
@@ -854,7 +855,7 @@
 8fL 8c 8F	8ee-L 8a	.
 8fJ 8c 8F	8ee-J 8a	.
 =84	=84	=84
-8fL 8c 8F	8dd-L 8an	.
+8fL 8c 8F	8ee-L 8an	.
 16fL 16B-	16ddnL 16b-	.
 16fJJ 16An	16ddJJ 16b-	.
 8enL 8G#X	8ddL 8bn	.
@@ -1039,7 +1040,7 @@
 *	*v	*v	*
 !!LO:PB:g=original
 =100	=100	=100
-8dnL 8Bn	4dd- 4bn	[
+8dnL 8Bn	4ddn 4bn	[
 8E-	.	.
 8e- 8c	4ee- 4cc)	.
 8E-	.	.

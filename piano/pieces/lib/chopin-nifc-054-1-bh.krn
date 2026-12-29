@@ -17,6 +17,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *E:	*E:	*
 *M3/4	*M3/4	*
+*MM312	*MM312	*MM312
 *	*	*
 =1	=1	=1
 !	!	!LO:DY:rj
@@ -557,7 +558,7 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 =119	=119	=119
 *^	*	*
 *	*^	*	*
-4CC#:\	2.AA#X:	4G#:/)	8enL	.
+4CC#:\	[2.AA#X:	4G#:/)	8enL	.
 .	.	.	8d#	.
 4ryy	.	2ryy	8c#	.
 .	.	.	8B	.
@@ -566,7 +567,7 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 *	*v	*v	*	*
 *v	*v	*	*
 =120	=120	=120
-2.E 2.AA#X	8F#<L	.
+2.E 2.AA#X]	8F#<L	.
 .	8F##X<	.
 .	8A#X<	.
 .	8G#<	.
@@ -1375,7 +1376,7 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 4e\	.	.	8b	.
 .	.	8bb	8bb	.
 4c#\	.	4ryy	8g#	.
-.	.	.	8bJ	.
+.	.	.	8a#J	.
 =267	=267	=267	=267	=267
 4F#\	2.F#/	4.ff#/	8dd#\L	.
 .	.	.	8f#\	.
@@ -1461,11 +1462,11 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 !	!LO:N:vis=2	!
 !	!	!LO:DY:b=2
 !	!	!LO:DY:rj
-4BBB'<\)	2.B<_/ 2.A<] 2.D#<)	fz
+4BBB'<\)	2.B<]/ 2.A<] 2.D#<)	fz
 4rEE	.	.
 4rEE	.	.
 =282	=282	=282
-2.B] 2.F# 2.BB	(>2.a 2.d#	>
+2.B 2.F# 2.BB	(>2.a 2.d#	>
 =283	=283	=283
 4B 4E	4g# 4e)	.
 *Xped	*	*
@@ -1536,10 +1537,10 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 4.BB\	4.e/	.
 8B\	8b/	.
 =301	=301	=301
-2.B	[>2.b	[
+[2.B	[>2.b	[
 =302	=302	=302
 *^	*^	*
-[>2.B	2A	[>2.b]	2a	.
+_>2.B	2A	[>2.b]	2a	.
 .	4G#	.	4g#	.
 =303	=303	=303	=303	=303
 2.B]	2.G#]	2.b]	2.g#	<
@@ -1701,7 +1702,7 @@ N(<2.e:)	[>2.A#X: [<2.F#: 2.C#:	8eenL	.
 (>4b^>	2.e 2.c#	(>8dddd#L	<	>
 .	.	8bbb#X	.	.
 4a	.	8dddd#	.	.
-.	.	8cacc#	.	.
+.	.	8cccc#	.	.
 4cc#	.	8aaa	.	.
 .	.	8eeeJ	.	.
 *	*	*X8va	*	*
@@ -1994,6 +1995,7 @@ N(>8AA#XL\	4rcc	.
 .	8g#)	.
 =393	=393	=393
 *ped	*	*
+*MM200	*MM200	*MM200
 !	!LO:TX:a:i:t=più lento.	!
 (>4CC#	(>2.g#	p
 4GG#	.	.
@@ -2581,7 +2583,7 @@ N(>8AA#XL\	4rcc	.
 =484	=484	=484	=484
 *	*	*^	*
 4A#X\	2C#/]	2a#X	2.f#]	<
-4.c#]	.	.	.	.
+4.c#	.	.	.	.
 .	4ryy	4b#X	.	.
 *Xped	*	*	*	*
 8C#)	.	.	.	.
@@ -3303,6 +3305,7 @@ N(>8AA#XL\	4rcc	.
 !!LO:LB:g=original
 =601	=601	=601
 *^	*	*
+*MM312	*MM312	*MM312	*MM312
 !	!	!LO:TX:b:B:t=a tempo.	!
 !	!	!LO:TX:a:B:t=Tempo 1|o.	!
 !	!	!	!LO:DY:rj
@@ -3459,7 +3462,7 @@ N(>8AA#XL\	4rcc	.
 4e	4G#	4ee)	4g#	[
 *	*	*v	*v	*
 =633	=633	=633	=633
-8BBL	[<2.EE	(>2.b 2.e 2.B	.
+8BBL	[<2.EE	(>2.b [2.e 2.B	.
 !	!	!LO:TX:i:t=sempre	!
 8C#	.	.	.
 8BB	.	.	.
@@ -3467,7 +3470,7 @@ N(>8AA#XL\	4rcc	.
 8BB	.	.	.
 8C#J	.	.	.
 =634	=634	=634	=634
-8BBL	2.EE_	2.cc# 2.e 2.c#	.
+8BBL	2.EE_	2.cc# 2.e] 2.c#	.
 8C#	.	.	.
 8BB	.	.	.
 8C#	.	.	.
@@ -3567,8 +3570,8 @@ N(>8AA#XL\	4rcc	.
 =652	=652	=652
 2.ddn> 2.a>	2.ccc#^> 2.ff#^>	.
 =653	=653	=653
-4dd#> 4g#>	4bb'> 4ffn'>	.
-4dd#> 4b>	4gg#'> 4ee'>	.
+4dd> 4g#>	4bb'> 4ff#'>	.
+4dd> 4b>	4gg#'> 4ee'>	.
 4cc#> 4a>	4aa'> 4ee'>	.
 =654	=654	=654
 4a> 4dn>	4ff#'> 4ddn'>	.
@@ -4566,7 +4569,7 @@ N[<2.Bn 2.Dn	[<2.g [<2.f	.
 =843	=843	=843
 2.g	8fffL	.
 .	8eee-	.
-.	8ded	.
+.	8ddd	.
 .	8ccc	.
 .	8bb-	.
 .	8aanJ	.
@@ -5222,14 +5225,14 @@ N[<2.Bn 2.Dn	[<2.g [<2.f	.
 !!LO:PB:g=original
 =917	=917	=917
 !	!	!LO:HP:i:t=dim.
-4b> 4dd#>	4bbb 4fff#	>
-4b>\ 4e#X>\	4ggg#/ 4dddn/	.
+4bb> 4ddd#>	4bbb 4fff#	>
+4bb>\ 4ee#X>\	4ggg#/ 4dddn/	.
 !LO:TX:a:i:t= e rallent:dur=27q:ext=ud:ext2=s:problem:text with extension lines	!	!
-4a> 4f#>	4aaa 4ccc#	.
+4aa> 4ff#>	4aaa 4ccc#	.
 =918	=918	=918
-4a> 4d#X>	4fff# 4ccc#	.
-4G#> 4g#>	4ggg# 4bb#X	.
-4g#> 4c#>	4eee 4ccc#	.
+4aa> 4dd#X>	4fff# 4ccc#	.
+4gg#> 4g#>	4ggg# 4bb#X	.
+4gg#> 4cc#>	4eee 4ccc#	.
 =919	=919	=919
 4gn> 4e>	4ccc# 4aa#X	.
 4f#> 4B>	4ddd# 4bb	.
@@ -5291,6 +5294,7 @@ N[<2.Bn 2.Dn	[<2.g [<2.f	.
 .	8eJ	.
 =929	=929	=929
 *ped	*	*
+*MM336	*MM336	*MM336
 (>4EEE/	8BL	.
 .	8e	.
 4BBB/	8b 8g#	.

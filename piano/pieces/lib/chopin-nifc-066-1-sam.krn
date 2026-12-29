@@ -17,6 +17,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *c#:	*c#:	*
 *M2/2	*M2/2	*
+*MM168	*MM168	*MM168
 *met(c|)	*met(c|)	*
 =1	=1	=1
 !	!	!LO:DY:rj
@@ -1048,13 +1049,14 @@
 *Xped	*	*
 .	16G#<JJ)	.
 .	(<16d#LL	.
-.	16B##X	.
+.	16B#X	.
 .	16g#	.
 .	16G#<JJ)	.
 *kcancel	*kcancel	*
 =41||	=41||	=41||
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
 *ped	*	*
+*MM60	*MM60	*MM60
 !LO:TX:i:a:t=pesani.	!LO:TX:B:a:t=Largo.	!
 (>12DD-\L	1rdd	.
 .	.	<
@@ -1088,6 +1090,7 @@
 !!LO:PB:g=original
 =43||	=43||	=43||
 *ped	*	*
+*MM88	*MM88	*MM88
 !LO:TX:a:i:t=sotto voce.	!LO:TX:a:B:t=Moderato cantabile.	!
 12AA-] 12DD-L	2a-/	.
 (>12A-	.	.
@@ -1909,6 +1912,7 @@
 =83||	=83||	=83||
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *ped	*	*
+*MM176	*MM176	*MM176
 !	!LO:TX:a:B:t=Presto.	!
 (>12C#L	16r	.
 !	!	!LO:DY:rj

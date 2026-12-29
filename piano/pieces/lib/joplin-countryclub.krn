@@ -8,7 +8,7 @@
 **kern	**kern	**dynam
 *staff2	*staff1	*staff1/2
 *Ipiano	*Ipiano	*Ipiano
-*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E2,E,E2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E2,E,E2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E2,E,E2]
+*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E1,E,E2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E1,E,E2]	*>[I,A,A1,A,A2,B,B1,B,B2,C,D,D1,D,D2,E,E1,E,E2]
 *>norep[I,A,A2,B,B2,C,D,D2,E,E2]	*>norep[I,A,A2,B,B2,C,D,D2,E,E2]	*>norep[I,A,A2,B,B2,C,D,D2,E,E2]
 *>I	*>I	*>I
 =1-	=1-	=1-
@@ -570,7 +570,7 @@
 .	16ffJk dd)	.
 8CL	(16ff#LK dd#	.
 .	8.ggJ ee)	.
-8cJ B-	.	.
+8eJ c B-	.	.
 =75	=75	=75
 8GL	(8.eeL cc	.
 8eJ c B-	.	.

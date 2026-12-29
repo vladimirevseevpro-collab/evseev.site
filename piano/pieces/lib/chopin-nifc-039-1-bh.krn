@@ -14,6 +14,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *c#:	*c#:	*
 *M3/4	*M3/4	*
+*MM330	*MM330	*MM330
 *	*	*
 =1	=1	=1
 *Xtuplet	*	*
@@ -268,7 +269,7 @@
 4E'>	.	.
 4C#'<	.	.
 =59	=59	=59
-4BB#X'>\	(>2.g# 2.d# 2.B<	.
+4BB#X'>\	(>2.g# 2.d# 2.G#<	.
 4AA#X'>\	.	.
 4GG#'>\	.	.
 =60	=60	=60
@@ -284,7 +285,7 @@
 =62	=62	=62
 *^	*	*
 4A#X/	4E'<	2.f##X	.
-4f#X>\	4D#'<	.	.
+4f##X>\	4D#'<	.	.
 4e>\	4C#'<	.	.
 *v	*v	*	*
 =63	=63	=63
@@ -445,7 +446,7 @@
 =95	=95	=95	=95
 4AA 4AAA	2.ccc# 2.aan	4ee^<	.
 4C# 4CC#	.	4ddn	.
-4D# 4DD#	.	4cc#	.
+4Dn 4DDn	.	4cc#	.
 =96	=96	=96	=96
 2E 2EE	2.bb 2.gg#	4ee^<	.
 .	.	4cc#	.
@@ -539,7 +540,7 @@
 4A#X	.	.	.
 4G#	.	.	.
 =120	=120	=120	=120
-4c#	2.F##X 2.GG#_<	2.d#	.
+4c#	2.F##X 2.GG#_<	2.e	.
 4B#X	.	.	.
 4A#X	.	.	.
 *v	*v	*	*
@@ -651,7 +652,7 @@ N[<4F#	.	.	.
 2.EE-X\_> 2.EEE-X\]	2.e-X_> 2.d-X< 2.Gn<	p
 =149	=149	=149
 *^	*	*
-4A-X	2.EE-X_> 2.AAA	2.e-_> 2.cn	.
+4A-X	2.EE-X_> 2.AAA-	2.e-_> 2.cn	.
 4Gn	.	.	.
 4Fn	.	.	.
 =150	=150	=150	=150
@@ -676,6 +677,7 @@ N[<4E-X	.	.	.
 4D-X	.	.
 *kcancel	*kcancel	*kcancel
 =155||	=155||	=155||
+*MM264	*MM264	*MM264
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
 !	!LO:TX:a:i:t=meno mosso	!
 !	!LO:TX:b:i:t=sostenuto	!
@@ -1265,7 +1267,7 @@ N[<4E-X	.	.	.
 8ggn	8bbb-	.
 8dd-	8eee-	.
 8b-	8ddd-	.
-8e-	8gg-	.
+8e-	8ggn	.
 8b-J	8ddd-J	.
 =254	=254	=254
 8dd-L	8eee-L	.
@@ -1312,10 +1314,10 @@ N[<4E-X	.	.	.
 (<8DD-\L	(>8F<L	.
 8AA-J	8c-X<J	.
 =260	=260	=260
-8D-L	8d-L	.
+8C-L	8d-L	.
 8F	8f	<
 8A-	8cc-X	.
-8d-	8dd-	.
+8c-	8dd-	.
 *clefG2	*	*
 8f	8ff	.
 8a-J	8ccc-XJ	.
@@ -1345,9 +1347,9 @@ N[<4E-X	.	.	.
 8cc-X\L	8ddd-L	.
 8ee-	8ggg-	.
 8cc-	8ddd-	.
-8a-	8ccc	.
+8a-	8ccc-	.
 8d-	8ee-	.
-8a-J	8cccJ	.
+8a-J	8ccc-J	.
 =265	=265	=265
 8cc-XL	8ddd-L	.
 8dd-\	8fff	.
@@ -1371,10 +1373,10 @@ N[<4E-X	.	.	.
 (<8DD-\L	(>8F<L	.
 8AA-J	8c-X<J	.
 =268	=268	=268
-8D-L	8d-L	<
+8C-L	8d-L	<
 8F	8f	.
 8A-	8cc-X	.
-8d-	8dd-	.
+8c-	8dd-	.
 *clefG2	*	*
 8f	8ff	.
 8a-J	8ccc-XJ	.
@@ -1457,14 +1459,14 @@ N[<4E-X	.	.	.
 *	*	*v	*v
 =277	=277	=277
 8g-L	8aa-\L	<
-8ee-	8eee-	.
+8cc	8eee-	.
 8g-	8aa-	.
 8e-	8gg-	.
 8A-	8cc	.
 8e-J	8gg-J	.
 =278	=278	=278
 8g-L	8aa-\L	.
-8ee-	8eee-	.
+8cc	8eee-	.
 8g-	8aa-	.
 8e-	8gg-	.
 8A-	8cc	.
@@ -1580,7 +1582,7 @@ N[<4E-X	.	.	.
 4r	4r	.
 4r	4r	.
 =296	=296	=296
-2.D-\ 2.AA-\ 2.DD-\	(>2.f 2.d-X 2.c 2.F<	f
+2.D-\ 2.AA-\ 2.DD-\	(>2.f 2.d-X 2.c- 2.F<	f
 *Xped	*	*
 .	.	.
 =297	=297	=297
@@ -1842,7 +1844,7 @@ N[<4E-X	.	.	.
 4rBB	8c#	.
 .	8eJ	.
 =345	=345	=345
-4f#X 4G#	(>8a#XL	.
+4f##X 4G#	(>8a#XL	.
 .	8b#X	.
 4r	8dd#	.
 .	8cc#	.
@@ -1923,6 +1925,7 @@ N[<4E-X	.	.	.
 4A 4AA	4aa 4a	[
 4A 4AA	4aa 4a	.
 =367	=367	=367
+*MM393	*MM393	*MM393
 !	!LO:TX:a:B:t=tempo Iᵒ.	!
 2.c# 2.C#	2.ccc# 2.cc#	ff
 =368	=368	=368
@@ -2051,7 +2054,7 @@ N[>4A	.	4ryy	.
 4E'>	.	.
 4C#'<	.	.
 =401	=401	=401
-4BB#X'>\	2.g# 2.d# 2.B<	.
+4BB#X'>\	2.g# 2.d# 2.G#<	.
 4AA#X'>\	.	.
 4GG#'>\	.	.
 =402	=402	=402
@@ -2067,7 +2070,7 @@ N[>4A	.	4ryy	.
 =404	=404	=404
 *^	*	*
 4A#X	4E'<	2.f##X	.
-4f#X>\	4D#'<	.	.
+4f##X>\	4D#'<	.	.
 4e>\	4C#'<	.	.
 *v	*v	*	*
 =405	=405	=405
@@ -2211,7 +2214,7 @@ N[>4A	.	4ryy	.
 =433	=433	=433	=433
 4AA 4AAA	2.ccc# 2.aa	4ee^<	[ f
 4C# 4CC#	.	4ddn	.
-4D# 4DD#	.	4cc#	.
+4Dn 4DDn	.	4cc#	.
 =434	=434	=434	=434
 2E 2EE	2.bb 2.gg#	4ee^<	.
 .	.	4cc#	.
@@ -2229,7 +2232,7 @@ N[>4A	.	4ryy	.
 4AA 4AAA	.	4b-X	.
 4BB-X 4BBB-X	4ryy	4a	.
 =438	=438	=438	=438
-2C# 2CC#	2.ggn 2.ee	4ccn^<	.
+2Cn 2CCn	2.ggn 2.ee	4ccn^<	.
 .	.	4a	.
 4r	.	4gn	.
 =439	=439	=439	=439
@@ -2282,6 +2285,7 @@ N[>4A	.	4ryy	.
 4ryy	4rBB	4r	.
 *v	*v	*	*
 =448	=448	=448
+*MM264	*MM264	*MM264
 !	!LO:TX:a:i:t=meno mosso	!
 2.rD	(>/[>2.B<^>	.
 =449	=449	=449
@@ -2526,6 +2530,7 @@ N[>4A	.	4ryy	.
 4rGG	4rF<	.
 4rGG	4rF<	.
 =494	=494	=494
+*MM216	*MM216	*MM216
 !	!LO:TX:b:i:t=sotto voce	!
 !	!LO:TX:b:i:t=più lento	!
 2.rGG	(>2.BB<	.
@@ -2869,10 +2874,10 @@ N[>4A	.	4ryy	.
 8E#X	.	.
 8D#J	.	.
 =552	=552	=552
-8C##XL	4.gg# 4.cc# 4.b 4.g#	.
+8C##XL	4.gg# 4.cc## 4.b 4.g#	.
 8GG#	.	.
 8GGG#	.	.
-8GG#	8ff# 8cc# 8b 8f#	.
+8GG#	8ff# 8cc## 8b 8f#	.
 8GGG#	4ee#X\ 4cc#\ 4b\ 4e#X\	.
 8GG#J	.	.
 =553	=553	=553
@@ -3010,6 +3015,7 @@ N[>4A	.	4ryy	.
 4DD#/ 4DDD#/	4d# 4D#<	.
 4GG#/ 4GGG#/	4g# [>4G#<	.
 =573	=573	=573
+*MM330	*MM330	*MM330
 !	!LO:TX:a:i:t=con fuoco	!
 !	!LO:TX:a:B:t=tempo Iᵒ.	!
 8CC#\L	(>8G#</L]	.
@@ -3164,7 +3170,7 @@ N[>4A	.	4ryy	.
 !!LO:PB:g=original
 =591	=591	=591
 2a^> 2gn 2e 2c# 2A	8ggnL	.
-.	8eee 8ccc#	.
+.	8ggg 8ccc#	.
 .	8gg	.
 .	8bb#X	.
 4a 4g 4e 4A	8dddn	.
@@ -3209,7 +3215,7 @@ N[>4A	.	4ryy	.
 .	8c#	.
 .	8F##<	.
 *Xped	*	*
-.	8f##y 8e##J	]
+.	8f## 8eJ	]
 =597	=597	=597
 !	!LO:TX:t=P:problem:staccato pod 4G#<	!
 4GG#'>\ 4GGG#'>\	4g#'< 4e'< 4G#<'<)	.

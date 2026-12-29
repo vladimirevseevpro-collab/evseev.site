@@ -16,7 +16,7 @@
 *k[b-e-]	*k[b-e-]	*
 *g:	*g:	*
 *M3/4	*M3/4	*
-*MM180	*MM180	*
+*MM90	*MM90	*
 !	!LO:TX:b:t=larguido e rubato.	!
 !	!	!LO:DY:rj
 4r	4dd^>	p
@@ -596,7 +596,7 @@
 4EEn	.	.
 =97	=97	=97
 4DD	(4ff 4dd 4a	>
-4EE-	4een 4bn 4g#X	.
+4EEn	4een 4bn 4g#X	.
 !!!SIC@EN: 4EE- instead of 4EEn
 4AA)	4cc/ 4a/ 4eny/	.
 =98	=98	=98
@@ -663,7 +663,7 @@
 4EEn	.	.
 =113	=113	=113
 4DD	(4ff 4dd 4a	>
-4EE-	4een 4bn 4g#X	.
+4EEn	4een 4bn 4g#X	.
 !!!SIC@EN: 4EE- instead of 4EEn
 4AA	4cc/ 4a/ 4eny/	.
 =114	=114	=114

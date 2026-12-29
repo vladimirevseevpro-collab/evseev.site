@@ -12,7 +12,7 @@
 *k[]	*k[]	*
 *a:	*a:	*
 *M2/4	*M2/4	*
-*MM29	*MM29	*
+*MM29	*MM29	*MM29
 =1-	=1-	=1-
 *	*^	*
 !!LO:TX:b:i:t=una corda
@@ -255,7 +255,7 @@
 4EE 4GG# 4BB 4E	4E< 4G#< 4B< 4e [4g#	p	p
 *	*	*v	*v
 *Xped	*	*
-*MM100	*MM100	*
+*	*	*
 *	*cue	*
 !!LO:TX:a:B:t=non presto
 !	!LO:TUP:b	!
@@ -315,7 +315,9 @@
 !!LO:TX:a:rj:t=poco a poco tutte le corde
 !!LO:LB:g=original
 =21||	=21||	=21||
-*MM29	*MM29	*
+*MM100	*MM100	*MM100
+*	*	*
+*MM68	*MM68	*MM68
 *k[f#c#g#]	*k[f#c#g#]	*
 *M6/8	*M6/8	*
 *^	*^	*
@@ -374,6 +376,7 @@
 8f#	8aa	.
 8eJ)	8gg#J)	.
 =28	=28	=28
+*MM110	*MM110	*MM110
 !!LO:TX:a:B:t=Presto
 4e 4g# 4b 4dd	36ee 36eeeLLL	f >
 .	36ddd#	.

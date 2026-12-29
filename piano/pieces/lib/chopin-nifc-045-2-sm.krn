@@ -88,7 +88,7 @@
 8d#>\L	.	2reyy	2rb	.	.
 8c#>\	.	.	.	.	.
 8e>\	.	.	.	.	.
-8g#>\J)	.	.	.	.	.
+8f#>\J)	.	.	.	.	.
 *Xped	*	*	*	*	*
 4r	.	(>8g#L\	4gg#/ g#/	.	<
 .	.	8cc#/	.	.	.
@@ -334,7 +334,7 @@
 8BB-X/	.	4bb-X\ 4ggn\ 4b-X\	.	.
 8Gn\J	.	.	.	.
 8Fn\L	.	4gg\ 4ee-\ 4gn\	.	.
-8E\	.	.	.	.
+8E-\	.	.	.	.
 8B-X\	.	4bb-\ 4gg\ 4b-\	.	.
 8gn\J)	.	.	.	.
 .	.	.	.	.
@@ -664,7 +664,7 @@
 *	*	*^	*	*
 8r	.	1ddn\ 1b-X\	4ggn\ 4gn\	.	.
 !LO:SIC:v:s=8BBB-	!	!	!	!	!
-(>8BBBnX/L	.	.	.	.	.
+(>8BBB-X/L	.	.	.	.	.
 8FFn/	.	.	4ffn\ 4fn\	.	.
 8Dn/J	.	.	.	.	.
 8Cn\L	.	.	4dd\ 4b-\ 4dn\	.	.
@@ -970,7 +970,7 @@ N(<8DD#\L	.	4r	2rAyy	.	.
 8c#Xy\J 8E\	.	8gg\J 8b\	.	.
 8e\L 8A#X\	.	8cc#\L 8f#X\	.	.
 !LO:SIC:v:n=2:s=8F#	!	!	!	!
-8c#\ 8FX\	.	8ff#X\ 8a#X\	.	.
+8c#\ 8F#X\	.	8ff#X\ 8a#X\	.	.
 8e-X\ 8B-X\	.	8ccn\ 8g-X\	.	.
 8cn\J 8E-X\	.	8gg-X\J 8b-X\	.	.
 8e\L 8Any\	.	8cc\L 8fn\	.	.
@@ -1027,14 +1027,14 @@ N(<8DD#\L	.	4r	2rAyy	.	.
 8a\L 8d#\	.	8bb#X\L 8ff#X\	.	.
 8a#X\ 8e\	.	8ccc#X\ 8ff##X\	.	.
 !LO:SIC:v:n=1:s=8cc#	!	!	!	!
-8cc\ 8f##X\	.	8eee\ 8aa#X\	.	.
+8cc#X\ 8f##X\	.	8eee\ 8aa#X\	.	.
 8ee\J 8a#\	.	8fff##X\J 8ccc#\	.	.
 *	*	*8va	*	*
 !LO:SIC:v:n=1:s=8cc#	!	!	!	!
-8cc\L 8f##\	.	8eee\L 8aa#\	.	.
+8cc#\L 8f##\	.	8eee\L 8aa#\	.	.
 8ee\ 8a#\	.	8fff##X\ 8ccc#\	.	.
 !LO:SIC:v:n=2:s=8cc#	!	!	!	!
-8ff##X\ 8cc\	.	8aaa#y\ 8eee\	.	.
+8ff##X\ 8cc#\	.	8aaa#y\ 8eee\	.	.
 8aa#X\J 8ee\	.	8eeee\J 8fff##\)	.	.
 *	*	*X8va	*	*
 *clefF4	*	*	*	*

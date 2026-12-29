@@ -10,6 +10,8 @@
 !!!OMD: Allegro moderato.
 !!!OMD: M. M. [quarter] = 96.
 **kern	**kern	**fing	**dynam	**kern	**text	**dynam
+*>[A,A,B]	*>[A,A,B]	*>[A,A,B]	*>[A,A,B]	*>[A,A,B]	*>[A,A,B]	*>[A,A,B]
+*>norep[A,B]	*>norep[A,B]	*>norep[A,B]	*>norep[A,B]	*>norep[A,B]	*>norep[A,B]	*>norep[A,B]
 *part2	*part2	*	*part2	*part1	*	*part1
 *staff3	*staff2	*	*	*staff1	*	*
 *I"PIANO.	*I"PIANO.	*	*	*I"CANTO.	*	*
@@ -17,10 +19,12 @@
 *k[f#c#]	*k[f#c#]	*	*	*k[f#c#]	*	*
 *D:	*D:	*	*D:	*	*	*
 *M3/4	*M3/4	*	*	*M3/4	*	*
+*MM96	*MM96	*MM96	*MM96	*MM96	*MM96	*MM96
 *	*	*	*	*	*	*
 4r	4a	.	.	4r	.	.
 !LO:TX:t=𝄋	!LO:TX:a:t=𝄋	!	!	!LO:TX:a:t=𝄋	!	!
 =1||	=1||	=1||	=1||	=1||	=1||	=1||
+*>A	*>A	*>A	*>A	*>A	*>A	*>A
 !	!	!	!LO:DY:rj	!	!	!
 4AA	(8bbL	5	f	2.rdd	.	.
 .	8aa	4	.	.	.	.
@@ -241,6 +245,7 @@
 *	*	*	*	*	*v	*v	*
 !!LO:LB:g=original
 =29||	=29||	=29||	=29||	=29||	=29||	=29||
+*>B	*>B	*>B	*>B	*>B	*>B	*>B
 4AA	(8bbL	5	f	2.rdd	.	.
 .	8aa	4	.	.	.	.
 4g 4e 4A	8gg	5	.	.	.	.

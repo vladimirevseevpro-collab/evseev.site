@@ -16,6 +16,7 @@
 *k[b-e-]	*k[b-e-]	*
 *g:	*g:	*
 *M4/4	*M4/4	*
+*MM66	*MM66	*MM66
 *met(c)	*met(c)	*
 !!!Xfilter: slurcheck
 =1	=1	=1
@@ -57,7 +58,7 @@
 8e#X>L	8ee#XL	.
 8f#>	8ff#	.
 *Xtuplet	*	*
-12a-y>	12aa-y	.
+12a>	12aa	.
 12g>	12gg	.
 12e-X>J	12ee-XJ	.
 =5	=5	=5
@@ -81,6 +82,7 @@
 !LO:S:s=1:note:problem:note-level slur	!	!
 1d:) 1G 1D	[>1b-)	[
 =8||!	=8||!	=8||!
+*MM108	*MM108	*MM108
 *M6/4	*M6/4	*
 *	*	*
 *	*^	*
@@ -288,12 +290,12 @@
 [>2.F	2.f)	4rA	.
 .	.	(>4d'> 4B-	.
 .	.	4d'> 4B-)	.
-(>4F]	(>2.dd	4reB	.
+(>4F]	[(>2.dd	4reB	.
 4En\ 4EEn	.	(>4b-'> 4f 4d	.
 4F\ 4FF	.	4b-'> 4f 4d)	.
 =27	=27	=27	=27
 !LO:N:vis=2	!	!	!
-[>2.F#X\ [<2.FF#X)	4dd	4an 4e-	.
+[>2.F#X\ [<2.FF#X)	4dd]	4an 4e-	.
 .	8qdd/	.	.
 .	4cc	4a 4e-	<
 .	4bn	4a 4e-	.
@@ -394,7 +396,7 @@
 4d 4B- 4F	.	.
 *ped	*	*
 4EE-	(>4dd]	.
-4c 4G 4E-	4cc#	.
+4c 4G 4E-	4ccn	.
 *Xped	*	*
 4e- 4c 4G	4g\	.
 =35	=35	=35
@@ -472,6 +474,7 @@
 .	.	.	8cnJ	[
 *	*	*v	*v	*
 =40	=40	=40	=40
+*MM254	*MM254	*MM254	*MM254
 *ped	*	*	*
 4G'< 4GG	4ryy	4b-\ 4g\ 4B-\)	.
 !	!	!	!LO:DY:rj
@@ -555,8 +558,9 @@
 .	.	8G<J	.
 !!LO:PB:g=original
 =45	=45	=45	=45
+*MM291	*MM291	*MM291	*MM291
 !	!	!LO:TX:a:i:t=sempre più mosso.	!
-(>4r	[<2.E- [<2.C [<2.GG	8f#L	.
+(>4r	[<2.E- [<2.C [<2.GG	8fL	.
 .	.	8c	.
 [>2A^	.	8e-	.
 .	.	8F#X	.
@@ -847,7 +851,7 @@
 !	!LO:TX:t=P:mixed beam:problem	!
 2GG-] 2GGG-]	8b-L\	.
 .	8dd\	.
-.	8b-\	.
+.	8f#X\	.
 .	8d\	.
 *Xped	*	*
 (<4DD	8B-</	.
@@ -906,6 +910,7 @@
 2f] 2c]	.	.
 4c 4F	.	.
 =67	=67	=67
+*MM144	*MM144	*MM144
 2f 2c	2r	.
 4c 4F	4r	.
 4f 4c	4r	.
@@ -931,10 +936,10 @@
 *	*v	*v	*
 =69	=69	=69
 *ped	*	*
-(>4EE-\	2.e-	.
+(>4EE-\	[2.e-	.
 4BB-\	.	.
 4E-	.	.
-4G	4e-)	.
+4G	4e-)]	.
 4B-	(>4.ee-	.
 *Xped	*	*
 4e-)	.	.
@@ -1033,10 +1038,10 @@
 *ped	*	*
 (>4EE-\	[<2e-	.
 4BB-\	.	.
-4E-	4e-]	.
-4G	(>4.ee-	.
-4B-	.	.
-.	4ryy	.
+4E-	2e-]	.
+4G	.	.
+4B-	(>4.ee-	.
+.	.	.
 *Xped	*	*
 4e-)	.	.
 .	8dd	.
@@ -1109,7 +1114,7 @@
 !	!LO:TX:i:t=sempre.	!
 4e-)	4r	.
 4r	8gL	.
-.	8a	.
+.	8a-X	.
 *Xped	*	*
 !	!LO:TUP:a	!
 4r	(>12b-	.
@@ -1326,6 +1331,7 @@
 *clefF4	*	*	*
 !!LO:LB:g=original
 =94	=94	=94	=94
+*MM200	*MM200	*MM200	*MM200
 *	*	*^	*
 *	*	*	*^	*
 !	!	!LO:TX:a:B:t=A TEMPO.	!	!	!
@@ -1349,7 +1355,9 @@
 (>4EEn'>\	.	.	4en\ 4c	.
 4EE'>)\	.	.	4e\ 4c	.
 !	!LO:TX:b:B:t=M.G.	!	!	!
+*	*lh	*	*lh	*
 4r	(>2.een	4ra	2.e	.
+*	*Xlh	*	*Xlh	*
 (>4A'> 4En	.	(>4a'>\	.	.
 *Xped	*	*	*	*
 4A'> 4E)	.	4a'>)\	.	.
@@ -1357,7 +1365,9 @@
 *	*	*	*^	*
 *ped	*	*	*	*	*
 !	!LO:TX:b:B:t=M.G.	!	!	!	!
+*	*lh	*	*lh	*	*
 4r	2.dd)	4rg	2.d	2.ryy	.
+*	*Xlh	*	*Xlh	*	*
 (>4A'> 4En	.	(>4a'>\ 4f	.	.	.
 *Xped	*	*	*	*	*
 4A'> 4E)	.	4a'>)\ 4f	.	.	.
@@ -1412,7 +1422,9 @@
 (>4EEn'>\	.	(>4en'>\ 4c	.	<	.
 !	!LO:TX:b:B:t=M.G.	!	!	!	!
 4EE'>)\	.	4e'>\ 4c)	.	.	.
+*	*lh	*lh	*	*	*
 4r	2.een	2.e	4ryy	.	.
+*	*Xlh	*Xlh	*	*	*
 4c'> 4A 4En	.	.	4cc'>\ 4a	.	.<
 4c'> 4A 4E	.	.	4cc'>\ 4a	.	.
 .	.	.	.	[[	.
@@ -1421,7 +1433,9 @@
 *	*	*	*^	*
 !	!LO:TX:b:B:t=M.G.	!	!	!	!
 !	!	!	!	!	!LO:DY:rj
+*	*lh	*	*lh	*	*
 4r	2.ff#X	4ra	2.f#X	2.ryy	fz
+*	*Xlh	*	*Xlh	*	*
 4c'> 4A 4En	.	4cc'>\ 4a 4en	.	.	.
 4c'> 4A 4E	.	4cc'>\ 4a 4e)	.	.	.
 *Xped	*	*	*	*	*
@@ -1480,8 +1494,8 @@
 .	.	.	.	.	.	.
 *ped	*	*	*	*	*	*
 4r	2ff#X)	4ra	2f#X\	]	.	.
-4c 4A 4E	.	4dd#X 4cc 4a	.	.	.	.
-4c 4A 4E	8raa	4ryy	8rg	.	.	.
+[4c [4A [4E	.	4dd#X 4cc 4a	.	.	.	.
+4c] 4A] 4E]	8raa	4ryy	8rg	.	.	.
 *Xped	*	*	*	*	*	*
 .	(>8gg#	.	8g#\	.	.	.
 *	*	*	*	*v	*v	*
@@ -1494,8 +1508,8 @@
 .	.	.	.	.	.
 *ped	*	*	*	*	*
 4r	2ff#X)	4ra	2f#y\	.	.
-4c 4A 4E	.	4dd# 4cc 4a	.	.	.
-4c 4A 4E	8rdd	4ryy	8re	.	.
+[4c [4A [4E	.	4dd# 4cc 4a	.	.	.
+4c] 4A] 4E]	8rdd	4ryy	8re	.	.
 *Xped	*	*	*	*	*
 .	(>8gg#	.	8g#\	.	.
 =105	=105	=105	=105	=105	=105
@@ -1642,7 +1656,7 @@
 4EEn 4EEEn	2.bn 2.g#X 2.en 2.d	.
 4G#X 4BBn	.	.
 4Bny 4Eny	.	.
-4e- 4G#	2een\ 2cc#X 2g# 2en	.
+4d 4G#	2een\ 2cc#X 2g# 2en	.
 4B 4E	.	.
 *Xped	*	*
 4G# 4BB	4ee\ 4cc# 4g# 4e 4d	.
@@ -1660,7 +1674,7 @@
 =116	=116	=116
 *ped	*	*
 4BBn 4BBBn	2.fff#X 2.ccc#X 2.ff#X	.
-4An 4F#X	.	.
+4Bn 4F#X	.	.
 4d#X 4A	.	.
 4f#y 4Bny	2ggg#X 2ddd#X 2bbn	.
 4d# 4A	.	.
@@ -1695,7 +1709,7 @@
 =119	=119	=119
 *ped	*	*
 4EEn 4EEEn	4ff#X] 4f#X]	.
-4A#X 4En	4ff#m> 4f#	.
+4A#X 4En	4ff#m> 4f#m	.
 4c#X 4F#X	(>8ee#XL 8e#X	<
 *Xped	*	*
 .	8ff#J 8f#	.
@@ -1745,7 +1759,7 @@
 4d#X 4G#	4gg# 4g#	.
 =123	=123	=123
 *ped	*	*
-4C#X\ 4CC#X\	(>4gg#Xm 4g#X)	.
+4C#X\ 4CC#X\	(>4gg#Xm 4g#Xm)	.
 4G#X 4C#	8ff##XL 8f##X	<
 .	8gg# 8g#	.
 *Xped	*	*
@@ -1782,17 +1796,18 @@
 .	.	8B 8G#X	.
 !	!	!	!LO:HP:a
 .	.	8E#X	>
-.	.	8DnX	.
+.	.	8D#	.
 .	.	8BBnJ	.
 .	2ryy	8BL 8G#	.
 .	.	8E#	.
-.	.	8Dny	.
+.	.	8D#	.
 .	.	8BB	.
 .	4c-X	8A-X	.
 .	.	8FJ)	.
 *Xped	*	*	*
 *	*v	*v	*
 =126	=126	=126
+*MM278	*MM278	*MM278
 (<4BBB-	(>8B-L	.
 .	8A-X	.
 4D)/	8c-X	.
@@ -1872,7 +1887,7 @@
 4r	8g	.
 .	8cc-	.
 4r	8a-X	.
-.	8cc-J	.
+.	8ddJ	.
 4f 4d 4A-	8b-L	.
 .	8dd	.
 4r	8cc-X	.
@@ -1913,11 +1928,11 @@
 .	8aaa-X	.
 .	8cccc-X	.
 .	8fff	.
-.	8bbbny	.
+.	8bbb-y	.
 .	8aaa-J	.
 .	8ccccnL	.
 .	8fff	.
-.	8bbb#y	.
+.	8bbb-y	.
 .	8aaa-	.
 .	8cccc#X	.
 .	8fffJ	.
@@ -1936,18 +1951,18 @@
 .	8fffJ	.
 =136	=136	=136
 *^	*	*
-2.ccc 2.ee-\	4.ryy	8ffffL	.
+2.ccc 2.ee-\	2.aa-	8ffffL	.
 .	.	8dddd	.
 .	.	8cccc#X	.
-.	1aa-	8eeeen	.
+.	.	8eeeen	.
 .	.	8eeee-X	.
 .	.	8ccccnJ	.
-4bb-X 4dd)\	.	8bbbnL	.
+4bb-X 4dd)\	2.ryy	8bbbnL	.
 .	.	8dddd	.
 4r	.	8cccc#X	.
 .	.	8bbb-X	.
 4r	.	8aaa	.
-.	8ryy	8ccccnJ	.
+.	.	8ccccnJ	.
 *clefF4	*	*	*
 *v	*v	*	*
 !!LO:LB:g=original
@@ -2022,7 +2037,7 @@
 .	.	8bbnJ	.
 *clefF4	*	*	*
 *ped	*	*	*
-4ryy	4AA'>\	8cccL	.
+4ryy	4AA-'>\	8cccL	.
 .	.	8gg	.
 *clefG2	*	*	*
 (>4g	2c 2A-X	8bb-X	.
@@ -2517,7 +2532,7 @@
 8f	.	.
 8c	8r	.
 *Xped	*	*
-8A-J)	(>8ccc 8ee	.
+8A-J)	(>8ccc 8ee-	.
 =171	=171	=171
 *ped	*	*
 !	!LO:TUP:a	!
@@ -2972,6 +2987,7 @@
 .	8e-J	.
 !!LO:PB:g=original
 =194	=194	=194
+*MM112	*MM112	*MM112
 *	*^	*
 *	*	*^	*
 *	*	*	*^	*
@@ -3147,7 +3163,7 @@
 *Xped	*	*
 *	*tuplet	*
 !	!LO:TUP:a	!
-4f#y 4c	(>12ff#X'L 12a	.
+4f#y 4c 4A	(>12ff#X'L 12a	.
 .	12ee-' 12cc	.
 .	12dd'J 12cc)	.
 !	!LO:TUP:a	!
@@ -3161,6 +3177,7 @@
 .	16dd' 16cc	.
 .	16dd'JJ 16b-)	.
 =208||	=208||	=208||
+*MM232	*MM232	*MM232
 *M2/2	*M2/2	*
 *met(c|)	*met(c|)	*
 *ped	*	*
@@ -3396,7 +3413,7 @@
 .	4D	2ryy	8aa-L	.
 .	.	.	8aa- 8ee-	.
 .	4E-	.	8g	.
-.	.	.	8ggJ 8cc	.
+.	.	.	8ggJ 8ee-	.
 *v	*v	*	*	*
 =227	=227	=227	=227
 4D)	4f#X^>	8f#XL	.
@@ -3425,7 +3442,7 @@
 .	8dddJ 8ff#	.
 4En 4EEn	8ddL\	.
 .	8cc#X 8en	.
-4G	8c#X	.
+4G 4B-	8c#X	.
 .	8cc#J 8e)	.
 =230	=230	=230
 *	*^	*

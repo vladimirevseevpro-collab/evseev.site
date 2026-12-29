@@ -17,8 +17,9 @@
 *clefF4	*clefG2	*	*
 *k[b-e-a-d-]	*k[b-e-a-d-]	*	*
 *M3/4	*M3/4	*	*
-*> [A,A1,A,A2]	*> [A,A1,A,A2]	*	* [A,A1,A,A2]
-*>A	*>A	*	*>A
+*MM138	*MM138	*MM138	*MM138
+*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]
+*>I	*>I	*>I	*>I
 4r	8ee-L	.	p
 !	!LO:TX:i:t=con espressione.	!	!
 .	8ddnJ	.	.
@@ -324,6 +325,7 @@
 4r	8ccL	.	.
 .	8cc-XJ	.	.
 =34||:	=34||:	=34||:	=34||:
+*>A	*>A	*>A	*>A
 *^	*	*	*
 !	!	!LO:TX:i:a:t=con anima.	!	!
 *ped	*	*	*	*
@@ -678,7 +680,6 @@
 4r	(>4ff 4dd-	.	.
 !!LO:PB:g=original
 =67	=67	=67	=67
-*> [B]	*> [B]	*	* [B]
 *>B	*>B	*	*>B
 *^	*	*	*
 *	*	*^	*	*
@@ -956,7 +957,7 @@
 *^	*	*	*
 *	*	*^	*	*
 *ped	*	*	*	*	*
-4rByy	4FF\	2b- 2g)	4rB	.	.
+4rByy	4EE-\	2b- 2g)	4rB	.	.
 !	!	!	!LO:TX:a:B:t=ten.	!	!
 2B-	4B-	.	2d-^<	.	.
 .	4E-	(<12fL	.	.	.

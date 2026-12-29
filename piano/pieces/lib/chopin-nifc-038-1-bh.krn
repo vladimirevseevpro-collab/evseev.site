@@ -16,6 +16,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M6/8	*M6/8	*
+*MM80	*MM80	*MM80
 *ped	*	*
 !	!LO:TX:i:t=sotto voce.	!
 (<8c	(>\8cc	.
@@ -127,7 +128,7 @@
 8A 8C	.	[<8e	.
 *	*v	*v	*
 =18	=18	=18
-4A 4C	4cc 4e]	.
+4A 4C	4e 4e]	.
 8D	8bn 8f 8d	.
 .	8qbn/	.
 !	!LO:TX:t=P:arpeggio obejmuje także przednutkę:problem	!
@@ -185,7 +186,7 @@
 *	*^	*
 4c 4F	8.eeL	4.b-	.
 .	16ddK	.	.
-8c 8F	8ccJ	.	.
+8c 8F	8ccJ 8b-	.	.
 4c 4F	4.reeeyy	4ff 4a	.
 8B-	.	8dd/ 8f/	.
 *	*v	*v	*
@@ -274,7 +275,7 @@
 *^	*	*	*
 4.C	(<8.FFL	4.f	4A	.
 .	16EEK	.	.	.
-.	8DDJ	.	8A	.
+.	8DDJ 8C	.	8A	.
 !	!	!	!	!LO:HP:a
 4.C	4CC	4.a^>	4e 4B-	.
 .	8CC	.	8e 8B-	.
@@ -327,6 +328,7 @@
 =46	=46	=46
 *ped	*	*
 *	*8va	*
+*MM150	*MM150	*MM150
 !	!LO:TX:B:a:t=Presto con fuoco.	!
 !	!	!LO:DY:rj
 8AAL 8AAA	(>16aaaLL 16fff	ff
@@ -630,7 +632,7 @@
 16EJJ	.	]	.
 *Xped	*	*	*
 .	.	.	.
-16FLL	4cc 4a 4f- 4c	<	.
+16FLL	4cc 4a- 4f 4c	<	.
 16G	.	.	.
 16A-X	.	.	.
 16G	.	.	.
@@ -645,7 +647,7 @@
 16F	.	.	.
 16GJJ	.	.	.
 *Xped	*	*	*
-16A-XLL	8.ee-L 8.cc-X 8.a-X 8.d	.	.
+16A-XLL	8.ee-L 8.cc-X 8.a-X 8.e-	.	.
 16B-	.	.	.
 16c-X	.	.	.
 16B-	16ee-K 16e-	.	.
@@ -840,7 +842,7 @@
 4.B- 4.G	4e-X	.
 .	16c#XLL	.
 .	16dJJ	.
-4.A 4.F#X	16e-yLL	.
+4.A 4.F#X	16eLL	.
 .	16f#X	.
 .	16g	.
 .	16g#X	.
@@ -858,6 +860,7 @@
 .	16B-XJJ)	]]
 !!LO:LB:g=original
 =82	=82	=82
+*MM80	*MM80	*MM80
 !	!LO:TX:a:B:t=Tempo primo.	!
 4FF	(>4A<)	pp
 8c	8cc	.
@@ -867,7 +870,7 @@
 *	*^	*
 4c 4F	8.eeL	4b-	.
 .	16ddK	.	.
-8c 8F	8ccJ	8ryy	.
+8c 8F	8ccJ 8b-	8ryy	.
 4c 4F	4ff\ 4a\	4.rFyy	.
 8B-	8dd 8f	.	.
 *	*v	*v	*
@@ -1007,21 +1010,21 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 .	.	.
 =103	=103	=103
 *^	*	*
-4.rgyy	4A-X)	2.cc-X 2.f	.
+4.rgyy	4A-X)	[2.cc-X 2.f	.
 .	[>8D-X	.	.
 4e-X	4.D-_<	.	>
 8e-	.	.	]]
 !!LO:LB:g=original
 =104	=104	=104	=104
 *	*	*^	*
-4e-X\	2.D-_<	4cc-X	4.g-X	.
+4e-X\	2.D-_<	4cc-X]	4.g-X	.
 (>8d-X\	.	8b-	.	.
 4c-X\	.	4ee-X	4.f	.
 8c-\	.	8ee-)	.	.
 =105	=105	=105	=105	=105
 4c-X\	N[<2.D-_<	(>4ee-X	4.g-X	.
 8B-\)	.	8dd-y	.	.
-(>4e-\	.	4cc-X 4g-X	4.ryy	.
+(>4e-\	.	4cc-X 4f	4.ryy	.
 8e-\	.	(>8cc- 8f)	.	.
 *v	*v	*	*	*
 =106	=106	=106	=106
@@ -1032,18 +1035,19 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 4c-X\	(>4ee-X)	4.a-X 4.f	<
 8c-\	8ee-	.	.
 =107	=107	=107	=107
+*MM100	*MM100	*MM100	*MM100
 !	!LO:TX:a:i:t=stretto più mosso.	!	!
 4c-X	4ee-X	4.gn 4.en	.
 8B-)	8dd-X)	.	[
 !	!	!	!LO:DY:rj
-4en 4En	4.reeeyy	(>8.ggL 8.cc 8.b# 8.g	f
-.	.	16gg#XK 16cc 16g#X	.
-8e 8E	.	8aaJ 8cc 8a	.
+4en 4En	4.reeeyy	(>8.ggL 8.cc# 8.b- 8.g	f
+.	.	16gg#XK 16cc# 16g#X	.
+8e 8E	.	8aaJ 8cc# 8a	.
 *	*v	*v	*
 =108	=108	=108
 !	!LO:TX:t=cresc. _:problem:dynamics with extention lines	!
 !	!	!LO:HP:i:t=cresc.
-(>8.c#XL 8.C#X]	8.aa#XL 8.gg 8.ee 8.a#X	<
+(>8.c#XL 8.C#X	8.aa#XL 8.gg 8.ee 8.a#X	<
 16BnK 16BBn	16bbnK 16gg 16ee 16bn	.
 8A#XJ 8AA#X)	8cccnJ 8gg 8ee 8ccn	.
 (>4g 4G	8.ccc#XL 8.bb-X 8.ee 8.cc#X	.
@@ -1060,7 +1064,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8r	.	.
 .	16ggg#XK 16eee 16gg#X	.
 *clefF4	*	*
-8G 8GG	8aaaJ 8fff# 8aa	.
+8G 8GG	8aaaJ 8eee 8aa	.
 =110	=110	=110
 8.GL 8.GG	8bbb- 8bb-)	.
 *	*X8va	*
@@ -1075,7 +1079,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 4BB-] (>4BBB-]	4fff 4ddd 4ff	.
 8D 8DD	8ddd 8bb- 8dd	.
 4G 4GG	4bb- 4dd 4b-	.
-8F 8FF)	8ccc 8ff 8cc)	.
+8F 8FF)	8ccc 8ff 8cc) 8aa	.
 =112	=112	=112
 (<8.BB-L 8.BBB-	(>4ddd 4bb- 4ff 4dd	.
 16AAK 16AAA	.	.
@@ -1093,27 +1097,28 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 *^	*	*
 *	*	*	*^
 *ped	*	*	*	*
-4AAA/)	[<2.AA/	2.ff#X 2.dd#X 2.an 2.f#X)	fz	>
+4AAA/)	[<2.AA/	2.ff#X 2.dd#X 2.b 2.f#X)	fz	>
 !LO:TX:i:a:t=ritenuto.	!	!	!	!
 8Bn\	.	.	p	.
 4B\	.	.	.	]
 8B\	.	.	.	.
 *	*	*	*v	*v
 =115	=115	=115	=115
+*MM82	*MM82	*MM82	*MM82
 !	!	!LO:TX:a:B:t=Tempo primo.	!
-4Bn\	2.AA_<	(>[>2.bn [<2.f#X [<2.d#X	.
+4Bn\	2.AA_<	(>[>2.bn [<2.f#X <2.d#X	.
 8B\	.	.	.
 4B\	.	.	.
 8B\	.	.	.
 *v	*v	*	*
 =116	=116	=116
 *	*^	*
-4.AA/]	4.bnX] 4.f#X]	8.d#XL]	.
+4.AA/]	4.bnX] 4.f#X]	8.d#XL	.
 *Xped	*	*	*
 .	.	16c#XK	.
 !	!	!LO:TX:t=P:ligatura od 8Bn do 4.B:problem	!
-.	.	&[8BnJ	.
-4.GG#X/	4.b 4.e 4.Bn&]	4e	.
+.	.	&8BnJ	.
+4.GG#X/	4.b 4.e 4.Bn&	4e	.
 .	.	8c#	.
 *	*v	*v	*
 =117	=117	=117
@@ -1148,7 +1153,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8AA\	.	.
 =121	=121	=121
 *ped	*	*
-4GG/	2.g 2.e 2.c 2.G<	.
+4GG/	2.g 2.e 2.c [2.G<	.
 8EE/	.	.
 4CC/	.	.
 8AAA/	.	.
@@ -1159,7 +1164,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 !	!	!	!LO:HP:b=2
 *ped	*	*	*
 !LO:TX:t=P:kończący się łuk powinien być przypięty do 2.GGG:problem	!	!	!
-(>(>4.G\)	2.GGG/)	2.f 2.Bn<	>
+(>(>4.G\)]	2.GGG/)	2.f 2.Bn<	>
 4A\	.	.	.
 8A\	.	.	]]
 *Xped	*	*	*
@@ -1202,7 +1207,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8B-	.	.
 =128	=128	=128
 *^	*	*
-4.rgyy	4G)	2.a 2.e	.
+4.rgyy	4G)	2.b- 2.e	.
 .	(>[<8C\	.	.
 !	!LO:N:vis=4	!	!
 4dn\	4.C_<	.	.
@@ -1233,11 +1238,12 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 !	!	!	!LO:TX:a:i:t=stretto più mosso.	!
 !	!	!	!	!LO:DY:rj
 4e-X\ 4E-X\	.	4.rgggyy	(>8.ff#XL 8.cc 8.a 8.f#X	f
-.	.	.	16ggK 16cc 16g-	.
+.	.	.	16ggK 16cc 16g	.
 8e-\ 8E-\	.	.	8aa-XJ 8cc 8a-X)	.
 *v	*v	*	*	*
 *	*v	*v	*
 =133	=133	=133
+*MM100	*MM100	*MM100
 !	!LO:TX:t=cresc. _:problem:dynamics with extention lines	!
 !	!	!LO:HP:i:t=cresc. _:ext=ud
 8.cL 8.C	(>8.aaL 8.ff#X 8.ee-X 8.a	<
@@ -1258,7 +1264,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 (<8G-X 8GG-X	8aaa-XJ 8eee- 8aa-X)	.
 !!LO:LB:g=original
 =135	=135	=135
-8.G-XL 8.GG-X	8aaan'> 8eee'> 8aan'>	.
+8.G-XL 8.GG-X	8aaan'> 8eee-'> 8aan'>	.
 .	16r	.
 16FK 16FF	(>16ffK 16fL	.
 8E-XJ 8EE-X	8ee-XJ) 8e-X	.
@@ -1294,6 +1300,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 =140	=140	=140
 *	*	*^
 *	*8va	*	*
+*MM150	*MM150	*MM150	*MM150
 !	!LO:TX:a:B:t=Presto con fuoco	!	!
 !	!	!	!LO:HP:b=2
 (<8AAL 8AAA	(16aaaLL 16fff	.	<
@@ -1312,7 +1319,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 .	16AJJ)	.	.
 *	*	*v	*v
 =141	=141	=141
-(>16GLL	(>16GLL	.
+(>16GLL	(>16B-LL	.
 16E	16b- 16c#X	<
 16AA	16c#	.
 16B-	16cc#X 16e	.
@@ -1504,8 +1511,8 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 .	16ee	.
 8d#XJ 8D#X	16ccc 16ee	.
 .	16aaJJ	.
-8fL 8F	16eeeLL	.
-.	16ccc	.
+8fL 8F	16eeLL	.
+.	16cc	.
 *	*X8va	*
 !	!LO:TX:a:t=loco.	!
 8eJ 8E)	16aa 16cc	[
@@ -1731,7 +1738,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 .	(<16fLL 16c	.
 (>8F\L 8AA\	16f 16c	.
 .	16d#X 16A	.
-8FJ 8C)	16d# 16A	.
+8EJ 8C)	16d# 16A	.
 *Xped	*	*
 .	16eJJ 16c)	.
 *ped	*	*
@@ -1855,16 +1862,16 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 *ped	*	*	*
 8f 8F	4.rddddyy	16eeeLL 16bb-	.
 .	.	16fff 16aa	.
-8ccL [<8f	.	16fff 16aa	.
+8ccL <8f	.	16fff 16aa	.
 .	.	16ccc 16aa	.
-8bJ 8f]	.	16ccc 16aa	.
+8bJ 8f	.	16ccc 16aa	.
 *Xped	*	*	*
 .	.	16dddJJ 16aa	.
 8e 8E	(>16eeeLL	8aaL	.
 .	16ccc	.	.
-8f#XL [<8e	16ccc	8dd#X	.
+8f#XL <8e	16ccc	8dd#X	.
 .	16bb	.	.
-8g#XJ 8e]	16bb	8ddnJ	.
+8g#XJ 8e	16bb	8ddnJ	.
 .	16eeJJ)	.	.
 *	*X8va	*	*
 *	*v	*v	*
@@ -1930,10 +1937,10 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 .	.	.	.
 .	8gg^	8cc	.
 8fJ 8D	.	.	.
-.	16gg#X>^>Jk	[<16bJk	.
+.	[16gg#X>^>Jk	[<16bJk	.
 *	*v	*v	*
 =179	=179	=179
-8e 8C)	(>16gg#XLL 16b]	.
+8e 8C)	(>16gg#XLL] 16b]	.
 .	16aaJJ) 16a)	.
 *ped	*	*
 8DL< 8DD	16r	.
@@ -1985,7 +1992,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 *ped	*	*	*
 8FFn 8FFFn	(>16dd-XLL 16a-X	4.rAyy	.
 .	16a- 16f	.	.
-(8FL 8FF	16a- 16f	.	.
+(8FL 8FF	16a- 16e	.	.
 .	16a- 16e-X	.	.
 8D-XJ 8AA-X)	16a- 16dn	.	.
 *Xped	*	*	*
@@ -1998,11 +2005,11 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 *Xped	*	*	*
 .	8g	8c	.
 8FJ 8DD	.	.	.
-.	16g#XJk	16BJk	.
+.	[16g#XJk	16BJk	.
 *	*v	*v	*
 !!LO:LB:g=original
 =183	=183	=183
-8E\ 8CC\	16g#XLL 16B	.
+8E\ 8CC\	16g#XLL] 16B	.
 .	16a^>JJ) 16A^>	.
 *ped	*	*
 8DD/'<) 8DDD'</	16r	.
@@ -2028,16 +2035,16 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8F#XJ 8FF#X	16ccLL\ 16a-X	.
 .	16ee-XJJ 16e-X	.
 *ped	*	*
-8GL 8GG	16b-LL\ 16g	.
+8GL 8GG	16bLL\ 16g	.
 .	16ee- 16e-	.
-8GG 8GGG	16b- 16g	.
+8GG 8GGG	16b 16g	.
 .	16ee- 16e-	.
-8GJ 8GG	16b- 16g	.
+8GJ 8GG	16b 16g	.
 *Xped	*	*
-.	16dd#JJ 16d#)	.
+.	16ddJJ 16d)	.
 =185	=185	=185
 *ped	*	*
-8GGL 8GGG	(>16c#X<LL 16B-<	.
+8GGL 8GGG	(>16c#X<LL 16B<	.
 .	16fJJ 16F<	.
 8G 8GG	16cc#XLL 16b	.
 *Xped	*	*
@@ -2045,13 +2052,13 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8G#XJ 8GG#X	16ddLL 16b-X	.
 .	16ffJJ 16f	.
 *ped	*	*
-8AL 8AA	16ccnLL 16a	.
+8AL 8AA	16cc#LL 16a	.
 .	16ff 16f	.
-8AA 8AAA	16cc 16a	.
+8AA 8AAA	16cc# 16a	.
 .	16ff 16f	.
-8AJ 8AA	16cc 16a	.
+8AJ 8AA	16cc# 16a	.
 *Xped	*	*
-.	16ffJJ 16f)	.
+.	16eeJJ 16e)	.
 !!LO:PB:g=original
 =186	=186	=186
 *ped	*	*
@@ -2187,7 +2194,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 8f 8F	16ddd 16bb 16gg	.
 .	16ff	]
 8eJ) 8E	16bb 16gg#X 16ee	.
-.	16bJJ)	.
+.	16ddJJ)	.
 =194	=194	=194
 *	*	*^
 *ped	*	*	*
@@ -2223,13 +2230,13 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 *clefF4	*	*	*
 *ped	*	*	*
 8FL 8FF	(>16ddLL	.	.
-.	16ddd 16bb- 16aa-X	.	.
+.	16ddd 16bb 16aa-X	.	.
 *clefG2	*	*	*
-8a-XJ^ 8d 8B-	16ddd	.	.
-.	16dddd 16bbb- 16aaa-	.	.
+8a-XJ^ 8d 8B	16ddd	.	.
+.	16dddd 16bbb 16aaa-	.	.
 *Xped	*	*	*
 8r	16ddd	.	.
-.	16dddJJ 16bb- 16aa-)	.	.
+.	16dddJJ 16bb 16aa-)	.	.
 *	*	*v	*v
 *clefF4	*	*
 =196	=196	=196
@@ -2246,6 +2253,7 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 4A	4a	.
 8A	8a	.
 =197	=197	=197
+*MM55	*MM55	*MM55
 4A	4a	.
 8A	8a	.
 4A	4a	.
@@ -2273,11 +2281,11 @@ N[<4AA-] B-	4ryy	.	4.c/	.
 =201	=201	=201
 4r	4r	.
 8r	8r	.
-4.B 4.E	(>4.g#X 4.e 4.d	.
+4.B 4.E	[(>4.g#X 4.e 4.d	.
 =202	=202	=202
 .	[8qG#<	.
 !	!LO:TX:t=P:złe wyświetlanie przednutki:problem	!
-2.EE\ 2.EEE\	2.b 2.g# 2.e 2.d 2.G#X<]	>
+2.EE\ 2.EEE\	2.b 2.g#] 2.e 2.d 2.G#X<]	>
 =203	=203	=203
 !	!LO:TX:b:t=P:arpeggio przez cały system:problem	!
 4E:\ 4AA: 4AAA:\	4a:) 4e: 4c:	]]

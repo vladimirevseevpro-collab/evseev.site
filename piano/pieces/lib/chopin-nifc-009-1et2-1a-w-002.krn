@@ -17,7 +17,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*	*
 *E-:	*E-	*	*
 *M12/8	*M12/8	*	*
-*MM208	*MM208	*	*
+*MM66	*MM66	*MM66	*MM66
 !	!LO:TX:b:Bi:t=Dolce	!	!
 8r	8b-	.	.
 !	!LO:TX:b:Bi:t=espr.	!	!
@@ -146,7 +146,7 @@
 8CL	16ggLL	.	<	.
 .	(>16bn	.	.	.
 8en 8G	16cc)	.	.	.
-.	(>16dd^	.	.	.
+.	(>16dd-^	.	.	.
 8gJ 8e 8B-	16cc)	.	.	.
 .	(>16ff^	.	.	<
 8CL	16een)	.	.	.
@@ -197,7 +197,7 @@
 =8	=8	=8	=8
 *ped	*	*	*
 8BB-XL	(>8b-L	.	.
-8e- 8G	8ddd)	.	.
+8e- 8F	8ddd)	.	.
 *Xped	*	*	*
 8a-J 8e- 8B-	(>8ccc'J	.	.
 *ped	*	*	*
@@ -264,27 +264,27 @@
 *ped	*	*	*
 !!mixed beam:problem
 8EEnL/	(>4.bb-	.	f
-8d-X 8E-\	.	.	.
+8d-X 8En\	.	.	.
 *Xped	*	*	*
 8gJ 8d- 8B-\	.	.	.
 *ped	*	*	*
 !!mixed beam:problem
 8EEL/	4aan	.	.
-8c 8E-\	.	.	.
+8c 8En\	.	.	.
 *Xped	*	*	*
 8gJ 8c 8B-\	8gg)	.	.
 *ped	*	*	*
 !!mixed beam:problem
 8FFL/	(>4.ff 4.an	.	.
-8eny 8F\	.	.	.
+8e- 8F\	.	.	.
 *Xped	*	*	*
-8a-J 8eny 8c\	.	.	.
+8anJ 8e- 8c\	.	.	.
 *ped	*	*	*
 !!mixed beam:problem
 8GGL/	4.dd 4.b-)	.	.
-8d- 8G\	.	.	.
+8dn 8G\	.	.	.
 *Xped	*	*	*
-8b-J 8d- 8B-\	.	.	.
+8b-J 8dn 8B-\	.	.	.
 =12	=12	=12	=12
 *ped	*	*	*
 !!mixed beam:problem
@@ -439,7 +439,7 @@
 =19	=19	=19	=19
 !!mixed beam:problem
 8EEnL/	(>4.bb-	.	f
-8d-X 8E-\	.	.	.
+8d-X 8En\	.	.	.
 8gJ 8d- 8B-\	.	.	.
 !!mixed beam:problem
 8EEL/	4aan)	.	.
@@ -448,12 +448,12 @@
 !	!LO:TX:b:t=P:diminuendolike accent:problem	!	!
 !!mixed beam:problem
 8FFL/	(>4.ff^< 4.an	.	.
-8eny 8F\	.	.	.
-8anyJ 8eny 8c\	.	.	.
+8e- 8F\	.	.	.
+8anJ 8e- 8c\	.	.	.
 !!mixed beam:problem
 8GGL/	4.dd 4.b-)	.	]
-8d- 8G\	.	.	.
-8b-J 8d- 8B-\	.	.	.
+8dn 8G\	.	.	.
+8b-J 8dn 8B-\	.	.	.
 =20	=20	=20	=20
 !!mixed beam:problem
 8CCL/	4.ee- 4.g	.	p
@@ -513,7 +513,7 @@
 .	16ggJJ	.	[
 .	16qqgg/	.	.
 !!mixed beam:problem
-8FFL/	4.bbny)	.	.
+8FFL/	4.bb-)	.	.
 8d-X 8B- 8F\	.	.	.
 8enJ 8d- 8B-\	.	.	.
 !!mixed beam:problem

@@ -14,7 +14,7 @@
 *kcancel	*kcancel	*
 *A-:	*A-:	*
 *M3/4	*M3/4	*
-*MM72	*MM72	*
+*MM59	*MM59	*
 =1-	=1-	=1-
 !	!	!LO:DY:i:t=%s con amabilità
 (4.AA-\ 4.E-\	(4.a-/ 4.cc/	p
@@ -35,7 +35,7 @@
 =4	=4	=4	=4	=4
 4B-	4E-	8.ee-L	4g	p <
 .	.	16ddnJk	.	.
-8B-;y	8E-;	[8dd-T;	8g;y	[
+8B-;y	8E-;	[8dd-T;	8gt;y	[
 8r	8ryy	(32dd-LLL]	8ryy	>
 .	.	32cc	.	.
 .	.	32dd-	.	.
@@ -494,7 +494,7 @@
 *	*8va	*
 16BB- 16E- 16GJJ	(16eee-	.
 16BB- 16E- 16GLL<	16fffLL)	.
-16BB- 16E- 16G	(16ggg	.
+16AA- 16E- 16G	(16ggg	.
 16GG 16E- 16G	16aaa-)	.
 16GG 16E- 16GJJ	(16bbb-JJ	.
 !!LO:LB:g=original
@@ -659,7 +659,7 @@
 =44	=44	=44
 *	*^	*
 !	!	!	!LO:DY:t=%s espressivo
-16FF	4.ff (4.aa-	2cc	p
+16FF	4.ff (4.aa-	[2cc	p
 (16CLL	.	.	.
 16Dn	.	.	.
 16EnJJ	.	.	.
@@ -667,7 +667,7 @@
 16G	.	.	.
 16A-	8ff)	.	.
 16B-JJ	.	.	.
-16cLL	8.ffL	4a- 4cc	.
+16cLL	8.ffL	4a- 4cc]	.
 16A-	.	.	.
 16G	.	.	.
 16FJJ)	16ffJk	.	.
@@ -1251,12 +1251,12 @@
 *clefG2	*	*
 8G# 8e 8g#L	32bb#LLL	.
 .	32bbb#	.
-.	32eee	.
-.	32bbb#JJJ	.
+.	32ee	.
+.	32bb#JJJ	.
 8A 8e 8aJ	32ccc#LLL	.
-.	32cccc#	.
-.	32eee	.
-.	32cccc#JJJ	.
+.	32ccc#	.
+.	32ee	.
+.	32ccc#JJJ	.
 *	*X8va	*
 !!LO:LB:g=original
 =76	=76	=76
@@ -1308,11 +1308,11 @@
 .	16ee-Jk	.
 .	8.ddd-L	.
 16b-LK	.	.
-(8B-J	.	.
+[8B-J	.	.
 .	16dddnJk)	.
 !!LO:LB:g=original
 =80	=80	=80
-16B-LL)	(8.eee-L	.
+16B-LL]	(8.eee-L	.
 16ccJ	.	.
 8.cJ	.	.
 .	16ee-Jk	.
@@ -1434,7 +1434,7 @@
 16FF 16AA- 16C	.	.
 16EE- 16AA- 16CJJ	(16aa-	.
 16EE- 16AA- 16CLL	16bb-LL)	.
-16EE- 16AA- 16C	(16ccc	.
+16DD- 16AA- 16C	(16ccc	.
 16DD- 16AA- 16C	16ddd-)	.
 16CC 16AA- 16CJJ	(16eee-JJ	.
 =90	=90	=90
@@ -1703,11 +1703,11 @@
 !!LO:LB:g=original
 =109	=109	=109
 8AA- 8E- 8A-	32ccLLL	<
-.	32aa-	.
 .	32ee-	.
-.	32aa-JJJ	.
+.	32ee-	.
+.	32ee-JJJ	.
 8r	32cccLLL	.
-.	32aa-	.
+.	32ee-	.
 .	32ee-	.
 .	32aa-JJJ	.
 8F 8A- 8f	32dd-LLL	.

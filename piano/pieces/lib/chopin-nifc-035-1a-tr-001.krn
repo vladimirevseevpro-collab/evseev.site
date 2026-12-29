@@ -16,9 +16,11 @@
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*	*
 *b-:	*b-:	*	*
 *M2/2	*M2/2	*	*
+*MM52	*MM52	*MM52	*MM52
 *met(c)	*met(c)	*	*
 *>[A,A1,A,A2,B]	*[A,A1,A,A2,B]	*	*
 *>A	*>A	*>A	*>A
+*MM52	*MM52	*MM52	*MM52
 =1	=1	=1	=1
 (<2..D-/ 2..DD-/	1ryy	.	.
 8EEn/ 8EEEn/	.	.	.
@@ -39,6 +41,7 @@
 !LO:S:s=1:note:problem:note-level slur	!	!	!
 (>1FF] 1FFF]	1c< 1AnX<] 1E-<] 1C<)	.	.
 =5	=5	=5	=5
+*MM208	*MM208	*MM208	*MM208
 !	!LO:TX:a:B:t=Doppio movimento.	!	!
 !LO:S:s=1:note:problem:note-level slur	!	!	!
 !	!	!	!LO:DY:rj
@@ -459,10 +462,11 @@
 4BB-\ 4BBB-\	(>/4b- 4g-/ 4d-/ 4A-</	.	.
 =40	=40	=40	=40
 2BBn\ 2BBBn\	2b-X/ 2g-/ 2dn/ 2A-</	.	>
-2C\ 2CC\	2a-/ 2g-/ 2e-/ 2A-</	.	.
+2C\ 2CC\	[2a-/ 2g-/ 2e-/ 2A-</	.	.
 =41	=41	=41	=41
+*MM168	*MM168	*MM168	*MM168
 !	!LO:TX:a:i:t=sostenuto	!	!
-1F 1D- 1DD-	(>1a-) 1d-	.	]
+1F 1D- 1DD-	(>1a-)] 1d-	.	]
 .	.	.	.
 =42	=42	=42	=42
 !	!	!	!LO:DY:rj
@@ -544,7 +548,7 @@
 8D-\ 8DD-\	8b-/ 8f/	.	.
 =55	=55	=55	=55
 2Dn\ 2DDn\	2a-/ 2f/ 2Bn/	.	.
-4.E-\ 4.EE-\	4.g-/ 4.e-/ 4.Bny</ 4.G-</	.	.
+4.E-\ 4.EE-\	4.g-/ 4.e-/ 4.B-</ 4.G-</	.	.
 8F\ 8FF\	8f/ 8d-/ 8A-</	.	.
 =56	=56	=56	=56
 *	*^	*	*
@@ -592,7 +596,7 @@
 *ped	*	*	*
 (>6G-X\	(>4b-\	.	.
 6Gn\	.	.	.
-.	4g-\	.	.
+.	4a-\	.	.
 6A-\	.	.	.
 6B-\	4d-\	.	.
 6A-\	.	.	.
@@ -807,7 +811,7 @@
 8d-J)	.	.	.	.
 =76	=76	=76	=76	=76
 *ped	*	*	*	*
-(>8AA-L\	2ee-\ 2cc\ 2g-\ 2e-\	2ryy	.	.
+(>8AA-L\	2ee-\ 2dd-\ 2g-\ 2e-\	2ryy	.	.
 8E-	.	.	.	.
 8A-	.	.	.	.
 *Xped	*	*	*	*
@@ -857,11 +861,11 @@
 *Xped	*	*	*
 8A-J)	.	.	.
 *ped	*	*	*
-(>8BB-L\	6eee-\ [>\6ggny 6ee-\	.	.
+(>8BB-L\	6eee-\ [>\6gg- 6ee-\	.	.
 8D-	.	.	.
-.	6ddd-\ 6ggny\] [>\6dd-	.	.
+.	6ddd-\ 6gg-\] [>\6dd-	.	.
 8G-	.	.	.
-.	6ggny 6dd-] 6gny)	.	.
+.	6gg- 6dd-] 6g-)	.	.
 *Xped	*	*	*
 8d-J)	.	.	.
 !!LO:LB:g=original
@@ -928,7 +932,7 @@
 !	!	!	!LO:HP:a
 6d-\ 6G\	6b--/ 6f-/	.	>
 6c\ 6A-\	6a-/ 6e-/)	.	]
-6a->\ 6e->\ 6A->\	(>6ggny/ 6cc/	.	.
+6a->\ 6e->\ 6A->\	(>6gg-/ 6cc/	.	.
 !!LO:LB:g=original
 =86	=86	=86	=86
 !	!	!	!LO:HP:a
@@ -990,7 +994,7 @@
 (>\6d 6G#\	6gg#\ 6een\	.	.	.
 *	*	*v	*v	*
 =92	=92	=92	=92
-6BBn\)	6dddn-\ 6ffn\	.	.
+6BBn\)	6dddn\ 6ffn\	.	.
 (>\6Bn 6F\	6bbn\ 6ggn\	.	.
 6GG#X\)	6fff\ 6gg#X\	.	.
 *	*8va	*	*
@@ -998,6 +1002,7 @@
 6FF\)	6ggg#\ 6bbny\	.	.
 6FF/ 6FFF/	6bbbny\ 6bb\	.	.
 =93	=93	=93	=93
+*MM208	*MM208	*MM208	*MM208
 *ped	*	*	*
 6EEn/ 6EEEn/	6cccc`>\ 6ccc`>\)	.	f
 *	*X8va	*	*
@@ -1100,6 +1105,7 @@
 !!LO:LB:g=original
 =106	=106	=106	=106
 *>B	*>B	*>B	*>B
+*MM208	*MM208	*MM208	*MM208
 !	!LO:TX:a:t=P:brak zakończenia łuku:problem	!	!
 !	!LO:TX:a:i:t=ritenuto	!	!
 (>8AAnL\ 8AAAn	1f#X:\ 1c#X:\ 1F#X<:>\)	.	]
@@ -1501,7 +1507,7 @@
 *clefG2	*	*	*
 (>\6a- 6c\	8cccL\ 8aa-	.	.
 .	8ffJ 8cc)	.	.
-6f\ 6G-\	.	.	.
+6f\ 6A-\	.	.	.
 .	4r	.	.
 *clefF4	*	*	*
 12rAA	.	.	.
@@ -1763,6 +1769,7 @@
 *Xped	*	*	*
 8d-J)	.	.	.
 =162	=162	=162	=162
+*MM208	*MM208	*MM208	*MM208
 *	*Xtuplet	*	*
 *ped	*	*	*
 !	!LO:TX:a:B:t=STRETTO	!	!
@@ -1846,6 +1853,7 @@
 .	6ff 6ee-)	.	.
 *kcancel	*kcancel	*	*
 =170	=170	=170	=170
+*MM168	*MM168	*MM168	*MM168
 *k[b-e-]	*k[b-e-]	*	*
 (>4qqBBB-/	4qqd/	.	.
 !	!LO:TX:a:i:t=sostenuto	!	!
@@ -2081,14 +2089,14 @@
 8F	.	.	.	.
 8cnyJ	.	.	.	.
 *clefG2	*	*	*	*
-8AL/	2ggg\ 2gg\	.	.	.
+8AL/	[2ggg\ [2gg\	.	.	.
 8en	.	.	.	.
 8f	.	.	.	.
 8ccJ)	.	.	.	.
 *clefF4	*	*	*	*
 =201	=201	=201	=201	=201
 !	!	!LO:TX:t=P:2ddd między 4ggg 4gg i 4fffn 4ffn:problem	!	!
-(>8BBnL\	4ggg\ 4gg\	2ddd\	.	.
+(>8BBnL\	4ggg\] 4gg\]	2ddd\	.	.
 8F#X	.	.	.	.
 8G	4fffny\ 4ffny\	.	.	.
 8dJ	.	.	.	.
@@ -2160,7 +2168,7 @@
 *^	*	*	*
 *	*	*^	*	*
 4ryy	(>/4EEn 4EEEny/	2b-/ 2B-/	1e- 1c	.	.
-2.FF/	4AAA	.	.	.	.
+2.FF/	4FFF	.	.	.	.
 .	4G\	2a/ 2A/	.	.	.
 .	[>4F\	.	.	.	.
 *	*	*v	*v	*	*
@@ -2250,7 +2258,7 @@
 6BBny\	6gg# 6b\	.	.
 6B 6E#\	6ee# 6cc#y\	.	.
 =221	=221	=221	=221
-6AA#X/	6bbn 6dd\	.	.
+6GG#/	6bbn 6dd\	.	.
 6G#X 6BBn/	6gg#X 6een\	.	.
 6EE#X/	6ddd 6ee#X\	.	.
 6E#X 6BB/	6bb 6ff##X\	.	.
@@ -2352,13 +2360,14 @@
 *	*v	*v	*	*
 =230	=230	=230	=230
 8AA-XL/ 8AAA-X	1dd^< 1b- 1f 1d	.	.
-8FFJ 8GGG)	.	.	.
+8FFJ 8FFF)	.	.	.
 8r	.	.	.
 (<8GG/ 8GGG/	.	.	.
 8AA-L/ 8AAA-	.	.	.
 8FFJ 8FFF))	.	.	.
 4r	.	.	.
 =231	=231	=231	=231
+*MM208	*MM208	*MM208	*MM208
 !	!LO:TX:B:t=STRETTO	!	!
 8AA-XL/ (<8AAA-X	2dd^</ 2b-/ 2f/ 2d/	.	.
 8FFJ 8FFF)	.	.	.

@@ -405,8 +405,8 @@
 8GGL	[2.GG	4b)	4d	.
 8G	.	.	.	.
 8GJ	.	8re	8rdd	.
-8GL	.	8r	4g	<
-8G	.	(8aL	.	.
+8GL	.	(8bL	4g	<
+8G	.	8a	.	.
 8GJ	.	8bJ	8f	[
 8GL	4.GG]	4cc	8eL	>
 8G	.	.	8d	.
@@ -443,9 +443,9 @@
 *	*v	*v	*
 !!LO:LB:g=original
 =26	=26	=26
-2.GG;< 2.D 2.G	2.Bt; [2.g;	p
+2.GG;< 2.D 2.G	2.Bt; [2.gTT;	p
 *	*cue	*
-4r	32gLLL<]	.
+4r	32gLLL<]TTT	.
 .	32f#	.
 .	32g	.
 .	32d	.
@@ -1126,13 +1126,13 @@
 .	8GJ	.	.	.
 *v	*v	*	*	*
 =62	=62	=62	=62
-8GL	4.cc 4.ee	4r	.
+8GL	4.cc 4.ee-	4r	.
 8G	.	.	.
 8GJ	.	(8f#	.
 8GL	4.b 4.dd)	4.g)	.
 8G	.	.	.
 8GJ	.	.	.
-8GL	4.ccz> 4.eez> (4.aaz>	4r	.
+8GL	4.ccz> 4.ee-z> (4.aaz>	4r	.
 8G	.	.	.
 8GJ	.	(8f#	.
 =63	=63	=63	=63
@@ -1741,10 +1741,10 @@
 *v	*v	*	*	*
 *	*v	*v	*
 =90	=90	=90
-2.GG; 2.D; 2.G;	2.Bt; [2.g;	p
+2.GG; 2.D; 2.G;	2.Bt; [2.gTT;	p
 *	*cue	*
 !LO:N:vis=4	!	!
-16.r;	32gLLL<]	.
+16.r;	32gLLL<]TTT	.
 .	32f#	.
 .	32g	.
 8r;	32d	.
@@ -2107,7 +2107,7 @@
 8DD`L	4.f#	.	.
 8D`	.	.	.
 8A`J	.	.	.
-8GGL	4.fnT	4.B	.
+8GGL	4.fnT	4.Btt	.
 8D`	.	.	.
 8G`J	.	.	.
 .	.	(32eqLLL	.
@@ -2119,7 +2119,7 @@
 8CC`L	4.e	.	.
 8C`	.	.	.
 8G`J	.	.	.
-8FF`L	4.fT	4.A	.
+8FF`L	4.fT	4.Att	.
 8C`	.	.	.
 8F`J	.	.	.
 .	.	(32eqLLL	.

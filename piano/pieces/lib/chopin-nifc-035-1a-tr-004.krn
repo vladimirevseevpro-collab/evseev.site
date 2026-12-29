@@ -15,6 +15,7 @@
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
 *b:	*b:	*
 *M2/2	*M2/2	*
+*MM208	*MM208	*MM208
 *met(c|)	*met(c|)	*
 =1	=1	=1
 *Xtuplet	*Xtuplet	*
@@ -173,7 +174,7 @@
 12BnL	12bnL	.
 12F#X	12f#X	.
 12c#XJ	12cc#XJ	.
-12d-L	12ddnL>	.
+12dnL	12ddnL>	.
 !!!SIC@EN: 12d- is missing a natural accidental
 12e-X	12ee-X	.
 12enJ	12eenJ	.
@@ -265,7 +266,7 @@
 12F	12f	.
 12G-J	12g-J	.
 12BB--L	12B--<L	.
-12D	12d	.
+12D-	12d-	.
 !!!SIC@EN: 12D and 12d are missing flat accidentals
 12DnJ	12dnJ	.
 12E-L	12e-L	.
@@ -474,11 +475,11 @@
 12c	12cc	.
 12B-J	12b-J	.
 12A-L	12a-L	.
-12G-	12g-	.
+12G	12g	.
 12FJ	12fJ	.
 12B-L	12b-L	.
 12F-X	12f-X	.
-12G-J	12g-J	.
+12GJ	12gJ	.
 12D-L	12d-L	.
 12F-	12f-	.
 12CJ	12cJ	.
@@ -488,22 +489,22 @@
 12c	12cc	.
 12B-J	12b-J	.
 12A-L	12a-L	.
-12G-	12g-	.
+12G	12g	.
 12FJ	12fJ	.
 12B-L	12b-L	.
 12F-X	12f-X	.
-12G-J	12g-J	.
+12GJ	12gJ	.
 12D-L	12d-L	.
 12F-	12f-	.
 12CJ	12cJ	.
 =37	=37	=37
 12B-L	12b-L	.
 12F-X	12f-X	.
-12G-J	12g-J	.
+12GJ	12gJ	.
 12D-L	12d-L	.
 12F-	12f-	.
 12CJ	12cJ	.
-12G-L	12g-L	.
+12GL	12gL	.
 12D-	12d-	.
 12EnJ	12enJ	.
 12CL	12cL	.
@@ -638,7 +639,7 @@
 12e-L	12ee-L	.
 12dn	12ddn	.
 12d-XJ	12dd-XJ	.
-12c-L	12cc-L	.
+12cnL	12ccnL	.
 12B-	12b-	.
 12g-J	12gg-J	.
 !!LO:PB:g=original
@@ -689,7 +690,7 @@
 12Gn	12gn	.
 12A-J	12a-J	.
 12c-XL	12cc-XL>	.
-12G	12g	.
+12G-	12g-	.
 12e-J	12ee-J	.
 12B-L	12b-L	.
 12F	12f	.

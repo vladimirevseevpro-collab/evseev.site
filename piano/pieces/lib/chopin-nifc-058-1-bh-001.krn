@@ -17,14 +17,15 @@
 *b:	*	*b:	*	*
 *M4/4	*	*M4/4	*	*
 *met(c)	*	*met(c)	*	*
-*>A	*	*>A	*	*>A
+*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]
+*>I	*>I	*>I	*>I	*>I
 !	!	!LO:TX:a:t=All°. maestoso.	!	!
 4r	.	(16ggLL	.	f
 .	.	16ff#	.	.
 .	.	16dd	.	.
 .	.	16bJJ	.	.
 =1!|:	=1!|:	=1!|:	=1!|:	=1!|:
-*>B	*	*>B	*	*
+*>A	*>A	*>A	*>A	*>A
 *	*	*^	*	*
 !	!	!LO:TX:t=P:problem:w źródle brak w tym miejscu kreski taktowej z repetycją	!	!	!
 4r	.	2f#)	4rA	.	.
@@ -1982,7 +1983,7 @@ N[>16eJJ	.	.	.	.	.	.	.
 16c-XJJ	.	.	.	.	.
 8B--\L 8BB--\	.	8g-XL	16d-XLL	.	<
 .	.	.	16G-X	.	.
-8F# 8FF	.	8a-X	16d-	.	.
+8Fn 8FF	.	8a-X	16d-	.	.
 .	.	.	16c-XJJ	.	.
 8G-X 8GG-X	.	8b--	16B--LL	.	.
 .	.	.	16d-	.	.
@@ -2601,7 +2602,7 @@ N(>16fn>LL	.	8ee/L	.	.
 .	.	.	.	16f#JJ	.	.
 2ryy	8EE#X\L	.	8rdd	16c#LL	.	.
 .	.	.	.	16d	.	.
-.	8GJ 8C#	.	(>4cc#^>	16c#	.	.
+.	8G#J 8C#	.	(>4cc#^>	16c#	.	.
 .	.	.	.	16bJJ	.	.
 .	8FF#\L	.	.	16a#XLL	.	.
 .	.	.	.	16g	.	.
@@ -3125,7 +3126,7 @@ N(>16fn>LL	.	8ee/L	.	.
 16F#	.	.	.	.
 16f#>JJ	.	16ff#Jk	.	.
 *	*	*tuplet	*	*
-16d#>LL	.	12gg#L	.	.
+16e>LL	.	12gg#L	.	.
 16c#	.	.	.	.
 .	.	12.ff#	.	.
 16F#	.	.	.	.
@@ -3409,12 +3410,12 @@ N(>16fn>LL	.	8ee/L	.	.
 4FF#' 4FFF#	.	8gg#L	16a#LL	.	.
 .	.	.	16b	.	.
 .	.	8ff#J)	16cc#	.	.
-.	.	.	16e#JJ	.	.
+.	.	.	16eJJ	.	.
 4c#' 4F#	.	8rgg	16a#LL	.	.
 .	.	.	16g#	.	.
 .	.	(>8cc#	16f#	.	.
 *Xped	*	*	*	*	*
-.	.	.	16e#JJ	.	.
+.	.	.	16eJJ	.	.
 *	*	*v	*v	*	*
 =182	=182	=182	=182	=182
 8AnL 8BB	.	16cc#LL 16d#X	.	.

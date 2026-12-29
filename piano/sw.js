@@ -1,8 +1,8 @@
 // public/sw.js
-const VERSION = '721f80ed1c84';
+const VERSION = '5f5221c50f59';
 const SHELL_CACHE = `pt-shell-${VERSION}`;
 const RUNTIME_CACHE = 'pt-runtime-v2';
-const PRECACHE = ["./apple-touch-icon.png","./assets/__vite-browser-external-DxsWTguY.js","./assets/glow-BTQCxOKM.js","./assets/handTracker.worker-C1i8Uj1O.js","./assets/index-B6By6JYe.css","./assets/index-BwrgGETf.js","./assets/literata-cyrillic-ext-opsz-normal-C5tfwALZ.woff2","./assets/literata-cyrillic-opsz-normal-DgmypKXX.woff2","./assets/literata-greek-ext-opsz-normal-DGm64vGR.woff2","./assets/literata-greek-opsz-normal-DFglUmAd.woff2","./assets/literata-latin-ext-opsz-normal-STiTPs0F.woff2","./assets/literata-latin-opsz-normal-BHZsWIlc.woff2","./assets/literata-vietnamese-opsz-normal-Gqw5JQlq.woff2","./assets/rolldown-runtime-Dl_DZoUm.js","./assets/verovio-CtjD7TP8.js","./assets/verovio-module-hum-CQU6YiM7.js","./assets/verovio.worker-Cv9IOeO1.js","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licenses.txt","./manifest.webmanifest","./pieces/catalog.json","./pieces/ode-to-joy/score.musicxml","./samples/salamander/A0.mp3","./samples/salamander/A1.mp3","./samples/salamander/A2.mp3","./samples/salamander/A3.mp3","./samples/salamander/A4.mp3","./samples/salamander/A5.mp3","./samples/salamander/A6.mp3","./samples/salamander/A7.mp3","./samples/salamander/C1.mp3","./samples/salamander/C2.mp3","./samples/salamander/C3.mp3","./samples/salamander/C4.mp3","./samples/salamander/C5.mp3","./samples/salamander/C6.mp3","./samples/salamander/C7.mp3","./samples/salamander/C8.mp3","./samples/salamander/Ds1.mp3","./samples/salamander/Ds2.mp3","./samples/salamander/Ds3.mp3","./samples/salamander/Ds4.mp3","./samples/salamander/Ds5.mp3","./samples/salamander/Ds6.mp3","./samples/salamander/Ds7.mp3","./samples/salamander/Fs1.mp3","./samples/salamander/Fs2.mp3","./samples/salamander/Fs3.mp3","./samples/salamander/Fs4.mp3","./samples/salamander/Fs5.mp3","./samples/salamander/Fs6.mp3","./samples/salamander/Fs7.mp3","./samples/studio/NOTICE.txt"];
+const PRECACHE = ["./apple-touch-icon.png","./assets/__vite-browser-external-DxsWTguY.js","./assets/black-SgPD8YYl.webp","./assets/body-CuBftiH6.js","./assets/floor-Db2B9NVf.jpg","./assets/glow-8CRRxHvV.js","./assets/grain-C2FjtDDB.png","./assets/grain-dark-BW5sz4FV.png","./assets/handTracker.worker-C1i8Uj1O.js","./assets/index-C5Ot9YB_.css","./assets/index-Pap-sMd-.js","./assets/leipzig-CRlC_zB9.woff2","./assets/literata-cyrillic-ext-opsz-normal-C5tfwALZ.woff2","./assets/literata-cyrillic-opsz-normal-DgmypKXX.woff2","./assets/literata-greek-ext-opsz-normal-DGm64vGR.woff2","./assets/literata-greek-opsz-normal-DFglUmAd.woff2","./assets/literata-latin-ext-opsz-normal-STiTPs0F.woff2","./assets/literata-latin-opsz-normal-BHZsWIlc.woff2","./assets/literata-vietnamese-opsz-normal-Gqw5JQlq.woff2","./assets/noteNet.worker-4sX1Gjis.js","./assets/relief-D0gviwdE.webp","./assets/rolldown-runtime-Dl_DZoUm.js","./assets/shoe-grain-D4ZDAw1j.jpg","./assets/shoe-rough-DySFgcmG.jpg","./assets/shoe-skin-JRza0obN.jpg","./assets/skin-color-D3kyfziq.webp","./assets/skin-normal-BwfPmGgb.webp","./assets/skin-rough-BZnJDQkC.webp","./assets/surface-CYgXO9b7.js","./assets/three.module-anM6859T.js","./assets/verovio-CtjD7TP8.js","./assets/verovio-hum-DLvZ8Y5b.wasm","./assets/verovio-module-hum-DRMPk888.js","./assets/verovio.worker-B28cN4wq.js","./assets/view-BcryG4oo.js","./assets/view-zCKIxL8g.js","./assets/white-BJyffUiP.webp","./icon-192.png","./icon-512.png","./icon.svg","./index.html","./licenses.txt","./manifest.webmanifest","./pieces/catalog.json","./pieces/ode-to-joy/score.musicxml","./samples/salamander/A0.mp3","./samples/salamander/A1.mp3","./samples/salamander/A2.mp3","./samples/salamander/A3.mp3","./samples/salamander/A4.mp3","./samples/salamander/A5.mp3","./samples/salamander/A6.mp3","./samples/salamander/A7.mp3","./samples/salamander/C1.mp3","./samples/salamander/C2.mp3","./samples/salamander/C3.mp3","./samples/salamander/C4.mp3","./samples/salamander/C5.mp3","./samples/salamander/C6.mp3","./samples/salamander/C7.mp3","./samples/salamander/C8.mp3","./samples/salamander/Ds1.mp3","./samples/salamander/Ds2.mp3","./samples/salamander/Ds3.mp3","./samples/salamander/Ds4.mp3","./samples/salamander/Ds5.mp3","./samples/salamander/Ds6.mp3","./samples/salamander/Ds7.mp3","./samples/salamander/Fs1.mp3","./samples/salamander/Fs2.mp3","./samples/salamander/Fs3.mp3","./samples/salamander/Fs4.mp3","./samples/salamander/Fs5.mp3","./samples/salamander/Fs6.mp3","./samples/salamander/Fs7.mp3","./samples/studio/NOTICE.txt"];
 const VISION_ASSETS = ["./assets/vision_bundle-BasFhMzZ.mjs","./assets/vision_wasm_internal-B7HNKJ80.js","./assets/vision_wasm_internal-CXOyrHlk.wasm","./assets/vision_wasm_nosimd_internal-BXijPKV2.wasm","./assets/vision_wasm_nosimd_internal-D_wvub74.js"];
 const SCOPE = new URL(self.registration.scope).pathname;
 const INDEX = `${SCOPE}index.html`;
@@ -151,8 +151,15 @@ self.addEventListener('fetch', (event) => {
         .open(RUNTIME_CACHE)
         .then((c) => c.match(req))
         .then((cached) => {
-          if (cached) return cached;
-          return fetch(req).then((res) => storeInRuntime(req, res).then(() => res));
+          if (!cached) return fetch(req).then((res) => storeInRuntime(req, res).then(() => res));
+          // A score may be corrected under the same name: play the saved one, keep the new one for next time.
+          if (path.startsWith(SCOPE + 'pieces/'))
+            event.waitUntil(
+              fetch(req, { cache: 'no-cache' })
+                .then((res) => storeInRuntime(req, res))
+                .catch(() => {}),
+            );
+          return cached;
         }),
     );
     return;

@@ -1729,7 +1729,7 @@
 =182	=182	=182	=182
 16bLL	(8e 8g#L	8gg# (8eeeL	>
 16cc#	.	.	.
-16b	8aJ)	8ff# 8ddd#)	.
+16b	8f# 8aJ)	8ff# 8ddd#)	.
 16cc#JJ	.	.	.
 16bLL	(8f# 8aL	8ff# (8ddd#	.
 16cc#	.	.	.
@@ -1809,7 +1809,7 @@
 16B	.	.	16cc#	.
 16c#	8F# 8AJ)	8dd# 8ff#J)	16b	.
 16BJJ	.	.	16cc#JJ	.
-16c#LL	(8F#L	(8dd# 8ff#L	16bLL	.
+16c#LL	(8F# 8AL	(8dd# 8ff#L	16bLL	.
 16B	.	.	16cc#	]
 16c#	8E 8G#J)	8ee 8gg#J)	16b	.
 16BJJ	.	.	16cc#JJ	.
@@ -2422,7 +2422,7 @@
 16BBLL<	8e# (8ee#L	.
 16Dn 16E# 16G#	.	.
 16BB	8ddn 8dddn	.
-16D 16F# 16G#JJ	.	.
+16D 16E# 16G#JJ	.	.
 16BBLL<	8cc# 8ccc#	.
 16D 16E# 16G#	.	.
 16BB	8dd 8dddJ)	.
@@ -2497,8 +2497,10 @@
 2r	2rff	4re	.
 .	.	8re	.
 !	!	!LO:TX:b:i:t=m.g.	!LO:DY:rj
+*	*	*lh	*
 .	.	(>16c#LL	p
 .	.	16d#JJ	.
+*	*	*Xlh	*
 =266	=266	=266	=266
 2A#	2rff	8enL	.
 .	.	8gn	.

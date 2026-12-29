@@ -16,7 +16,7 @@
 *k[f#c#g#d#a#e#]	*k[f#c#g#d#a#e#]	*
 *F#:	*F#:	*
 *M2/4	*M2/4	*
-*MM40	*MM40	*
+*MM40	*MM40	*MM40
 !LO:TX:a:t=sostenuto.	!	!LO:HP:a
 8r	(<16.a#LL	>]
 .	32bJJk	.
@@ -400,6 +400,7 @@
 *	*	*	*^	*
 *	*	*Xtuplet	*	*	*
 *ped	*	*	*	*	*
+*MM80	*MM80	*MM80	*MM80	*MM80	*MM80
 !	!	!	!LO:TX:B:a:t=doppio movimento.	!	!
 !	!LO:TX:a:t=P:stem-side tuplet number:problem	!	!LO:TX:B:b:t=sotto voce.	!	!
 !	!LO:N:vis=5.	!	!	!	!
@@ -561,7 +562,7 @@
 *	*	*Xtuplet	*Xtuplet	*tuplet	*Xtuplet	*
 *ped	*	*	*	*	*	*
 !	!	!	!	!	!	!LO:DY:rj
-2Dn^>	8DD#	8.gg#L	16.ryy	16.g#LL	12g#/J	fz
+2Dn^>	8DDn	8.gg#L	16.ryy	16.g#LL	12g#/J	fz
 .	.	.	.	.	12ryy	.
 .	.	.	32b/L	32bJJ	.	.
 !	!	!	!	!LO:TX:a:t=P:note-head-side tuplet number:problem	!	!
@@ -893,6 +894,7 @@
 .	16c#J	.	.	.
 .	.	24c#JJ)	.	.
 =48	=48	=48	=48	=48
+*MM40	*MM40	*MM40	*MM40	*MM40
 !	!	!	!	!LO:HP:a
 2r	(>8.dnL	16.DnLL	12DnJ/	>
 .	.	.	12ryy	.

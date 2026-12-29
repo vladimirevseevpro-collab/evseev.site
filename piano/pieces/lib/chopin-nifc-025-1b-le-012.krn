@@ -158,13 +158,14 @@
 16CJJ	.	16cJJ	.	.	.
 *ped	*	*	*	*	*
 16GLL	.	16e-LL/	.	.	.
-16c	.	16a-	4a-\	.	.
+!	!	!	!LO:N:vis=4	!	!
+16c	.	16a-	8.a-\	.	.
 16G	.	16e-	.	.	.
 *Xped	*	*	*	*	*
 16CJJ	.	16cJJ	.	.	.
 =8	=8	=8	=8	=8	=8
 *ped	*	*	*	*	*
-16GLL	.	16dLL/	.	.	.
+16GLL	.	16dLL/	16ryy	.	.
 16Bn	.	16g	4g\	.	.
 16G	.	16d	.	.	.
 *Xped	*	*	*	*	*
@@ -269,16 +270,16 @@
 16GGJJ	.	16cJJ)	.	.
 =13	=13	=13	=13	=13
 *	*	*ped	*	*
-16GGLL\	.	(>16A-X<^LL	.	.
+16FFLL\	.	(>16A-X<^LL	.	.
 16D-X	.	16d-X	.	.
 16F	.	16a-	.	.
 16FJJ	.	16a-JJ	.	.
 16d-y>LL	.	16dd-LL/	.	.
 16f>	.	16aa-	.	.
 16f>	.	16aa-	.	.
-16dd>JJ	.	16ddd-XJJ	.	.
+16dd->JJ	.	16ddd-XJJ	.	.
 16ff>^<LL	.	16aaa-LL/	.	.
-16dd>	.	16ddd-	.	.
+16dd->	.	16ddd-	.	.
 16f>	.	16aa-	.	.
 16f>JJ	.	16aa-JJ	.	.
 16d-LL	.	16dd-LL	.	.
@@ -615,12 +616,12 @@
 16DD-	.	16D-<	.	.	.
 16AAA-	.	16F<	8F<\	.	.
 *	*	*Xped	*	*	*
-16DF-JJ	.	16D-<JJ)	.	.	.
+16DD-JJ	.	16D-<JJ)	.	.	.
 *	*	*v	*v	*	*
 =29	=29	=29	=29	=29
 *	*	*ped	*	*
 16AAA-LL\	.	(>16AA-<^<LL/	.	.
-16GG-X	.	16D-X<	.	.
+16FF-X	.	16D-X<	.	.
 16AA-	.	16A-<	.	.
 16AA-JJ	.	16A-<JJ	.	.
 16F-XLL\	.	16d-XLL/	.	.
@@ -789,15 +790,15 @@
 16FF#X	.	16F#X<	.	.
 16AAny	.	16e-	.	.
 16AAJJ	.	16e-JJ	.	.
-16FLL\	.	16f#XLL/	.	.
+16F#LL\	.	16f#XLL/	.	.
 16Any	.	16ee-	.	.
 16A	.	16ee-	.	.
-16f>JJ	.	16ff#XJJ	.	.
+16f#>JJ	.	16ff#XJJ	.	.
 16any>LL\	.	16eee-^<LL/	.	.
-16f>	.	16ff#	.	.
+16f#>	.	16ff#	.	.
 16A	.	16ee-	.	.
 16AJJ	.	16ee-JJ	.	.
-16FLL\	.	16f#LL/	.	.
+16F#LL\	.	16f#LL/	.	.
 16AA	.	16e-	.	.
 16AA	.	16e-	.	.
 *	*	*Xped	*	*
@@ -976,7 +977,7 @@
 *	*	*Xped	*	*
 16AAJJ	.	16G<JJ)	.	.
 *	*	*ped	*	*
-16BBB^<LL\	.	(>16GG<^>LL/	.	<
+16BBB-^<LL\	.	(>16GG<^>LL/	.	<
 16CC#	.	16C#<	.	.
 16BB-	.	16G<	.	.
 *	*	*Xped	*	*
@@ -1018,7 +1019,7 @@
 16c	.	16dd	.	.
 16f>JJ	.	16aa-JJ	.	.
 16cc>LL\	.	16ddd^<LL/	.	.
-16e->	.	16aa-	.	.
+16f>	.	16aa-	.	.
 16c>	.	16dd	.	.
 16c>JJ	.	16ddJJ	.	.
 16FLL\	.	16a-LL/	.	.
@@ -1127,14 +1128,15 @@
 16CJJ	.	16cJJ	.	.	.
 *	*	*ped	*	*	*
 16GLL\	.	16e-LL/	.	.	.
-16c	.	16a-	4a-\	.	.
+!	!	!	!LO:N:vis=4	!	!
+16c	.	16a-	8.a-\	.	.
 16G	.	16e-	.	.	.
 *	*	*Xped	*	*	*
 16CJJ	.	16cJJ	.	.	.
 !!LO:LB:g=original
 =54	=54	=54	=54	=54	=54
 *	*	*ped	*	*	*
-16GLL\	.	16dLL/	.	.	.
+16GLL\	.	16dLL/	16ryy	.	.
 16Bn	.	16g	4g\	.	.
 16G	.	16d	.	.	.
 *	*	*Xped	*	*	*
@@ -1150,7 +1152,7 @@
 16An	.	16f	4f\	.	.
 16F	.	16c	.	.	.
 *	*	*Xped	*	*	*
-16CJJ	.	16A-<JJ	.	.	.
+16CJJ	.	16An<JJ	.	.	.
 *	*	*ped	*	*	*
 16FLL\	.	16BnLL/	.	.	.
 !	!	!	!LO:N:vis=4	!	!
@@ -1354,8 +1356,8 @@
 *clefF4	*	*X8va	*	*
 !	!	!LO:TX:a:t=loco	!	!
 16cLL\	.	16ggLL/	.	.
-16E-y	.	16cc	.	.
-16E-	.	16cc	.	.
+16En	.	16cc	.	.
+16E	.	16cc	.	.
 16CJJ	.	16gJJ)	.	.
 =65	=65	=65	=65	=65
 *	*	*ped	*	*
@@ -1508,7 +1510,7 @@
 16G	.	16g	.	.	.
 16CJJ	.	16enJJ	.	.	.
 16C^<LL\	.	16e^>LL/	4e	.	.
-16GG	.	16A-<	.	.	.
+16GG	.	16G<	.	.	.
 16CC	.	16Eny<	.	.	.
 *	*	*Xped	*	*	*
 16GGJJ	.	16G<JJ	.	.	.

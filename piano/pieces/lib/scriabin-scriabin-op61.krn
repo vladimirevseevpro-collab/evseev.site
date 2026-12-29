@@ -8,6 +8,7 @@
 *clefF4	*clefG2
 *k[]	*k[]
 *M9/8	*M9/8
+*MM68	*MM68
 4r	4g
 4r	4a-X
 8r	8b
@@ -123,6 +124,7 @@
 8r	8ddJ
 =9	=9
 *M3/4	*M3/4
+*MM68	*MM68
 [8qBBB/ [8qEE#X	.
 *	*^
 4BBB] 4EE#] 4C 4F#X	4c 4g#X 4cc 4dd#X	4rc
@@ -1243,6 +1245,7 @@
 .	12b-J
 =109	=109
 *M9/8	*M9/8
+*MM68	*MM68
 16r	[4.b-X
 16fLL	.
 16c-X	.
@@ -1354,6 +1357,7 @@
 8r	8ddJ
 =117	=117
 *M3/4	*M3/4
+*MM68	*MM68
 [8qBBB/ [8qEE#X	.
 *	*^
 4BBB] 4EE#] 4C 4F#X	4c 4g#X 4cc 4dd#X	4rc

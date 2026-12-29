@@ -128,7 +128,7 @@
 *	*ped	*	*	*
 *8ba	*	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-1DDD	16ddddLL	.	5	.
+1DDD 1DD	16ddddLL	.	5	.
 *X8ba	*	*	*	*
 .	16aaa	.	3	.
 .	16fff#X	.	2	.
@@ -137,7 +137,7 @@
 !	!LO:TX:a:i:t=loco.	!	!	!
 .	16dddLL	.	5	.
 .	16aa	.	3	.
-.	16ff	.	2	.
+.	16ff#	.	2	.
 .	16ccJJ	.	1	.
 .	16ddLL	.	.	.
 .	16a	.	.	.
@@ -153,7 +153,7 @@
 *8ba	*	*	*
 *	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-[<1GGG\	16rd<	.	.
+[<1GGG\ [1GG	16rd<	.	.
 *X8ba	*	*	*
 .	16C<LL	1	.
 .	16F<	2	.
@@ -171,12 +171,12 @@
 .	16ccc	.	.
 .	16fff	.	.
 *	*Xped	*	*
-.	16aaaJJ	.	.
+.	16aaa-JJ	.	.
 =8	=8	=8	=8
 *	*	*^	*
 *8ba	*ped	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-1GGG]	16ddddLL	.	5	.
+1GGG] 1GG]	16ddddLL	.	5	.
 *X8ba	*	*	*	*
 .	16ggg	.	3	.
 .	16fff	.	2	.
@@ -269,7 +269,7 @@
 !	!LO:TX:a:i:t=loco.	!	!	!
 .	16eeeLL	.	5	.
 .	16ccc	.	.	.
-.	16ff	.	.	.
+.	16ff#	.	.	.
 .	16ccJJ	.	.	.
 .	16eeLL	.	.	.
 .	16cc	.	.	.
@@ -283,7 +283,7 @@
 *	*	*v	*v	*
 =13	=13	=13	=13
 *8ba	*ped	*	*
-[<1GGG	16rd<	.	.
+[<1GGG [1GG	16rd<	.	.
 .	16C<LL	1	.
 .	16G<	2	.
 .	16c<JJ	4	.
@@ -304,7 +304,7 @@
 *X8ba	*	*	*
 =14	=14	=14	=14
 *8ba	*ped	*	*
-1GGG]	16ddddLL	.	.
+1GGG] 1GG]	16ddddLL	.	.
 .	16bbb	.	.
 .	16ggg	.	.
 .	16bbJJ	.	.
@@ -459,7 +459,7 @@
 =21	=21	=21	=21
 *8ba	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-[1FFF	16rd<	.	.
+[1FFF [1FF	16rd<	.	.
 .	16C<LL	1	.
 .	16A<	2	.
 .	16c<JJ	4	.
@@ -482,7 +482,7 @@
 *	*	*^	*
 *8ba	*ped	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-1FFF]	16dddd#XLL	.	5	.
+1FFF] 1FF]	16dddd#XLL	.	5	.
 .	16bbb	.	3	.
 .	16aaa	.	2	.
 .	16bbJJ	.	1	.
@@ -506,7 +506,7 @@
 =23	=23	=23	=23
 *8ba	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-[<1EEE	16rd<	.	.
+[<1EEE [1EE	16rd<	.	.
 .	16BB<LL	1	.
 .	16A<	2	.
 .	16B<JJ	3	.
@@ -530,7 +530,7 @@
 *	*	*^	*
 *8ba	*ped	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-1EEE]	16eeeeLL	.	5	.
+1EEE] 1EE]	16eeeeLL	.	5	.
 .	16bbb	.	3	.
 .	16ggg#X	.	2	.
 .	16bbJJ	.	1	.
@@ -594,7 +594,7 @@
 !!LO:LB:g=original
 =27	=27	=27	=27
 *8ba	*ped	*	*
-[1GGG	16rd<	.	.
+[1GGG [1GG	16rd<	.	.
 .	16D<LL	1	.
 .	16G<	2	.
 .	16c<JJ	3	.
@@ -616,7 +616,7 @@
 =28	=28	=28	=28
 *	*	*^	*
 *8ba	*ped	*	*	*
-1GGG]	16ffffLL	.	5	.
+1GGG] 1GG]	16ffffLL	.	5	.
 .	16bbb	.	3	.
 .	16ggg	.	2	.
 .	16dddJJ	.	1	.
@@ -662,7 +662,7 @@
 *	*	*^	*
 *8ba	*ped	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-1GGG-X	16eeee-XLL	.	5	.
+1GGG-X 1GG-	16eeee-XLL	.	5	.
 .	16bbb-X	.	4	.
 .	16eee-X	.	2	.
 .	16cccJJ	.	1	.
@@ -687,7 +687,7 @@
 =31	=31	=31	=31
 *8ba	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-1FFF	16rd<	.	.
+1FFF 1FF	16rd<	.	.
 .	16C<LL	1	.
 .	16E-X<	2	.
 .	16A<JJ	4	.
@@ -853,7 +853,7 @@
 .	16d	.	.	.
 .	16G<JJ	.	.	.
 .	16B<^>LL	.	.	.
-.	16G<	.	.	.
+.	16F<	.	.	.
 .	16D<	.	.	.
 *	*Xped	*	*	*
 .	16GG<JJ	.	.	.
@@ -962,7 +962,7 @@
 =44	=44	=44	=44
 *8ba	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-2CCC	16eeeLL	5	.
+2CCC 2CC	16eeeLL	5	.
 *X8ba	*	*	*
 .	16bb	3	.
 .	16gg	2	.
@@ -979,7 +979,7 @@
 .	16ccJJ	.	.
 .	16ffLL	.	.
 .	16aa	.	.
-.	16ddd	.	.
+.	16eee	.	.
 *	*Xped	*	*
 .	16cccJJ	.	.
 =45	=45	=45	=45
@@ -1013,7 +1013,7 @@
 .	16d#XLL	.	.
 .	16A<	.	.
 .	16F#X<	.	.
-.	16D#<JJ	.	.
+.	16BB<JJ	.	.
 *	*Xped	*	*
 !	!LO:TX:t=P:koniec pedału po nucie:problem	!	!
 4BBB\	4r	.	.
@@ -1045,7 +1045,7 @@
 *	*X8va	*	*	*
 !	!LO:TX:a:i:t=loco.	!	!	!
 .	16eeeLL	.	5	>
-.	16gg	.	.	.
+.	16gg#	.	.	.
 .	16ee	.	.	.
 *	*Xped	*	*	*
 .	16bJJ	.	.	.
@@ -1055,7 +1055,7 @@
 .	16BJJ	.	.	.
 *8ba	*	*	*	*
 !LO:TX:b:t=8	!	!	!	!
-4DDD\	16fLL	.	.	.
+4DDD\ 4DD	16fLL	.	.	.
 .	16B	.	.	]
 .	16Gn<	.	.	.
 .	16D<JJ	.	.	.
@@ -1401,7 +1401,7 @@
 =65	=65	=65	=65
 *8ba	*ped	*	*
 !LO:TX:b:t=8	!	!	!
-(<1EEE	16rd<	.	.
+(<1EEE 1EE	16rd<	.	.
 .	16BB<LL	1	.
 .	16G#X<	2	.
 .	16B<JJ	3	.

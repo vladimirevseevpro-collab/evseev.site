@@ -10,6 +10,9 @@
 !!!OMD: Vivace.
 !!!OMD: M. M. [quarter] = 96.
 **kern	**kern	**dynam	**kern	**text	**dynam
+*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]
+*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]
+*>A	*>A	*>A	*>A	*>A	*>A
 *part2	*part2	*part2	*part1	*part1	*part1
 *staff3	*staff2	*	*staff1	*	*
 *I"PIANO.	*I"PIANO.	*	*I"CANTO.	*	*
@@ -17,6 +20,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*	*k[b-e-a-d-]	*	*
 *A-:	*A-:	*	*A-:	*	*
 *M6/8	*M6/8	*	*M6/8	*	*
+*MM144	*MM144	*MM144	*MM144	*MM144	*MM144
 *	*	*	*	*	*
 =1	=1	=1	=1	=1	=1
 !	!	!LO:DY:rj	!	!	!
@@ -72,6 +76,7 @@
 8E-J 8EE-	8b-X 8g 8e- 8d-	.	.	.	.
 =9||	=9||	=9||	=9||	=9||	=9||
 !!!OMD: Vivacissimo.
+*MM240	*MM240	*MM240	*MM240	*MM240	*MM240
 8AA-L	4a- 4c	ff	2.rdd	.	.
 8A-	.	.	.	.	.
 8E-J	8e-	.	.	.	.
@@ -138,7 +143,9 @@
 8E-J	8ccJ	]	.	.	.
 !LO:TX:t=𝄋	!LO:TX:a:t=𝄋	!	!LO:TX:a:t=𝄋	!	!
 =17||	=17||	=17||	=17||	=17||	=17||
+*>B	*>B	*>B	*>B	*>B	*>B
 !!!OMD: Meno mosso. [quarter]. = 120.
+*MM180	*MM180	*MM180	*MM180	*MM180	*MM180
 *	*	*	*	*^	*
 *	*	*	*	*	*^	*
 8AA-L	8a-L 8c	.	4a-	Rży	Z wia-	Tak,	.
@@ -328,6 +335,7 @@
 !LO:TX:t=𝄋	!LO:TX:a:t=𝄋	!	!	!	!
 !!LO:PB:g=original
 ==38|!	==38|!	==38|!	==38|!	==38|!	==38|!
+*>C	*>C	*>C	*>C	*>C	*>C
 !	!	!	!LO:TX:a:t=DERNIER COUPLET.	!	!
 8AA-L	8a-L 8c	.	4a-	Sły-	.
 8A-	8e-	.	.	.	.

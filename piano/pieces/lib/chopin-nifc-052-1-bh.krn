@@ -15,6 +15,7 @@
 *k[b-e-a-d-]	*	*k[b-e-a-d-]	*	*
 *f:	*	*f:	*	*
 *M6/8	*	*M6/8	*	*
+*MM66	*MM66	*MM66	*MM66	*MM66
 *	*	*	*	*
 =1	=1	=1	=1	=1
 *	*	*^	*	*
@@ -125,9 +126,9 @@
 8.ryy	16cLL	.	4.eenX]	16enLL)	.	.
 .	16An	.	.	16cc 16g	.	.
 .	16G	.	.	16e	.	.
-[>8.C	16C	.	.	16cc 16f	.	.
+[>8.C	16C	.	.	16cc 16g	.	.
 .	16c	.	.	16e	.	.
-.	16AJJ	.	.	16ccJJ 16g	.	.
+.	16AJJ	.	.	16ccJJ 16f	.	.
 4.ryy	4G;> 4C])	.	4ryy	4en\;>	.	>
 .	8rD	.	(>[>8cc/	8ryy	.	.
 *v	*v	*	*	*	*	*
@@ -165,7 +166,7 @@
 8e>\J 8d->\ 8B->\	.	8dd-J	.	<
 *ped	*	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
-8F'</L	.	8rdd)	.	.
+8FF'</L	.	8rdd)	.	.
 8a->\ 8f>\ 8c>\	.	(>/16ccLL	.	.
 .	.	16dd-	.	.
 8f>\J 8c>\ 8A->\	.	16cc	.	.
@@ -317,9 +318,9 @@
 *ped	*	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
 8FF'</L	.	8rdd	.	.
-8g-X>\ 8e>\ 8c>\	.	(>16ccLL	.	.
+8g-X>\ 8e->\ 8c>\	.	(>16ccLL	.	.
 .	.	16dd-/	.	.
-8e>\J 8B->\ 8G-X>\	.	16cc	.	.
+8e->\J 8B->\ 8G-X>\	.	16cc	.	.
 *Xped	*	*	*	*
 .	.	16dd-JJ	.	.
 =21	=21	=21	=21	=21
@@ -378,7 +379,7 @@
 8g>\ 8en>\ 8d->\	.	16b-	.	.
 .	.	16cc	.	<
 *Xped	*	*	*	*
-8e-y>\J 8d->\ 8B->\	.	16ee-X	.	.
+8en>\J 8d->\ 8B->\	.	16ee-X	.	.
 .	.	16dd-/JJ)	.	.
 =25	=25	=25	=25	=25
 *	*	*	*	*^
@@ -451,10 +452,10 @@
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
 8AA-'</L	.	8rdd	.	.
 8cc>\ 8a->\ 8e->\	.	(>16ee-LL>	.	.
-.	.	16ff-	.	.
+.	.	16ff	.	.
 *Xped	*	*	*	*
 8a->\J 8e->\ 8c>\	.	16ee-	.	.
-.	.	16ff-JJ	.	.
+.	.	16ffJJ	.	.
 =30	=30	=30	=30	=30
 *	*	*	*	*^
 *ped	*	*	*	*	*
@@ -537,7 +538,7 @@
 8g>\ 8en>\ 8d->\	.	16b-	.	.
 .	.	16cc	.	.
 *Xped	*	*	*	*
-8e-y>\J 8d->\ 8B->\	.	16ee-X	.	.
+8en>\J 8d->\ 8B->\	.	16ee-X	.	.
 .	.	16dd-JJ)	.	.
 !!LO:LB:g=original
 =35	=35	=35	=35	=35
@@ -597,14 +598,14 @@
 8B-J 8BB-	.	8gg- 8b- 8g-	.	.
 !!LO:PB:g=original
 =39	=39	=39	=39	=39
-8d-L 8D-	.	2.gg- 2.b- 2.g-X	.	.
+8d-L 8D-	.	[2.gg- [2.b- [2.g-X	.	.
 8e- 8E-	.	.	.	.
 8B-J 8BB-	.	.	.	.
 8d-L 8D-	.	.	.	.
 8A- 8AA-	.	.	.	.
 8B-J 8BB-	.	.	.	.
 =40	=40	=40	=40	=40
-8G-X\ 8GG-X\	.	[>4.gg-X [>4.b- [<4.g-X	.	.
+8G-X\ 8GG-X\	.	_>4.gg-X _>4.b- _<4.g-X	.	.
 8E-L 8EE-	.	.	.	.
 8BB-J 8BBB-	.	.	.	.
 8D-L 8DD-	.	4gg-] 4b-] 4g-]	.	.
@@ -627,7 +628,7 @@
 8d- 8D-	.	.	.	.
 8A-J 8AA-	.	8ff- 8a- 8f-	.	.
 =43	=43	=43	=43	=43
-8c-XL 8C-X	.	2.ff-X 2.a- 2.f-X	.	.
+8c-XL 8C-X	.	[2.ff-X [2.a- [2.f-X	.	.
 8d- 8D-	.	.	.	.
 8A-J 8AA-	.	.	.	.
 8c-L 8C-	.	.	.	.
@@ -635,7 +636,7 @@
 8A-J 8AA-	.	.	.	.
 !!LO:LB:g=original
 =44	=44	=44	=44	=44
-8F-X\ 8FF-X\	.	4.ff-X 4.a- 4.f-X	.	.
+8F-X\ 8FF-X\	.	4.ff-X] 4.a-] 4.f-X]	.	.
 8D-L 8DD-	.	.	.	.
 8AA-J 8AAA-	.	.	.	.
 8C-XL 8CC-X	.	4ff- 4a- 4f-	.	.
@@ -1060,7 +1061,7 @@
 16FFJJ 16FFF)	.	16cccJJ 16aan 16cc)	.	.
 (>16g-X>LL 16G-X	.	(>16cccLL 16aa 16cc	.	]<
 16f> 16F	.	16ddd- 16bb- 16dd-	.	.
-16eny> 16Eny	.	16eee- 16ccc 16ee-	.	.
+16e-> 16E-	.	16eee- 16ccc 16ee-	.	.
 16d->JJ 16D-	.	16fffJJ 16ddd- 16ff	.	.
 !	!	!LO:TX:i:t=ritenuto.	!	!
 16cLL< 16C	.	8ggg-X^>L> 8eee-^> 8gg-^>)	.	.
@@ -1068,7 +1069,7 @@
 *	*	*ped	*	*
 16An 16AAn	.	8ggg-^> 8eee-^> 8gg-^>	.	.
 16G-X 16GG-X	.	.	.	.
-16E 16EE	.	8ggg-^>J 8eee-^> 8gg-^>	.	.
+16E- 16EE-	.	8ggg-^>J 8eee-^> 8gg-^>	.	.
 16CJJ 16CC	.	.	.	[
 =71	=71	=71	=71	=71
 8AAn\ 8AAAn\)	.	8ggg-X'>\ 8eee-'>\ 8gg-'>\	.	.
@@ -1098,7 +1099,7 @@
 .	.	16g- 16d- 16c-	.	.
 *Xped	*	*	*	*
 16r	.	16g-	.	.
-(>16A-LL	.	16f- 16d- 16c-	.	.
+(>16A-LL	.	16f 16d- 16c-	.	.
 16d-	.	16b-	.	.
 16c-JJ	.	16a-JJ 16f- 16d-)	.	[[
 =73	=73	=73	=73	=73
@@ -1115,10 +1116,10 @@
 8Cn'< 8CCn'<	.	(>16ee-LL	.	.
 .	.	16b- 16g-X 16e-	.	.
 16r	.	16b-	.	<
-(<16c-y>LL	.	16an 16fn 16e-	.	.
+(<16c>LL	.	16an 16fn 16e-	.	.
 *Xped	*	*	*	*
 16f>	.	16dd-	.	.
-16e->JJ)	.	16cc-JJ 16a 16g-)	.	.
+16e->JJ)	.	16ccJJ 16a 16g-)	.	.
 =74	=74	=74	=74	=74
 *ped	*	*	*	*
 8FF'< 8FFF'<	.	(>16gg-XLL	.	[
@@ -1158,7 +1159,7 @@
 .	.	16fff	.	.
 4r	.	16ffff	.	.
 .	.	16fff#X	.	.
-.	.	16ffff#y	.	.
+.	.	16ffff	.	.
 .	.	16gggJJ	.	.
 4r	.	16ggg#XLL	.	.
 .	.	16aaan	.	>
@@ -1245,7 +1246,7 @@
 !	!	!LO:TX:b:i:t=dol.	!	!
 8r	.	8rf	.	.
 *Xped	*	*	*	*
-8B- 8F 8BB-	.	(>\8ddn 8a-\ 8dn\	.	<
+8B- 8F 8BB-	.	(>\8ddn 8f\ 8dn\	.	<
 *ped	*	*	*	*
 4.An [>4.Dn 4.AAn	.	4.dd 4.f#X 4.d 4.c	.	.
 *Xped	*	*	*	*
@@ -1270,12 +1271,12 @@
 8enXL] 8c#X] 8B-]	.	8ggL] 8b-] 8g]	.	<
 8f 8dn 8B-	.	8ff 8b-	.	.
 8gJ 8c# 8B-	.	8eenJ 8b-	.	.
-4a- 4d 4B-	.	4.ff 4.b- 4.a-	.	[[
+4a- 4d 4B-	.	[4.ff [4.b- [4.a-	.	[[
 *ped	*	*	*	*
 8BB-'< 8BBB-'<	.	.	.	.
 =88	=88	=88	=88	=88
 *	*	*^	*	*
-8BB-'</ 8BBB-'</	.	4ryy	4ff\ 4b-\ 4a-\)	.	.
+8BB-'</ 8BBB-'</	.	4ryy	4ff\] 4b-\] 4a-\)]	.	.
 8r	.	.	.	.	.
 8B- 8BB-	.	(>8b- 8a- 8dn	8ryy	.	.
 4B- 4BB-	.	[>4.b-	4a- 4d	.	.
@@ -1365,11 +1366,11 @@
 .	.	.	.	.
 8E-	.	8g 8c	.	.
 4G\ 4GG\	.	4b- 4dn 4B-	.	.
-8C/	.	8cc 8en 8B-	.	.
+8C/	.	[8cc 8en 8B-	.	.
 .	.	.	.	.
 =99	=99	=99	=99	=99
 *ped	*	*	*	*
-4FF:/	.	4cc 4e-X 4An<	.	.
+4FF:/	.	4cc] 4e-X 4An<	.	.
 *Xped	*	*	*	*
 .	.	.	.	.
 *ped	*	*	*	*
@@ -1433,7 +1434,7 @@
 (>8GGL	.	16ccLL	.	.	.
 !	!	!	!	!	!LO:HP:b=2
 .	.	16aan	.	.	<
-8Dn	.	16bb- 16dd-	.	.	.
+8Dn	.	16bb- 16ddn	.	.	.
 .	.	16ff#X 16an	.	.	.
 *Xped	*	*	*	*	*
 16dnL	.	16aa 16cc)	.	.	.
@@ -1458,7 +1459,7 @@
 16B/	.	.	16bn	.	.	.
 16G#/	.	.	16g#X	.	.	.
 16F/JJ	.	.	16fJJ)	.	.	.
-16E/LL]	4.AAn	.	(>16eLL	4.c	.	.
+16E/LL	4.AAn	.	(>16eLL	4.c	.	.
 16F/	.	.	16f	.	.	.
 16E	.	.	16e	.	.	.
 16c/	.	.	16cc	.	.	.
@@ -1778,9 +1779,9 @@
 .	.	.	16e-	.	<
 (<8E-L< 8EE-	.	.	16B-	.	.
 .	.	.	16e-	.	.
-8G-XJ 8GG-X	.	8a-	16c	.	.
+8G-XJ 8GG-X	.	[8a-	16c	.	.
 .	.	.	16e-JJ	.	.
-8F-X/L 8FF-X/	.	8a-L	16A-LL	.	.
+8F-X/L 8FF-X/	.	8a-L]	16A-LL	.	.
 .	.	.	16d-	.	.
 8C/ 8CC/	.	16gnL	16A-	.	.
 .	.	16a-	16g-X	.	.
@@ -1839,9 +1840,9 @@
 .	.	.	.	16a-	.	.
 8E- 8EE-	.	.	8gg- 8cc	16a-	.	.
 .	.	.	.	16gn	.	.
-[>8A-J 8AA-	8ryy	.	8gg-XJ 8cc	16a-	.	.
+[>8A-J [8AA-	8ryy	.	8gg-XJ 8cc	16a-	.	.
 .	.	.	.	16e-JJ	.	.
-8A-L]	4.AA-	.	8gg-L 8cc	16a-LL	.	.
+8A-L]	4.AA-]	.	8gg-L 8cc	16a-LL	.	.
 .	.	.	.	16gn	.	.
 8A-	.	.	8ff 8cc	16a-	.	.
 .	.	.	.	16en	.	.
@@ -2109,7 +2110,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 8r	.	8ff-X	8a-N)	.	.
 (<8dn>	.	8aa-J	8cc-XJ	.	.
 8e->L	.	8ggL 8b-	4.ryy	.	.
-8f-X>	.	8ddny 8b--	.	.	.
+8f-X>	.	8dd- 8b--	.	.	.
 8a->J	.	8ff-J)	.	.	.
 !!LO:LB:g=original
 =144	=144	=144	=144	=144	=144
@@ -2193,7 +2194,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 8g>\ 8en>\ 8d->\	.	16b-	.	.
 *Xped	*	*	*	*
 .	.	16cc	.	.
-8e-y>\J 8d->\ 8B->\	.	16ee-X	.	.
+8en>\J 8d->\ 8B->\	.	16ee-X	.	.
 .	.	16dd-JJ)	.	.
 *ped	*	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
@@ -2219,7 +2220,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 8an>\ 8e->\	.	16ff/L	.	>	.
 *Xped	*	*	*	*	*
 .	.	16cc	.	.	]
-8f>\J 8e->\	.	16ee-	.	.	.
+8f>\J 8e->\ 8An>\	.	16ee-	.	.	.
 .	.	16dd-JJ	.	.	.
 =151	=151	=151	=151	=151	=151
 *ped	*	*	*	*	*
@@ -2320,7 +2321,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 16c	.	.	.	.
 .	.	80%3dd-X\	.	.
 .	.	80%3ddn\	.	.
-16ccJJ)	.	.	.	.
+16a-JJ)	.	.	.	.
 .	.	80%3ee-\JJ)	.	.
 !!LO:PB:g=original
 =155	=155	=155	=155	=155
@@ -2339,7 +2340,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	80%3f	.	.
 *Xped	*	*	*	*
 .	.	80%3g	.	.
-16b-JJ)	.	.	.	.
+16gJJ)	.	.	.	.
 .	.	80%3e-JJ	.	.
 *ped	*	*	*	*
 (>16AA-LL	.	8a-)	.	.
@@ -2363,13 +2364,13 @@ N[>8d-> 8b->J	.	16cc	.	.
 16E-	.	.	.	.
 16c	.	(>8ee-L>	.	.
 16E-	.	.	.	.
-16c	.	8aa-J	.	.
+16c	.	[8aa-J	.	.
 *	*	*Xped	*	*
 16a->JJ)	.	.	.	.
 =157	=157	=157	=157	=157
 *ped	*	*	*	*
 *	*	*Xtuplet	*	*
-(<16AA-LL	.	24aa-LL>	.	.
+(<16AA-LL	.	24aa-LL>]	.	.
 .	.	24gg	.	.
 16F-X	.	.	.	.
 .	.	24bnJJ	.	.
@@ -2385,12 +2386,12 @@ N[>8d-> 8b->J	.	16cc	.	.
 *ped	*	*	*	*
 (>16AA-LL	.	16r	.	<
 16E-	.	(>/16ee-	.	.
-16c	.	24ff-LL>	.	.
+16c	.	24ffLL>	.	.
 .	.	24ddn	.	.
 16A-	.	.	.	.
 .	.	24ee-JJ	.	.
 16e->	.	24cccLL	.	.
-.	.	24bbny	.	.
+.	.	24bb-	.	.
 *Xped	*	*	*	*
 16cc>JJ)	.	.	.	.
 .	.	24aaJJ	.	.
@@ -2398,7 +2399,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 !!LO:LB:g=original
 =158	=158	=158	=158	=158
 *ped	*	*	*	*
-(<16BB-LL	.	24aa-X/LL'>	.	>
+(<16AA-LL	.	24aa-X/LL'>	.	>
 .	.	24gg/	.	.
 16F-X	.	.	.	.
 .	.	24bn/JJ	.	.
@@ -2415,14 +2416,14 @@ N[>8d-> 8b->J	.	16cc	.	.
 (>16AA-LL	.	8r	.	.
 16E-	.	.	.	]<
 16c	.	(>24ee-LL>	.	.
-.	.	24ff-	.	.
+.	.	24ff	.	.
 16A-	.	.	.	.
 .	.	24ee-JJ	.	.
 16e->	.	24ddnLL	.	.
 *Xped	*	*	*	*
 .	.	24ee-	.	.
 16cc>JJ)	.	.	.	.
-.	.	24ff-JJ	.	.
+.	.	24ffJJ	.	.
 =159	=159	=159	=159	=159
 *	*	*ped	*	*
 (>16EE-LL	.	24gg-XLL	.	.
@@ -2440,7 +2441,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24aa-JJ	.	.
 *	*	*ped	*	*
 (>16FFLL	.	24gg-LL	.	.
-.	.	24ff-y	.	.
+.	.	24ffn	.	.
 16C	.	.	.	.
 .	.	24eenJJ	.	.
 16An	.	24ee-XLL	.	.
@@ -2449,7 +2450,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24bnJJ	.	.
 16e-	.	24ccLL	.	.
 .	.	24ee-	.	.
-16ccJJ)	.	.	.	.
+16anJJ)	.	.	.	.
 *	*	*Xped	*	*
 .	.	24dd-JJ	.	.
 *	*	*tuplet	*	*
@@ -2499,7 +2500,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 16C-X	.	.	.	.
 .	.	32b-JJk	.	.
 *	*	*Xped	*	*
-16G)	.	24cc-LL	.	]
+16G-)	.	24cc-LL	.	]
 .	.	24dd-	.	.
 (>16EEn	.	.	.	.
 *	*	*ped	*	*
@@ -2533,7 +2534,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24bb-	.	.
 16En	.	.	.	.
 .	.	24ggnJJ	.	.
-16d-	.	24ee-yLL	.	.
+16d-	.	24eenLL	.	.
 .	.	24dd-	.	.
 16gJJ)	.	.	.	.
 *	*	*Xped	*	*
@@ -2566,7 +2567,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24bbb-	.	.	.
 16en	.	.	.	.	.
 .	.	24gggnJJ	.	.	.
-16dd-	.	24eee-LL	.	.	.
+16dd-	.	24eeenLL	.	.	.
 .	.	24ddd-	.	.	.
 16ggJJ)	.	.	.	.	.
 *	*	*Xped	*	*	*
@@ -2579,7 +2580,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24ccc	.	.
 .	.	24eee-JJ	.	.
 4r	.	24fffLL	.	.
-.	.	24aaany	.	.
+.	.	24aaa-	.	.
 .	.	24ggg-XJJ	.	.
 .	.	24eee-LL	.	.
 .	.	24ccc	.	.
@@ -2595,8 +2596,8 @@ N[>8d-> 8b->J	.	16cc	.	.
 24d->	.	24b-	.	.
 24dn>JJ	.	24bnJJ	.	.
 24e->LL	.	24ccLL	.	.
-24f->	.	24ddny	.	.
-24d->JJ	.	24bJJ	.	]
+24f->	.	24dd-	.	.
+24d->JJ	.	24b-JJ	.	]
 !LO:CL:ed	!	!	!	!
 *clefF4	*	*	*	*
 =165	=165	=165	=165	=165
@@ -2605,7 +2606,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	24cc	.	.
 .	.	24ee-JJ	.	.
 8e->J 8F>)	.	24ffLL>	.	.
-.	.	24aa	.	.
+.	.	24aa-	.	.
 .	.	24gg-XJJ	.	.
 8ryy	.	24ee-LL	.	.
 .	.	24cc	.	.
@@ -2619,8 +2620,8 @@ N[>8d-> 8b->J	.	16cc	.	.
 24D-	.	24B-<	.	.
 24DnJJ	.	24Bn<JJ	.	.
 24E-LL	.	24c<LL	.	.
-24F-X	.	24dny<	.	.
-24DJJ	.	24B-<JJ	.	]
+24F-X	.	24d-<	.	.
+24D-JJ	.	24B-<JJ	.	]
 =166	=166	=166	=166	=166
 *	*	*	*	*^
 8FL 8C 8FF	.	24An<LL	.	>	.
@@ -2874,7 +2875,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 =177	=177	=177	=177	=177	=177
 *	*	*	*	*	*^
 !	!	!	!	!	!	!LO:DY:b=2
-(>/24DD-LL	.	8b-L 8B-	4a-	.	>	fz
+(>/24DD-LL	.	8b-L 8B-	4f	.	>	fz
 24AA-	.	.	.	.	.	.
 !	!	!	!	!	!	!LO:HP:b=2
 24BB-JJ	.	.	.	.	.	<
@@ -3038,7 +3039,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 (>24BB-LL	.	8aa-L 8a-	4ee- 4dd-	.	[
 24E-	.	.	.	.	.
 24GJJ	.	.	.	.	.
-24dnLL	.	8ggJ 8g)	.	.	.
+24d-LL	.	8ggJ 8g)	.	.	.
 24G	.	.	.	.	.
 *Xped	*	*	*	*	*
 24E-JJ	.	.	.	.	.
@@ -3128,7 +3129,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 4ryy	24CLL<	.	.	.	.	.
 .	24D-	.	.	.	.	.
 .	24DnJJ	.	.	.	.	.
-.	24E-LL	.	8an 8e- 8An	.	.	.
+.	24E-LL	.	8an 8f 8An	.	.	.
 .	24En	.	.	.	.	.
 .	24FJJ)	.	.	.	.	[
 =188	=188	=188	=188	=188	=188	=188
@@ -3183,7 +3184,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 24d-LL	.	.	8aa-J 8ff 8a-	.	.
 24A-	.	.	.	.	.
 24FJJ)	.	.	.	.	.
-(>\24AA-LL	.	4.ryy	4aa- 4cc 4g-X	.	.
+(>\24AAA-LL	.	4.ryy	4aa- 4cc 4g-X	.	.
 24E-	.	.	.	.	.
 24A-JJ	.	.	.	.	.
 24cLL	.	.	.	.	.
@@ -3314,8 +3315,8 @@ N[>8d-> 8b->J	.	16cc	.	.
 8d-'> 8A-'> 8D-'>	.	8ff'> 8dd-'> 8a-'> 8f'>	.	.
 8c-X'> 8A-'> 8F'> 8C-X'>	.	8dd-'</ 8a-'</ 8d-'</	.	.
 8B-'> 8G-X'> 8D-'> 8BB-'>	.	8gg-X'> 8dd-'> 8g-X'>	.	.
-8cn'>\ 8G'>\ 8Cn'>\	.	8een'>\ 8cc'>\ 8g-'>\ 8en'>\	.	.
-8B-'> 8G'> 8En'> 8BB-'>	.	8ccc'> 8gg-'> 8cc'>	.	.
+8cn'>\ 8G'>\ 8Cn'>\	.	8een'>\ 8cc'>\ 8gn'>\ 8en'>\	.	.
+8B-'> 8G'> 8En'> 8BB-'>	.	8ccc'> 8ggn'> 8cc'>	.	.
 !!LO:LB:g=original
 =197	=197	=197	=197	=197
 8A-'> 8F'> 8AA-'>	.	8ccc'> 8ff'> 8cc'>	.	.
@@ -3354,7 +3355,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 8DD#X 8DDD#X	.	8bbn'>\ 8ff#'>\ 8b'>\	.	.
 8Dn 8DDn	.	8gg#X'>\ 8ee#X'>\ 8b'>\ 8g#X'>\	.	.
 =200	=200	=200	=200	=200
-8C#X 8CC#X	.	8aa#X'> 8ff#X'> 8a#X'>	.	.
+8C#X 8CC#X	.	8aa#X'> 8ff#X'> 8a#X'> 8cc#	.	.
 8BBn 8BBBn	.	8ccc#X'> 8gg#X'> 8ee#X'> 8cc#X'>	.	.
 8AA#X 8AAA#X	.	8fff#'> 8ccc#'> 8ff#'>	.	.
 8AAn 8AAAn	.	8eeen'> 8ccc#'> 8ggn'> 8een'>	.	.
@@ -3406,6 +3407,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 .	.	.	.	.
 8r	.	8r	.	.
 =211	=211	=211	=211	=211
+*MM88	*MM88	*MM88	*MM88	*MM88
 *	*	*	*	*
 *Xtuplet	*	*Xtuplet	*	*
 *ped	*	*	*	*
@@ -3449,15 +3451,15 @@ N[>8d-> 8b->J	.	16cc	.	.
 !	!	!	!	!	!	!LO:HP:b=2
 24F	.	.	24fJJ	.	<	<
 24AA-JJ	.	.	24rd	.	.	.
-.	.	32dd-JJk	.	.	.	.
-(<24GG-yLL	.	24dd-LL	24d-LL	.	.	.
+.	.	[32dd-JJk	.	.	.	.
+(<24GGLL	.	24dd-LL]	24d-LL	.	.	.
 24AA-	.	24cc	24f	.	[[	.
 24AAnJJ	.	24bnJJ	24d-JJ	.	>	.
 24BB-LL	.	24b-XLL	24fLL	.	.	.
 24BBn	.	24an	24d-	.	.	.
-24CJJ	.	24a-XJJ	24fJJ	.	.	.
-24D-LL	.	24a-LL	24B-LL	.	.	[
-24CJJ)	.	24g-	24en	.	.	.
+24CJJ	.	[24a-XJJ	24fJJ	.	.	.
+24D-LL	.	24a-LL]	24B-LL	.	.	[
+24CJJ)	.	24gn	24en	.	.	.
 24r	.	24ccJJ)	24cJJ	.	]]	.
 *	*	*v	*v	*	*	*
 *	*	*	*	*v	*v
@@ -3475,7 +3477,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 24CLL	.	24dd-LL	.	.
 24en	.	24cc 24b-X	.	.
 24cJJ	.	24ggJJ	.	.
-24fLL	.	24ccLL	.	.
+24a-LL	.	24ccLL	.	.
 24c	.	24bb- 24ff	.	.
 24FJJ	.	24aa-JJ	.	.
 16d-LL	.	24ggLL	.	.
@@ -3501,14 +3503,14 @@ N[>8d-> 8b->J	.	16cc	.	.
 24f	.	.	24ffJJ	.	]<	.
 24A-JJ	.	.	24rcc	.	.	.
 .	.	[>32ddd-JJk	.	.	.	.
-(>24G-yLL	.	24ddd-LL]	24dd-LL	.	.	.
+(>24GLL	.	24ddd-LL]	24dd-LL	.	.	.
 24A-	.	24ccc	24ff	.	[	.
 24AnJJ	.	24bbnJJ	24dd-JJ	.	.	.
 24B-LL	.	24bb-XLL	24ffLL	.	.	.
 24Bn	.	24aan	24dd-	.	.	.
 24cJJ	.	[>24aa-XJJ	24ffJJ	.	.	.
 24d-LL	.	24aa-LL]	24b-LL	.	.	.
-24cJJ)	.	24gg-	24een	.	.	[
+24cJJ)	.	24ggn	24een	.	.	[
 24r	.	24cccJJ)	24ccJJ	.	.	.
 *	*	*	*	*	*v	*v
 =215	=215	=215	=215	=215	=215
@@ -3548,18 +3550,18 @@ N[>8d-> 8b->J	.	16cc	.	.
 *Xped	*	*	*	*	*
 24B-JJ	.	.	24ff#XJJ 24dd#X	.	.
 *ped	*	*	*	*	*
-24BBnLL	.	4.ryy	24gg#yLL 24ee	.	.
+24BBnLL	.	4.ryy	24ggLL 24ee	.	.
 24e	.	.	24aan 24ff#	.	.
-24BnJJ	.	.	24gg#JJ 24ee	.	.
+24BnJJ	.	.	24ggJJ 24ee	.	.
 24GLL	.	.	24ff#LL 24dd#	.	.
 *Xped	*	*	*	*	*
-24e	.	.	24gg# 24ee	.	.
+24e	.	.	24gg 24ee	.	.
 24BJJ	.	.	24aaJJ 24ff#	.	.
 *ped	*	*	*	*	*
-24BB-XLL	.	.	24bb-XLL 24gg#	.	.
+24BB-XLL	.	.	24bb-XLL 24ggn	.	.
 24e	.	.	24ccc#-X 24aa-X	.	[
 *Xped	*	*	*	*	*
-24cJJ	.	.	24ddd#yJJ 24bb-	.	.
+24cJJ	.	.	24ddd-JJ 24bb-	.	.
 =217	=217	=217	=217	=217	=217
 24AA-LL	.	8ryy	24cccLL 24aa-	.	.
 24f	.	.	24ggg 24eee-	.	.
@@ -3613,7 +3615,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 24E-	.	.	.	.
 24FJJ	.	.	.	.
 .	.	32a-JJk 32c	.	.
-24G^>LL	.	16.d-LL 16.Bn	.	.
+24G^>LL	.	16.dnLL 16.Bn	.	.
 24Dn	.	.	.	.
 24EnJJ	.	.	.	.
 .	.	32gJJk 32B-X	.	.
@@ -3690,7 +3692,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 24AA-	.	.	.	.
 24GGnJJ	.	.	.	.
 =223	=223	=223	=223	=223
-16.CLL< 16.FF	.	24fLL 24G#X<	.	ff
+16.CLL< 16.FF	.	24e-LL 24G#X<	.	ff
 .	.	24An<	.	.
 .	.	24g-XJJ 24c	.	.
 32E-JJk	.	.	.	.
@@ -3728,13 +3730,13 @@ N[>8d-> 8b->J	.	16cc	.	.
 24G-X/LL 24GG-X/	.	(>8anL 8c 8An	24e-LL	.	>
 24F 24FF	.	.	24f	.	.
 24E-JJ 24EE-	.	.	24g-XJJ	.	.
-24D-LL 24DD-	.	8f 8B-J)	8ryy	.	.
+24D-LL 24DD-	.	8b- 8f 8B-J)	8ryy	.	.
 24C 24CC	.	.	.	.	]
 24BB-JJ 24BBB-	.	.	.	.	.
 24AA-LL 24AAA-	.	(>8dd-L 8b- 8f 8d-	4.ryy	.	.
-24GG- 24GGG-y	.	.	.	.	.
-24GG-JJ 24GGG-	.	.	.	.	.
-24GG-LL 24GGG-	.	8cc 8b- 8en 8c	.	.	>
+24GG 24GGG	.	.	.	.	.
+24GGJJ 24GGG	.	.	.	.	.
+24GGLL 24GGG	.	8cc 8b- 8en 8c	.	.	>
 24CC 24CCC	.	.	.	.	.
 24CCJJ 24CCC	.	.	.	.	.
 (<24DD-LL> 24DDD-	.	8eJ 8B-< 8En<)	.	.	.
@@ -3743,7 +3745,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 *	*	*v	*v	*	*
 =225	=225	=225	=225	=225
 *Xtuplet	*	*Xtuplet	*	*
-24FF\ 24FFF\	.	24G#X<LL	.	.
+24FF\ 24FFF\	.	24e-<LL 24G#X<	.	.
 24rFF	.	24An<	.	.
 24E-	.	24g-XJJ 24c	.	<
 16.G-XLL	.	24anLL 24dn	.	.
@@ -3781,10 +3783,10 @@ N[>8d-> 8b->J	.	16cc	.	.
 24d-LL 24D-	.	8bb-J 8ff 8b-	8ryy	.	]
 24c 24C	.	.	.	.	.
 24B-JJ 24BB-	.	.	.	.	.
-24A-LL< 24AA-	.	8ddd-L< 8bb- 8ff	4.ryy	.	.
-24G- 24GG-y	.	.	.	.	.
-24G-JJ 24GG-	.	.	.	.	.
-24G-LL< 24GG-	.	8ccc 8bb- 8een 8cc	.	.	.
+24A-LL< 24AA-	.	8ddd-L< 8bb- 8ff 8dd-	4.ryy	.	.
+24G 24GG	.	.	.	.	.
+24GJJ 24GG	.	.	.	.	.
+24GLL< 24GG	.	8ccc 8bb- 8een 8cc	.	.	.
 24C 24CC	.	.	.	.	.
 24CJJ 24CC	.	.	.	.	.
 (</24D-LL 24DD-/	.	8eeJ 8cc 8b- 8en	.	.	.
@@ -3809,7 +3811,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 *ped	*	*	*	*
 16CCLL	.	24A-<LL	.	.
 .	.	24En<	.	.
-16GG	.	.	.	.
+16BB-	.	.	.	.
 .	.	24G<JJ	.	.
 16Eny	.	24A-<LL	.	.
 .	.	24G<	.	.
@@ -3864,7 +3866,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 *	*	*Xped	*	*
 .	.	24f	.	.
 16cJJ	.	.	.	.
-.	.	24bnyJJ	.	.
+.	.	24b-JJ	.	.
 *ped	*	*	*	*
 16CLL	.	24a-LL	.	.
 .	.	24en	.	.
@@ -3877,7 +3879,7 @@ N[>8d-> 8b->J	.	16cc	.	.
 16c	.	24dd-LL>	.	.
 .	.	24cc	.	.
 *Xped	*	*	*	*
-16bny>JJ	.	.	.	.
+16b->JJ	.	.	.	.
 .	.	24aa-JJ	.	.
 =230	=230	=230	=230	=230
 *ped	*	*	*	*

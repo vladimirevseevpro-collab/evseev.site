@@ -16,6 +16,7 @@
 *k[f#c#g#]	*	*k[f#c#g#]	*	*
 *f#:	*	*f#:	*	*
 *M3/4	*	*M3/4	*	*
+*MM92	*MM92	*MM92	*MM92	*MM92
 *	*	*	*	*
 =1	=1	=1	=1	=1
 *Xtuplet	*	*	*	*
@@ -962,7 +963,7 @@
 8AL	.	.	16ee# 16cc# 16e#	.	.
 .	.	.	16ff#J 16f#	.	.
 *	*	*ped	*	*	*
-8dJ 8B 8F# 8D#y	.	.	8gg#L 8dd 8b 8g#	.	.
+8dJ 8B 8F# 8Dny	.	.	8gg#L 8dd 8b 8g#	.	.
 !LO:TX:t=P:cross-measure beam:problem	!	!	!	!	!
 8BB\ 8BBB\	.	.	16ff#L 16f#	.	.
 .	.	.	16gg#JJ 16g#	.	.
@@ -988,7 +989,7 @@
 8AL	.	.	16gg# 16cc# 16g#	.	.
 .	.	.	16ff#J 16f#	.	.
 *	*	*ped	*	*	*
-8dJ 8B 8G# 8D#y	.	.	8ee#L 8dd 8b 8e#	.	.
+8dJ 8B 8G# 8Dny	.	.	8ee#L 8dd 8b 8e#	.	.
 !LO:TX:t=P:cross-measure beam:problem	!	!	!	!	!
 8BB\ 8BBB\	.	.	16ff#L 16f#	.	.
 .	.	.	16gg#JJ 16g#	.	.
@@ -1330,7 +1331,7 @@
 *	*	*Xped	*	*
 .	.	.	.	.
 8AAL\	.	8A<'>L	.	.
-8FF#J	.	8E<'>J	.	.
+8FF#J	.	8F#<'>J	.	.
 =90	=90	=90	=90	=90
 *	*	*ped	*	*
 !	!	!LO:TX:b:t=P:akcent:problem	!	!
@@ -1377,7 +1378,7 @@
 8AAL\	.	8A<'>L	.	.
 8FFn	.	8Fn<'>	.	.
 8AA	.	8A<'>	.	.
-8DDJ	.	16F<'>J	.	.
+8DDJ	.	16D<'>J	.	.
 .	.	32r	.	.
 .	.	32a	.	.
 =93	=93	=93	=93	=93
@@ -1850,7 +1851,7 @@
 32CJJJ	.	32ccJJJ)	.	.
 *	*	*Xped	*	*
 8AAL\	.	8a/	.	.
-8CCnJ	.	16C#<	.	.
+8CCnJ	.	16Cn<	.	.
 .	.	32r	.	.
 .	.	32aa	.	.
 =124	=124	=124	=124	=124
@@ -1904,6 +1905,7 @@
 32CJJJ	.	32cJJJ)	.	.
 !!LO:LB:g=original
 =127	=127	=127	=127	=127
+*MM138	*MM138	*MM138	*MM138	*MM138
 *	*	*ped	*	*
 !	!	!LO:TX:a:t=P:text:problem:"doppio movimento" kursywą	!	!
 !	!	!LO:TX:a:B:t=doppio movimento, Tempo di Mazourka.	!	!
@@ -2947,7 +2949,7 @@
 *tuplet	*	*tuplet	*	*
 !	!	!LO:TX:t=P:złe wyświetlanie numeru trioli:problem	!	!
 !LO:TUP:a	!	!LO:TUP:a	!	!
-24ff##X	.	24fef##X	.	.
+24ff##X	.	24fff##X	.	.
 24gg#	.	24ggg#	.	.
 24ccc#JJ	.	24cccc#JJ	.	.
 =260	=260	=260	=260	=260
@@ -2958,6 +2960,7 @@
 4r	.	4r	.	.
 *clefF4	*	*	*	*
 =261	=261	=261	=261	=261
+*MM92	*MM92	*MM92	*MM92	*MM92
 4r	.	4r	.	.
 4r	.	4r	.	.
 8r	.	8r	.	.
@@ -3780,41 +3783,41 @@
 *Xped	*	*	*	*	*
 *cue	*	*	*	*	*
 !LO:TX:t=P:problem:single beamed tuplet	!	!	!	!	!
-104%3DD#L/	.	4ddd#	8bb# 8dd#L	.	.
-104%3EE	.	.	.	.	.
-104%3EE#	.	.	.	.	.
-104%3FF#	.	.	.	.	.
-104%3FF##J	.	.	.	.	.
+20DD#L/	.	4ddd#	8bb# 8dd#L	.	.
+20EE	.	.	.	.	.
+20EE#	.	.	.	.	.
 .	.	.	8bb# 8dd#J	.	.
+20FF#	.	.	.	.	.
+20FF##J	.	.	.	.	.
 !	!	!	!LO:TX:t=P:kreska taktowa przez połowę systemu (w prawej ręce):problem	!	!
 !LO:TX:t=P:cross-measure beam:problem	!	!	!	!	!
 =315	=315	=315	=315	=315	=315
-104%3GG#L	.	.	.	.	.
-104%3AA	.	.	.	.	.
-104%3AA#	.	.	.	.	.
-104%3BB	.	.	.	.	.
 !	!	!	!LO:TX:t=P:źle wyświetla się:problem	!	!
-.	.	4dddn	8bbn 8ddnL	.	.
-104%3BB#	.	.	.	.	.
-104%3C#	.	.	.	.	.
-104%3D	.	.	.	.	.
-104%3D#	.	.	.	.	.
-104%3EnN	.	.	8bbny 8ddnyJ	.	.
-104%3E#	.	.	.	.	.
-104%3F#X	.	.	.	.	.
-104%3F##	.	.	.	.	.
-104%3G#	.	.	.	.	.
+42GG#L	.	4dddn	8bbn 8ddnL	.	.
+42AA	.	.	.	.	.
+42AA#	.	.	.	.	.
+42BB	.	.	.	.	.
+42BB#	.	.	.	.	.
+42C#	.	.	.	.	.
+.	.	.	8bbny 8ddnyJ	.	.
+42D	.	.	.	.	.
+42D#	.	.	.	.	.
+42EnN	.	.	.	.	.
+42E#	.	.	.	.	.
+42F#X	.	.	.	.	.
 .	.	4ccc#	8aa 8cc#L	.	.
-104%3An	.	.	.	.	.
-104%3A#	.	.	.	.	.
-104%3B	.	.	.	.	.
-104%3B#	.	.	.	.	.
+42F##	.	.	.	.	.
+42G#	.	.	.	.	.
+42An	.	.	.	.	.
+42A#	.	.	.	.	.
+42B	.	.	.	.	.
 .	.	.	8aa 8cc#J	.	.
-104%3c#	.	.	.	.	.
-104%3dn	.	.	.	.	.
+42B#	.	.	.	.	.
+42c#	.	.	.	.	.
+42dn	.	.	.	.	.
 *ped	*	*	*	*	*
-104%3d#	.	.	.	.	.
-104%3eJ	.	.	.	.	.
+42d#	.	.	.	.	.
+42eJ	.	.	.	.	.
 *Xcue	*	*	*	*	*
 !LO:TX:t=P:diminuendolike accent:problem	!	!	!	!	!
 4e#^<t	.	4bb	8gg#L 8cc# 8b	.	.

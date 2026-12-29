@@ -857,7 +857,7 @@
 !	!	!LO:TX:a:t=Loco	!	!
 8.aL 8.A	.	16eeeLL	.	.
 .	.	16ddd	.	.
-.	.	16ccc	.	.
+.	.	16ccc#	.	.
 16eJk 16E	.	16ggJJ	.	.
 4A 4AA	.	16eeLL	.	.
 .	.	16dd	.	.
@@ -880,7 +880,7 @@
 (<16dLL	.	.	(>16dddLL	.	.
 16e	.	.	16ccc#	.	.
 16f#	.	.	16bbn	.	.
-16ddJJ)	.	.	16ffJJ)	.	.
+16ddJJ)	.	.	16ff#JJ)	.	.
 (<16c#XLL	.	.	(>16ccc#LL	.	>
 16d	.	.	16bb	.	.
 16e	.	.	16aa	.	.
@@ -894,7 +894,7 @@
 (<16ALL	.	(>16aaLL	.	.
 16B	.	16gg	.	.
 16c#	.	16ff#X	.	.
-16aJJ)	.	16ccJJ)	.	.
+16aJJ)	.	16cc#JJ)	.	.
 *clefF4	*	*	*	*
 (>16GLL	.	(>16ggLL	.	.
 16A	.	16ff#	.	.
@@ -1237,7 +1237,7 @@
 !	!	!LO:TX:t=Cres-cen-do:dur=5qes:ext=ud:problem:text with extention lines	!	!
 16ggJJ	.	16bb-JJ	.	.
 16b-LL	.	16gggLL	.	.
-16cc#	.	16fff	.	.
+16ccn	.	16fff	.	.
 16cc#X	.	16eee	.	.
 16ggJJ	.	16bb-JJ	.	.
 16aLL	.	16fff#XLL	.	.
@@ -1594,7 +1594,7 @@
 *Xped	*	*	*	*	*	*	*
 .	.	.	.	16cnJJ	.	1	.
 .	[>/4F	8.DL	.	16B-LL	.	2	.
-.	.	.	.	16e	.	.	.
+.	.	.	.	16e-	.	.	.
 .	.	.	.	16d	.	.	.
 .	.	16CJ	.	16AJJ	.	.	.
 *v	*v	*v	*	*	*v	*v	*
@@ -1640,7 +1640,7 @@
 .	.	.	16aaaJJ	.	.
 =79	=79	=79	=79	=79	=79
 *	*	*	*	*^	*
-4f	2e-X 2E-y	.	16bbbnLL	.	2	.
+4f	2e-X 2F	.	16bbbnLL	.	2	.
 .	.	.	16cccc	.	3	.
 .	.	.	16ffff	.	5	.
 .	.	.	16eeeeJJ	.	4	.

@@ -17,6 +17,7 @@
 *k[f#c#g#]	*k[f#c#g#]	*	*k[f#c#g#]	*	*
 *f#:	*f#:	*	*f#:	*	*
 *M2/4	*M2/4	*	*M2/4	*	*
+*MM96	*MM96	*MM96	*MM96	*MM96	*MM96
 *	*	*	*	*	*
 =1	=1	=1	=1	=1	=1
 !	!	!LO:DY:rj	!	!	!
@@ -88,6 +89,7 @@
 !!LO:LB:g=original
 =13||	=13||	=13||	=13||	=13||	=13||
 !!!OMD: Più lento. [quarter] = 60.
+*MM60	*MM60	*MM60	*MM60	*MM60	*MM60
 !	!	!LO:DY:rj	!	!	!LO:DY:a
 4A	4cc# 4a 4e	p	4cc#	Rze-	.
 4D	4b 4f# 4d	.	4dd	-ko	.
@@ -272,6 +274,7 @@
 !!LO:PB:g=original
 =47||	=47||	=47||	=47||	=47||	=47||
 !!!OMD: Tempo Io.
+*MM96	*MM96	*MM96	*MM96	*MM96	*MM96
 !	!	!LO:DY:rj	!	!	!
 *ped	*	*	*	*	*
 4FF#	4.dd	p	2rdd	.	.
@@ -342,6 +345,7 @@
 !!LO:LB:g=original
 =59||	=59||	=59||	=59||	=59||	=59||
 !!!OMD: Più lento. [quarter] = 60.
+*MM60	*MM60	*MM60	*MM60	*MM60	*MM60
 4A	4cc# 4a 4e	p	4cc#	Sie-	.
 4D	4b 4f# 4d	.	4dd	-dem	.
 =60	=60	=60	=60	=60	=60
@@ -525,6 +529,7 @@
 !!LO:LB:g=original
 =93||	=93||	=93||	=93||	=93||	=93||
 !!!OMD: Tempo Io.
+*MM96	*MM96	*MM96	*MM96	*MM96	*MM96
 *ped	*	*	*	*	*
 4FF#	4.dd	p	2rdd	.	.
 [<4F#	.	.	.	.	.

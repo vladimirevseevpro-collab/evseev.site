@@ -634,6 +634,7 @@
 .	32cc-XJJJ)	.	.
 !!LO:LB:g=original
 =39	=39	=39	=39
+*MM120	*MM120	*MM120	*MM120
 *^	*	*	*
 *	*	*8va	*	*
 !	!LO:TX:a:t=dolce.	!LO:TX:a:t=meno mosso.	!	!
@@ -1548,7 +1549,7 @@ N[>4ee- 4cc-X	N[>8a-L	24dddd-XLL	.	>
 .	24eee-JJ	.	.	.
 *ped	*	*	*	*
 !	!	!	!	!LO:DY:b=2
-8f-XJ 8c 8A-X)	24fff-XLL	.	.	fz
+8f-XJ 8c-X 8A-X)	24fff-XLL	.	.	fz
 .	24ccc-X	.	.	.
 .	24aa-JJ	.	.	.
 !LO:TX:b:t=P:cross-measure beam:problem	!	!	!	!
@@ -1853,7 +1854,7 @@ N[>4ee- 4cc-X	N[>8a-L	24dddd-XLL	.	>
 .	8qee- 8qcc/)	.	.
 !	!LO:TX:a:t=P:note-head-side tuplet number:problem	!	!
 8c'>J)	(>12ggL 12ee-	.	[
-.	12ff 12dd	.	.
+.	12ff 12dd-	.	.
 (>24E-LL\	.	.	.
 24F	12ee-J 12cc)	.	.
 *Xped	*	*	*
@@ -1878,7 +1879,7 @@ N[>4ee- 4cc-X	N[>8a-L	24dddd-XLL	.	>
 (>24E-LL	.	.	.
 24F	.	.	.
 24E-J	.	.	.
-8d'>J)	8ccL 8a-	.	.
+8d-'>J)	8ccL 8a-	.	.
 (>24E-LL\	8b-J 8e-	.	.
 24F	.	.	.
 *Xped	*	*	*
@@ -4330,7 +4331,7 @@ N(>8aanL 8ee- 8cc	24cccLL	.	.
 .	16ddJJ	.	.
 =328	=328	=328	=328
 (>4AAn (<4AAAn\)	16cc#XLL	.	.
-.	16a-	.	.
+.	16an	.	.
 .	16en)	.	.
 .	16cc#JJ	.	.
 !LO:S:s=1:note:problem:note-level slur	!	!	!
@@ -4486,7 +4487,7 @@ N(>8aanL 8ee- 8cc	24cccLL	.	.
 =343	=343	=343	=343	=343
 !LO:TX:a:t=P:mixed beam:problem	!	!	!	!
 8dd'>L\	16fffLL	.	[[	.
-.	16ag#X	.	.	.
+.	16gg#X	.	.	.
 8F'<J/	16bbn	.	.	.
 .	16ggg#XJJ	.	.	.
 !LO:TX:a:t=P:mixed beam:problem	!	!	!	!

@@ -45,8 +45,8 @@
 *v	*v	*	*	*
 !!LO:LB:g=original
 =5	=5	=5	=5
-4AA\ [4F\	(4cc	[4f	>
-8AA-\ 8F\]	8dd)	8f] 8b-	]
+4AA\ 4F\	(4cc	4f	>
+8AA-\ 8F\	8dd)	8f 8b-	]
 8r	8r	8r	.
 8.AA- (8.FL<	(8.ddL	4b-	<
 16GG 16E-Jk)	16ee-Jk)	.	.
@@ -89,11 +89,11 @@
 8d) 8f	.	8b- 8bb-)	]]
 8r	.	8r	.
 (8.ddL	(8.bb-L	4ff	<
-16aJk)	16cccJk)	.	.
+16a 16ccJk)	16cccJk)	.	.
 =12	=12	=12	=12
 *^	*	*	*
-4a/ ((4cc/	2ryy	(4ccc	[4ff	.
-8a- 8b-))	.	8ddd)	8ff]	.
+4a/ ((4cc/	2ryy	(4ccc	4ff	.
+8a- 8b-))	.	8ddd)	8ff	.
 8r	.	8r	8r	.
 4b-	(8.gL	(8.eee-L	4bb-	.
 .	16g-Jk)	16eeenJk)	.	.
@@ -382,7 +382,7 @@
 12FF	.	.
 12D-J	.	.
 !	!	!LO:HP:t=decresc.
-12BBB-L	4dd- 4ddd-	>
+12AAA-L	4dd- 4ddd-	>
 12FF	.	.
 12D-J	.	.
 =53	=53	=53
@@ -465,7 +465,7 @@
 .	12b-L	>
 .	12f	.
 .	12d-J	.
-4CC 4D-	12fL	.
+4DD- 4D-	12fL	.
 .	12d-	.
 .	12B-J	.
 =61	=61	=61

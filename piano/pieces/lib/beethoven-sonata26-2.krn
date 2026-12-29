@@ -15,7 +15,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M2/4	*M2/4	*
-*MM54	*MM54	*
+*MM24	*MM24	*MM24
 =1-	=1-	=1-
 *^	*	*
 *	*^	*	*
@@ -159,7 +159,7 @@
 .	32ccc	.
 .	32bb-	.
 .	32aanJJJ	.
-.	32bb-LLL	.
+.	32cccLLL	.
 .	32aa	.
 .	32gg	.
 .	32ff#JJJ	.
@@ -202,7 +202,7 @@
 32d	.	.
 32A 32c	16gJJ)	.
 32dJJJ	.	.
-32A 32cLLL	(16a-'LL	<
+32A 32cLLL	(16an'LL	<
 32d	.	.
 32G 32Bn	16bn'JJ)	.
 32dJJJ	.	.
@@ -232,7 +232,7 @@
 .	64b)	.
 32d	(64dd	.
 .	64cc#JJJJ)	.
-32G 32B-	(128ddLLLLL	.
+32G 32Bn	(128ddLLLLL	.
 .	128cc#	.
 .	128een	.
 .	128ddJJ	.
@@ -330,7 +330,7 @@
 16d-) 16f 16a-JJ	.	16dd-JJ)	.
 *	*v	*v	*
 =25	=25	=25
-8c 8e- 8a-L	8ee-L	.
+8c 8e- 8a-L	8ffL	.
 .	(32ee-qLL	.
 .	32ffq	.
 .	32ee-q	.
@@ -338,7 +338,7 @@
 [8c [8e- [8anJ	16.ee-L)	.
 .	32ffJJk	.
 16c] 16e-] 16aLL]	([8gg-	.
-16B- 16d 16g-	.	.
+16B- 16d- 16g-	.	.
 16An 16c 16f	32gg-LLL]	.
 .	32ff	.
 16A 16c 16fJJ	32eee-	.
@@ -368,7 +368,7 @@
 .	32enJJk	.	.
 8FFF 8CC 8FF	(16.gLL)	8A- 8c	sf
 .	32fJJk	.	.
-8CC 8EEnJ	(16.a-LL)	8G 8cJ	sf
+8CC 8EEnJ 8EEE	(16.a-LL)	8G 8cJ	sf
 .	32gJJk	.	.
 8r	(32eLLL)	8ryy	p
 .	32g	.	.
@@ -587,7 +587,7 @@
 8F	[8aa-J)	.
 8d	16.aa-LL]	.
 .	32ffJk	.
-8A-J	[8dddJ	.
+8FJ	[8dddJ	.
 *clefG2	*	*
 =42	=42	=42
 8fL	16.dddLL]	.

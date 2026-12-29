@@ -208,7 +208,7 @@
 8g#J 8e 8c#	.	16fff#X 16ddd#X	3	2	.
 .	.	16gggnJJ 16eee	4	1	.
 8g#L 8e 8c#	.	16ggg#XLL 16eee#X	3	1	.
-.	.	16aaa# 16fff#	4	2	.
+.	.	16aaa 16fff#	4	2	.
 8f#J 8c# 8G#	.	16aaa#X 16fff##X	3	1	.
 .	.	16bbbnyJJ 16ggg#	4	2	[
 *clefF4	*	*	*	*	*
@@ -632,12 +632,12 @@
 .	.	16bbb- 16ggg	.	.
 .	.	16eee-JJ 16ccc	.	.
 .	.	16aaaLL 16fff	.	.
-.	.	16ddd 16bb	.	.
+.	.	16ddd 16bb-	.	.
 .	.	16ggg 16eee-	.	.
 .	.	16cccJJ 16aa	.	.
 *	*	*Xped	*	*
 8fL 8d 8B-X	.	16fffLL 16ddd	.	.
-.	.	16bb 16gg	.	.
+.	.	16bb- 16gg	.	.
 8gJ 8F	.	16eee- 16ccc	.	.
 .	.	16aaJJ 16ff	.	.
 *	*	*X8va	*	*
@@ -651,15 +651,15 @@
 .	.	.	16bb-LL 16gg	.	.
 .	.	.	16ee- 16cc	.	.
 8f 8F)	.	.	16aa 16ff	.	.
-.	.	.	16ddJJ 16b	.	.
+.	.	.	16ddJJ 16b-	.	.
 4r	.	.	16ggLL 16ee-	.	.
 .	.	.	16cc 16a	.	.
 .	.	.	16ff 16dd	.	.
-.	.	.	16bJJ 16g	.	.
+.	.	.	16b-JJ 16g	.	.
 *clefF4	*	*	*	*	*
 8F'L	.	8ryy	16ee-LL 16cc	.	.
 .	.	.	16aJJ 16f	.	.
-8BB-X'J	.	8dd')	8dd 8b	.	.
+8BB-X'J	.	8dd')	8dd 8b-	.	.
 *	*	*v	*v	*	*
 =31	=31	=31	=31	=31
 *ped	*	*	*	*
@@ -677,7 +677,7 @@
 16bbn 16gg#X	.	16fffn 16dddn	.	.
 16ee 16cc#X	.	16bbb-X 16gggn	.	.
 16bb-XJJ 16ggn	.	16eeeJJ 16ccc#X	.	.
-16eenLL 16ccn	.	16aaaLL 16fff#X	.	.
+16ee-LL 16ccn	.	16aaaLL 16fff#X	.	.
 16aa 16ff#X	.	16eee- 16cccn	.	.
 16dd 16bn	.	16aaa-X 16fffn	.	.
 16aa-XJJ 16ffn	.	16dddJJ 16bbn	.	.
@@ -708,7 +708,7 @@
 16b-XJJ 16gn	.	16eeJJ 16cc#X	.	.
 16e-XLL 16cn	.	16aaLL 16ff#X	.	.
 16a 16f#X	.	16ee-X 16ccn	.	.
-16d 16Bn	.	16aan 16ffn	.	.
+16d 16Bn	.	16aa- 16ffn	.	.
 16a-XJJ 16fn	.	16ddJJ 16bn	.	.
 16d-XLL 16B-X	.	16ggLL 16een	.	.
 16g 16en	.	16dd-X 16b-X	.	.
@@ -1237,7 +1237,7 @@
 .	.	.	16aa#y 16ff##X	3	1	.
 *	*	*	*Xped	*	*	*
 .	(>8C#J	.	16aan 16ff#X	4	2	.
-.	.	.	16gg#JJ 16een	3	1	.
+.	.	.	16gg#JJ 16ee#X	3	1	.
 4BB#X	8BB#XL	.	16ggnLL 16een	4	1	.
 *	*	*	*ped	*	*	*
 .	.	.	16ff# 16dd#	3	2	.
@@ -1254,7 +1254,7 @@
 8GG#	.	16bLL 16g#	.	.	.
 .	.	16a#X 16f##X	.	.	.
 4r	.	16an 16f#X	.	.	>
-.	.	16g#JJ 16e	.	1	.
+.	.	16g#JJ 16e#X	.	1	.
 .	.	16gnLL 16en	.	1	.
 .	.	16f# 16d#	.	.	.
 (<8DD#L	.	16fn 16dn	5	.	.
@@ -1295,6 +1295,7 @@
 4rG	.	4r<GG	.	.
 2GG# (<2CC#\	.	(>2A#<^>/ 2G#< 2E<	.	.
 =62	=62	=62	=62	=62
+*MM60	*MM60	*MM60	*MM60	*MM60
 4GG# 4GGG#\)	.	4B#</) 2G#< 4D#<	.	.
 .	.	.	.	.
 4r	.	4r	.	.

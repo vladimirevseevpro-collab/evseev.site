@@ -15,6 +15,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *A-:	*A-:	*
 *M4/4	*M4/4	*
+*MM66	*MM66	*MM66
 *met(c)	*met(c)	*
 =1-	=1-	=1-
 *	*^	*
@@ -651,6 +652,7 @@
 *v	*v	*	*
 !!LO:LB:g=original
 =27||!	=27||!	=27||!
+*MM88	*MM88	*MM88
 *M12/8	*M12/8	*
 *	*	*
 .	16qcc/LL	.
@@ -754,7 +756,7 @@
 .	8c 8A-	8a-X 8f	.
 2ryy	8cJ 8A-	8gJ 8f	.
 !	!LO:S:s=1:note:problem:note-level slur	!	!
-.	8cL (8A- >8F	8a-L 8\	<
+.	8cL (8A- >8F	8a-L 8f\	<
 .	8E-	8b- 8f	.
 .	8D-J)	8bnJ 8f	[
 !!LO:LB:g=original
@@ -793,7 +795,7 @@
 =35	=35	=35
 *	*^	*
 *ped	*	*	*
-8AA-'L	2.ryy	(8ccL) 8g]	<
+8AA-'L	2.ryy	(8ccL) 8g-]	<
 8c 8A-	.	8dd- 8g	.
 *Xped	*	*	*
 8cJ 8A-	.	8ee-J 8g	.
@@ -1041,9 +1043,9 @@
 *Xped	*	*	*
 *ped	*	*	*
 8C#'L	(8b-XL 8bb-X	>	.
-8g# 8e	8ee	]	.
+8gn 8e	8ee	]	.
 *Xped	*	*	*
-8g#J 8A	8aaJ) 8a	.	.
+8gnJ 8A	8aaJ) 8a	.	.
 *ped	*	*	*
 8D'L	(8bnL 8bbn	>	.
 8f# 8d	8dd	]	.
@@ -1079,9 +1081,9 @@
 =49	=49	=49	=49	=49
 *ped	*	*	*	*
 8C#'L	(>4bb-X	8b-XL 8bb-X	>	.
-8g# 8e	.	8ee	]	.
+8gn 8e	.	8ee	]	.
 *Xped	*	*	*	*
-8g#J 8A	8ryy	8aaJ) 8a	.	.
+8gnJ 8A	8ryy	8aaJ) 8a	.	.
 *ped	*	*	*	*
 8D'L	(4gg#	8g#L 8gg#	>	.
 8f# 8d	.	8dd	]	.
@@ -1123,6 +1125,7 @@
 *	*	*v	*v
 !!LO:LB:g=original
 =51	=51	=51
+*MM66	*MM66	*MM66
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *M4/4	*M4/4	*
 *met(c)	*met(c)	*
@@ -1351,7 +1354,7 @@
 =60	=60	=60	=60
 *ped	*	*	*
 12E-L\	4E-/	8dd-L	.
-12g	.	.	.
+12g-	.	.	.
 .	.	24dd-L	.
 12B-J	.	24ee-	.
 *Xped	*	*	*
@@ -1513,7 +1516,7 @@
 .	28r	.
 *Xped	*	*
 .	.	.
-.	(28bJk	.
+.	(28b-Jk	.
 =66	=66	=66
 *ped	*	*
 12AA-L	4a-\	.
@@ -1789,6 +1792,7 @@
 .	.	.	14b-J)	.
 *v	*v	*v	*	*
 =;<75	=;<75	=;<75
+*MM60	*MM60	*MM60
 *	*^	*
 *	*	*^	*
 !	!	!LO:TX:a:B:t=Lento.	!	!

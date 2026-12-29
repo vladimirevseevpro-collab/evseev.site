@@ -185,7 +185,7 @@
 .	.	8ddJ	.	.	.
 4F 4FF	.	4ryy	4cc\ 4a- 4dn	.	.
 =20	=20	=20	=20	=20	=20
-4G/ 4GG	.	4ryy	4bn'>\ 4g'> 4d-'>	.	.
+4G/ 4GG	.	4ryy	4bn'>\ 4g'> 4dn'>	.	.
 4c' 4C	.	4ryy	4cc'>\ 4g'> 4en'>)	.	.
 4C 4CC	.	(>8cccL	4een 4cc	.	.
 .	.	8bb-J	.	.	.
@@ -3802,7 +3802,7 @@ N(>12CC-XL\	.	4r	.	>
 8b-	.	8gg	.	.
 8dd-	.	8bb-	.	.
 *	*	*8va	*	*
-8ff	.	8dddd-	.	.
+8ff	.	8ddd-	.	.
 8gg	.	8fff	.	[
 8bb-J	.	8gggJ)	.	.
 =387	=387	=387	=387	=387
@@ -4011,7 +4011,7 @@ N(>12CC-XL\	.	4r	.	>
 (>4G	.	12ggL	4ff 4b-	.	.
 .	.	12gg#	.	.	<
 .	.	12aaJ	.	.	.
-4f 4d-X)	.	12bb-L	4ggn 4ff	.	.
+4f 4d-X)	.	12bb-L	4gg# 4ff	.	.
 *Xped	*	*	*	*	*
 .	.	12bbn	.	.	.
 .	.	12cccJ	.	.	[
@@ -4116,7 +4116,7 @@ N(>12CC-XL\	.	4r	.	>
 *	*	*	*8va	*	*	*
 *ped	*	*	*	*	*	*
 4C'<	4ryy	.	12ddd-XL	4bb- 4een	.	.
-.	.	.	12eee-X	.	.	.
+.	.	.	12eeen	.	.	.
 .	.	.	12ddd-J)	.	.	f
 *Xped	*	*	*	*	*	*
 *clefG2	*	*	*	*	*	*
@@ -4134,7 +4134,7 @@ N(>12CC-XL\	.	4r	.	>
 .	.	.	12fff#J	.	.	.
 !!LO:LB:g=original
 =424	=424	=424	=424	=424	=424	=424
-8ccL 8a-X 8f\	8ryy	.	12fffnL	4aa-X	.	.
+8ddL 8a-X 8f\	8ryy	.	12fffnL	4aa-X	.	.
 !	!	!	!LO:TX:t=P:diminuendolike accent:problem	!	!	!
 .	.	.	12ggg^<	.	.	.
 8cJ	4c/	.	.	.	.	.
@@ -4278,7 +4278,7 @@ N(>12CC-XL\	.	4r	.	>
 .	.	.	.	12ccccn	.	[
 .	.	.	.	12eeee-XJ	.	.
 !LO:TX:t=P:diminuendolike accent:problem	!	!	!	!	!	!
-2d^<	.	.	.	12dddd-XL	.	.
+2d-^<	.	.	.	12dddd-XL	.	.
 .	.	.	.	12cccc-X	.	.
 .	.	.	.	12bbb-J	.	.
 .	.	4G- 4D-)	.	12aaa-XL	.	.

@@ -45,7 +45,7 @@
 8r	16aan
 .	16bb-
 8FF	16ccc
-.	16ddd
+.	16ddd-
 =3	=3
 8BB-	16eee-
 .	16fff
@@ -83,7 +83,7 @@
 =5	=5
 8BB-	16cc
 .	16dd-
-8EE- 8G- 8e-	16ee-
+8E- 8G- 8e-	16ee-
 .	16ff
 8r	16gg-
 .	16aa-
@@ -116,7 +116,7 @@
 .	16ff
 =7	=7
 8BB-	16aa-
-.	16gg
+.	16gg-
 8E- 8G- 8e-	16aan
 .	16bb-
 8r	16ddd-
@@ -244,7 +244,7 @@
 .	16ccc
 8G-	16ccc#
 .	16dddn
-8An 8d- 8an	16fff
+8An 8c 8an	16fff
 .	16eee-
 8r	16cccn
 .	16aan
@@ -363,7 +363,7 @@
 .	16ccc
 8BBB- 8BB-	16bb-
 .	16aa-
-8E- 8G- 8d 8e-	16gg-
+8E- 8G- 8e-	16gg-
 .	16ff
 8r	16ee-
 .	16dd-
@@ -474,7 +474,7 @@
 =28	=28
 8FF#	16a#
 .	16bn
-8FF# 8A# 8en	16cc#
+8F# 8A# 8en	16cc#
 .	16ddn
 8r	16dd#
 .	16een
@@ -544,7 +544,7 @@
 .	16an
 .	16a-
 .	16gn
-4E- 4G- 4B- 4c	16a-
+4E- 4G- 4B- 4c	16an
 .	16g
 .	16g-
 .	16f
@@ -716,7 +716,7 @@
 16FFF	16FF
 16BBB-	16BB-
 16AAAn	16AAn
-16GG-	16GG-
+16GGG-	16GG-
 16FFF	16FF
 16DD-	16D-
 16CCn	16Cn

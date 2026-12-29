@@ -9,13 +9,13 @@
 **kern	**kern	**dynam
 *staff2	*staff1	*staff1/2
 *Ipiano	*Ipiano	*Ipiano
-*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]	*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]	*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]
+*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]	*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]	*>[TA,TA,TB,TB,1A,1A1,1A,1A2,1B,1B1,1B,1B2,Var2,Var3,4I,4A,4A1,4A,4A2,4B,4B1,4B,4B2,Var5,Var6,Theme]
 *>norep[TA,TB,1A,1A2,1B,1B2,Var2,Var3,4I,4A,4A2,4B,4B2,Var5,Var6,Theme]	*>norep[TA,TB,1A,1A2,1B,1B2,Var2,Var3,4I,4A,4A2,4B,4B2,Var5,Var6,Theme]	*>norep[TA,TB,1A,1A2,1B,1B2,Var2,Var3,4I,4A,4A2,4B,4B2,Var5,Var6,Theme]
 *>TA	*>TA	*>TA
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *E:	*E:	*
 *M3/4	*M3/4	*
-*MM84	*MM84	*
+*MM56	*MM56	*MM56
 *clefF4	*clefG2	*
 =1-	=1-	=1-
 *	*^	*
@@ -311,6 +311,7 @@ a>32qJJJ)	.	.
 !!LO:TX:a:B:t=Leggiermente
 !!LO:TX:a:i:t=Variation II
 *M3/4	*M3/4	*
+*MM72	*MM72	*MM72
 16EELL	16r	p
 16r	(16BLL	.
 16r	16g#JJ)	.
@@ -727,6 +728,7 @@ a>32qJJJ)	.	.
 !!LO:TX:a:B:t=Allegro vivace
 !!LO:TX:i:a:t=Variation III
 *M2/4	*M2/4	*
+*MM132	*MM132	*MM132
 16G#LL	8e	f
 16B	.	.
 16A	8r	.
@@ -1032,6 +1034,7 @@ a>32qJJJ)	.	.
 !!LO:TX:B:a:t=Un poco meno andante
 !!LO:TX:i:a:t=Variation IV
 *M9/8	*M9/8	*
+*MM66	*MM66	*MM66
 *^	*	*
 !	!	!LO:TX:c:i:t=piacevole	!
 4g#	4.ryy	(16bLL]	.
@@ -1197,10 +1200,10 @@ a>32qJJJ)	.	.
 16GJJ)	.	16eeJJ)	.
 4.ryy	(8CL<	8ee (8aa#L	.
 .	8BBn	8dd#X 8bbn	.
-.	8AAJ)	[8b-J)	.
+.	8AAJ)	[8bnJ)	.
 !!LO:LB:g=original
 =108	=108	=108	=108
-4GG#	4.ryy	(16b-LL]	.
+4GG#	4.ryy	(16bnLL]	.
 .	.	16dd#	.
 .	.	16ee	.
 .	.	16g#X	.
@@ -1472,6 +1475,7 @@ a>32qJJJ)	.	.
 !!LO:TX:a:B:t=Allegro ma non troppo
 !!LO:TX:a:i:t=Variation V
 *M4/4	*M4/4	*
+*MM176	*MM176	*MM176
 4r	2G#	f
 4EE'	.	.
 [2GG#z	[<2E	.
@@ -1581,7 +1585,7 @@ a>32qJJJ)	.	.
 .	8ee	.	.
 .	8ff#	8aL	.
 .	8gg#J	8eJ	.
-(<2c#	8aaL	4fn	.
+(<2cn	8aaL	4fn	.
 .	8bb	.	.
 .	8ccc	4e	.
 .	8aaJ	.	.
@@ -1602,7 +1606,7 @@ a>32qJJJ)	.	.
 *	*	*^	*
 8eL	[2cn	8eeeL>	2ryy	.
 8fn	.	8dddn	.	.
-8g#	.	8eee	.	.
+8gn	.	8eee	.	.
 8fJ	.	8fffnJ	.	.
 4e	4c]	8gggnL	4eee	.
 .	.	8aaa#	.	.
@@ -1637,14 +1641,18 @@ a>32qJJJ)	.	.
 .	8GGG#	.	.	.
 .	8AAA#	.	(2d#	.
 .	8BBB#J	.	.	.
+*rh	*	*	*	*
 [2G#	8CC#'L>	2r	.	.
+*Xrh	*	*	*	*
 .	8DD#'	.	.	.
 .	8EE'	.	4c#)	.
 .	8CC#'J	.	.	.
 *	*	*v	*v	*
 =139	=139	=139	=139
+*rh	*	*	*
 8G#L]	4DD#	8r	.
 8F##	.	8d#'L	.
+*Xrh	*	*	*
 !LO:TX:i:b:t=m.g.	!	!	!
 8D#	4ryy	8e#'	.
 8C#J	.	8f##'J	.
@@ -1851,6 +1859,7 @@ a>32qJJJ)	.	.
 !!LO:TX:a:B:t=Tempo 1º del tema
 !!LO:TX:a:i:t=Variation VI
 *M3/4	*M3/4	*
+*MM56	*MM56	*MM56
 *^	*^	*
 !	!	!LO:TX:a:i:t=cantabile	!	!
 (4BB'	4EE	(4b'	(4g#	p
@@ -2607,6 +2616,7 @@ DD#16qJJ)	.	.
 !!LO:LB:g=original
 =196	=196	=196
 *>Theme	*>Theme	*>Theme
+*MM56	*MM56	*MM56
 *	*^	*
 !!LO:TX:a:i:t=cantabile
 !	!LO:TX:c:i:t=sempre legato	!	!

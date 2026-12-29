@@ -16,6 +16,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *A-:	*A-:	*
 *M3/4	*M3/4	*
+*MM200	*MM200	*MM200
 *>[A,A1,A,A2,B]	*>[A,A1,A,A2,B]	*
 =1	=1	=1
 *>A	*>A	*
@@ -610,7 +611,7 @@
 =70	=70	=70
 *ped	*	*
 4BB- 4BBB-	4B-	.
-4dn 4A- 4F	4..b-	.
+4dn 4B- 4F	4..b-	.
 4a- 4d 4B-	.	.
 *Xped	*	*
 .	(>16bb-	.
@@ -721,7 +722,7 @@
 !	!LO:TX:a:t=loco	!
 !LO:TX:b:t=P:brak klucza F4 ?:problem	!	!
 *ped	*	*
-4cc 4c	4.fff 4.ddd- 4.ff	.
+4EE- 4E-	4.fff 4.ddd- 4.ff	.
 *clefG2	*	*
 4g 4e- 4d- 4B-	.	.
 *clefF4	*	*
@@ -807,7 +808,7 @@
 .	8a- 8c	.
 4e- 4A-	8b-L 8g-	.
 .	16rg	.
-.	16g-Jk 16c	.
+.	16a-Jk 16c	.
 =91	=91	=91
 4AA-	4b- 4g-)	.
 4e- 4A-	8r	.
@@ -1615,8 +1616,8 @@
 =184	=184	=184
 *ped	*	*
 4BB-	4gg 4b-	.
-4d-X 4B- 4F	4ff 4a-	.
-4d- 4B- 4F	4gg 4b-	.
+4dX 4B- 4F	4ff 4a-	.
+4d 4B- 4F	4gg 4b-	.
 *Xped	*	*
 .	.	.
 =185	=185	=185
@@ -1633,8 +1634,8 @@
 4Bn 4A- 4F	4bn 4dn	.
 4c 4A- 4E-	4cc 4e-	.
 =187	=187	=187
-.	(<8qg/	.
-4DD-	)2ee-\ 2g\	.
+.	(<8qg-/	.
+4DD-	)2ee-\ 2g-\	.
 4An 4D-	.	.
 4B- 4D-	4dd- 4f	.
 =188	=188	=188
@@ -1951,7 +1952,7 @@
 4b- 4B-	4cccc 4aaa- 4ccc	.
 4bb- 4gg 4ff 4dd-	8r	.
 .	8bbb- 8ggg 8bb-	.
-4ddd- 4bb- 4gg 4ff	8bbb-L 8ggg 8bb-	.
+4dd- 4bb- 4gg 4ff	8bbb-L 8ggg 8bb-	.
 .	16r	.
 *clefG2	*	*
 .	16bbb-Jk 16ggg 16bb-	.
@@ -2128,7 +2129,7 @@
 !LO:TX:t=P:brak znaku zdjęcia pedału:problem	!	!
 4f 4d- 4B- 4A-	8bbb-L 8ggg 8bb-	.
 .	16r	.
-.	16bbb-Jk 16ggg 16bb-	.
+.	16fffJk 16aaa- 16aa-	.
 *clefG2	*	*
 =239	=239	=239
 4a- 4d- 4B- 4A-	4aaa- 4fff 4aa-	.
@@ -2283,7 +2284,7 @@
 .	8ddd-	.
 !LO:TX:t=P:brak znaku zdjęcia pedału:problem	!	!
 4cc 4e-	8dddn	.
-.	8eee-J	.
+.	8fffJ	.
 *clefF4	*	*
 =257	=257	=257
 *ped	*	*

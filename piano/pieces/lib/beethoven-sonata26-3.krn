@@ -18,7 +18,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *E-:	*E-:	*
 *M6/8	*M6/8	*
-*MM144	*MM144	*
+*MM144	*MM144	*MM144
 =1-	=1-	=1-
 8B-' 8d' 8f' 8a-'	8aa-' 8ddd' 8fff' 8aaa-'	f
 *clefF4	*	*
@@ -1702,7 +1702,7 @@
 *	*X8va	*
 =146	=146	=146
 8d 8f 8b-L	8bb-)	.
-8f 8b-	8r	.
+8d 8f 8b-	8r	.
 .	(8gg-q	.
 8d 8f 8b-J	(16ffLL)	.
 .	16eenJJ	.
@@ -2129,6 +2129,7 @@
 4EE- 4E-	4g 4b- 4ee-	.
 8r	8r	.
 =177	=177	=177
+*MM56	*MM56	*MM56
 4EE- 4E-	4G 4B- 4e-	.
 8r	8r	.
 !!LO:TX:a:B:t=Poco andante
@@ -2228,7 +2229,7 @@
 =188	=188	=188
 (16EE-LL	16gg (16bb-LL	<
 16DD	16aa- 16ccc	.
-16EE-	16ccc	.
+16EE-	16gg 16bb-	.
 16GGJ	16ee- 16ggJ	.
 8BB-J	8b- 8ee-J	.
 16GGLL	16ee- 16ggLL	.
@@ -2266,7 +2267,7 @@
 8BB- 8E- 8B-J	.	.
 .	[16gJk	.
 8BB- 8F 8B-L	16gLK]	.
-.	8b-	.
+.	8d 8b-	.
 8BB- 8F 8B-	.	.
 .	8d 8a-	.
 8BB-; 8A-; 8B-;J	.	.
@@ -2274,6 +2275,7 @@
 *clefG2	*	*
 =192	=192	=192
 *ped	*	*
+*MM144	*MM144	*MM144
 !!LO:TX:a:B:t=Tempo 1o
 8b-L	16bb-LL	f
 .	16bbb-	.

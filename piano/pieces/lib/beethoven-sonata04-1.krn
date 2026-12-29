@@ -19,7 +19,7 @@
 *>norep[A,B]	*>norep[A,B]	*>norep[A,B]
 *>A	*>A	*>A
 *M6/8	*M6/8	*
-*MM154	*MM154	*
+*MM197	*MM197	*
 =1-	=1-	=1-
 !	!	!LO:DY:rj
 8EE-L	2.B- 2.e- 2.g	p
@@ -158,7 +158,7 @@
 8e-	.	.
 8fJ	8r	.
 8g>L	(8ee-L	.
-8a>	8ff	.
+8a->	8ff	.
 8b->J	8ggJ	.
 !!LO:LB:g=original
 =19	=19	=19
@@ -572,9 +572,9 @@
 8FFF# 8CC 8FF#	8E- 8A 8c 8e-	.
 8FFF# 8CC 8FF#J	8E- 8A 8c 8e-J	.
 =81	=81	=81
-4FFF 4CC 4GG	4En< 4G< 4c 4en	.
+4GGG 4CC 4GG	4En< 4G< 4c 4en	.
 8r	8r	.
-(>[4.GG 4.E-	[4.G (>4.c	pp
+(>[4.GG 4.E	[4.G (>4.c	pp
 =82	=82	=82
 *^	*^	*
 4.F	2.GG]	4.Bn	2.G_	.
@@ -585,11 +585,11 @@
 (4.En	.	[4.G 4.c (>[4.g	.
 =84	=84	=84	=84
 *	*	*^	*
-4.F	2.GG]	4.Bn	2.G_ 2.g]	.
+4.F	2.GG]	4.Bn	2.G_ 2.g_	.
 4.BBn)	.	4.f	.	.
 *	*	*v	*v	*
 =85	=85	=85	=85
-4C	[2.GG	4G] 4en 4g)	.
+4C	[2.GG	4G] 4en 4g)]	.
 8r	.	8r	.
 (4.C	.	8f# (8ff#L	<
 .	.	8g 8gg	.
@@ -861,7 +861,7 @@
 .	16ddJJ	.
 !!LO:LB:g=original
 =113	=113	=113
-4.BB-]	16anLL	.
+4.BB-]	16a-LL	.
 .	16dd	.
 .	16ccc-	.
 .	16dd	.
@@ -2153,7 +2153,7 @@
 .	16e-	.
 8DD	16E-<	.
 .	16d	.
-8EE-J)	16D<	.
+8EE-J)	16E-<	.
 .	16e-JJ	.
 =282	=282	=282
 !	!	!LO:DY:rj
@@ -2510,8 +2510,8 @@
 !!LO:LB:g=original
 =312	=312	=312
 4BB-')	4B-')	.
-[8BBB- [8BB-	8ff 8aa- [8fff	sf
-4BBB-] 4BB-]	4ff 4aa- 4fff]	.
+[8BBB- [8BB-	[8ff [8aa- [8fff	sf
+4BBB-] 4BB-]	4ff] 4aa-] 4fff]	.
 8BBB- 8BB-	8ff 8aa- 8ddd	.
 =313	=313	=313
 8BBBn	[2.ff [2.aa- [2.ddd [2.fff	ff
@@ -2599,10 +2599,10 @@
 =325	=325	=325
 4A- 4c)	4cc)	.
 8r	8r	.
-(4.F 4.c	4.a- (4.aa-	.
+(4.F [4.c	4.a- (4.aa-	.
 =326	=326	=326
 *^	*	*
-4.G\ 4.en\	2.c/	4.b- 4.gg	.
+4.G\ 4.en\	2.c/]	4.b- 4.gg	.
 4.A-\ 4.f\	.	4.cc 4.ff	.
 *v	*v	*	*
 !!LO:LB:g=original

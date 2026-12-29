@@ -8,6 +8,7 @@
 *clefF4	*clefG2	*clefG2	*clefG2
 *k[]	*k[]	*k[]	*k[]
 *M9/8	*M9/8	*M9/8	*M9/8
+*MM60	*MM60	*MM60	*MM60
 [8qBn/	.	.	.
 *^	*	*	*
 4.B]	4.EE 4.C 4.G	4.r	4.d#X 4.g 4.b-X	4.r
@@ -293,6 +294,7 @@
 *	*v	*v	*v	*	*
 =22||	=22||	=22||	=22||
 *M6/8	*M6/8	*M6/8	*M6/8
+*MM112	*MM112	*MM112	*MM112
 4.AAA_ 4.EE-_	4.D-_ 4.G-_ [4.c	2.r	2.r
 16AAA] 16EE-]	16D-] 16G-] 16c]	.	.
 *	*clefG2	*	*
@@ -4254,7 +4256,7 @@
 16Cn	.	8d#XJ	.	.
 16GJJ	.	.	.	.
 4.d#X	4raa	4b	.	.
-.	8dd#X 8gg	8b-X	.	.
+.	8dd#X 8gg 8bb-X	8b-X	.	.
 =391	=391	=391	=391	=391
 8EE 8AA 8G 8c#X	4.g 4.bn	8rc	2.r	2.r
 16r	.	8GL	.	.

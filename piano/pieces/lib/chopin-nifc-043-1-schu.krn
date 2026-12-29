@@ -15,6 +15,7 @@
 *clefF4	*clefG2	*
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *M6/8	*M6/8	*
+*MM255	*MM255	*MM255
 !	!LO:TX:b:t=P:'PIANO' po lewej stronie akolady:problem	!
 4r	(>4e-'<	.
 8r	8e-	.
@@ -215,7 +216,7 @@
 =27	=27	=27	=27
 4.ryy	8DD-L	8F-X<L	.
 .	8FF-X	8G-X<	.
-.	8GGJ	8F-<J	.
+.	8GG-XJ	8F-<J	.
 4.AA-\	4.C-X<\	4.E-<)	.
 *v	*v	*	*
 !!LO:PB:g=original
@@ -257,7 +258,7 @@
 !!LO:LB:g=original
 =33	=33	=33
 4f-X 4B--	8b--L/	.
-.	8cc	.
+.	8cc-X	.
 8D-	8b--J	.
 4f- 4B-X	8a-L/	.
 .	8b-X	.
@@ -1333,6 +1334,7 @@
 .	8d-XJ)	]
 !!LO:PB:g=original
 =180	=180	=180
+*MM290	*MM290	*MM290
 *	*^	*
 !	!LO:TX:a:Bi:t=piu animato.	!	!
 !	!LO:N:vis=2.	!	!
@@ -1736,7 +1738,7 @@
 8FF\J	8c<	.	.
 8AAA-\L	4c<	4.A-< 4.F-X<\	.
 8C\	.	.	.
-8EE-X\J	8c<	.	.
+8FF-X\J	8c<	.	.
 =234	=234	=234	=234
 8AAA-L	8c-X<L	4.F-X<\	.
 8C-X	8d-<	.	.

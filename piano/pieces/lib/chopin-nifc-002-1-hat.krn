@@ -19,8 +19,8 @@
 *	*k[b-e-]	*	*k[b-e-]	*	*
 *B:	*B:	*	*B:	*	*
 *	*M4/4	*	*M4/4	*	*
+*MM63	*MM63	*MM63	*MM63	*MM63	*MM63
 *	*met(c)	*	*met(c)	*	*
-*MM63	*MM63	*	*MM63	*	*
 =1	=1	=1	=1	=1	=1
 *	*	*	*	*	*^
 !	!	!	!	!	!LO:HP:b=2	!LO:DY:b=2
@@ -612,7 +612,8 @@
 *	*	*	*v	*v	*	*	*	*
 *	*	*v	*v	*	*	*	*
 =33||	=33||	=33||	=33||	=33||	=33||	=33||
-*MM80	*MM80	*MM80	*	*MM80	*	*
+*	*	*	*	*	*	*
+*MM80	*MM80	*MM80	*MM80	*MM80	*MM80	*MM80
 *	*	*	*	*^	*	*
 !	!	!	!	!LO:TX:t=Poco più mosso. ([quarter]=80.)	!	!	!
 1ryy	4ryy	4ryy	.	4b-)	4d-X 4B-	.	.
@@ -1263,7 +1264,7 @@
 .	.	.	.	.	.	48aa	.	.
 .	.	.	.	.	.	48bbn	.	.
 .	.	4.B-	.	.	.	48aa#X	.	.
-.	.	.	.	.	.	48ccc#	.	.
+.	.	.	.	.	.	48cccn	.	.
 !!!SIC@EN: 48ccc# instead of 48cccn
 .	.	.	.	.	.	48bb	.	.
 .	.	.	.	.	.	48ccc#X	.	.
@@ -1298,7 +1299,7 @@
 .	.	.	.	.	.	48ccc#X	.	.
 .	.	.	.	.	.	48eeen	.	.
 .	.	.	4g/	.	.	48ddd	.	.
-.	.	.	.	.	.	48ccc#	.	.
+.	.	.	.	.	.	48cccn	.	.
 !!!SIC@EN: 48ccc# instead of 48cccn
 !	!	!	!	!	!	!LO:TX:b:i:t=dimi-nu-en-do:problem:dynamics with extention lines	!	!
 !	!	!	!	!	!	!	!	!LO:HP:t=dimi-nu-en-do:ext=ud
@@ -1319,7 +1320,7 @@
 .	.	.	.	.	.	48ffn	.	.
 .	.	.	.	.	.	48ff#	.	.
 .	.	.	.	.	.	48een	.	.
-.	.	4.B-	.	.	.	48ff#	.	.
+.	.	4.B-	.	.	.	48ffn	.	.
 !!!SIC@EN: 48ff# instead of 48ffn
 .	.	.	.	.	.	48ee-X	.	.
 .	.	.	.	.	.	48een	.	.
@@ -1748,6 +1749,7 @@
 ==	==	==	==	==	==
 *>B	*>B	*>B	*>B	*>B	*>B
 *	*M2/4	*	*M2/4	*	*
+*MM58	*MM58	*MM58	*MM58	*MM58	*MM58
 *	*	*	*I'THEMA	*	*
 !!!OMD: [quarter] = 58. Allegretto.
 !!!OMD: THEMA.
@@ -2152,6 +2154,7 @@
 ==	==	==	==	==	==
 *>C	*>C	*>C	*>C	*>C	*>C
 *	*M2/4	*	*M2/4	*	*
+*MM76	*MM76	*MM76	*MM76	*MM76	*MM76
 *	*	*	*I"Var.1.	*	*
 !!!OMD: Brillante
 !!!OMD: Var.1.
@@ -2194,7 +2197,7 @@
 .	.	.	.	24ccc#X	.	.
 .	.	.	.	24dddJJ	.	.
 .	8g 8c	.	.	24eee-LL	.	.
-.	.	.	.	24fff#	.	.
+.	.	.	.	24fffn	.	.
 !!!SIC@EN: 24fff# is missing a natural accidental
 .	.	.	.	24fff#XJJ)	.	.
 .	8cJ 8En)	.	24ccccLL	(<8ggg	.	.
@@ -2275,7 +2278,7 @@
 .	.	.	.	24ccc#X	.	.
 .	.	.	.	24dddJJ	.	.
 .	8g 8c	.	.	24eee-LL	.	.
-.	.	.	.	24fff#	.	.
+.	.	.	.	24fffn	.	.
 !!!SIC@EN: 24fff# is missing a natural accidental
 .	.	.	.	24fff#XJJ)	.	.
 .	8cJ 8En	.	24ccccLL	8ggg	.	.
@@ -2590,7 +2593,7 @@
 .	.	.	.	24ccc#X	.	.
 .	.	.	.	24dddJJ	.	.
 .	8g 8c	.	.	24eee-LL	.	.
-.	.	.	.	24fff#	.	.
+.	.	.	.	24fffn	.	.
 !!!SIC@EN: 24fff# is missing a natural accidental
 .	.	.	.	24fff#XJJ	.	.
 .	8cJ 8En)	.	24ccccLL	8ggg	.	.
@@ -2711,7 +2714,8 @@
 *>E	*>E	*>E	*>E	*>E	*>E
 *k[b-e-]	*	*	*	*	*
 *M2/4	*M2/4	*	*M2/4	*	*
-*MM92	*MM92	*	*MM92	*	*
+*	*	*	*	*	*
+*MM92	*MM92	*MM92	*MM92	*MM92	*MM92
 *	*	*	*I"Var.2.	*	*
 !!!OMD: [quarter]=92 Veloce ma accuratamente.
 !!!OMD: Var.2.
@@ -3426,7 +3430,8 @@
 !!LO:PB:g=original
 ==	==	==	==	==	==
 *	*M2/4	*	*M2/4	*	*
-*MM63	*MM63	*	*MM63	*	*
+*	*	*	*	*	*
+*MM63	*MM63	*MM63	*MM63	*MM63	*MM63
 !!!OMD: ([quarter]=63.)
 !!!OMD: Var.3.
 *	*Xcue	*	*Xcue	*	*
@@ -4057,7 +4062,8 @@
 ==	==	==	==	==	==
 *>H	*>H	*>H	*>H	*>H	*>H
 *	*M2/4	*	*M2/4	*	*
-*MM92	*MM92	*	*MM92	*	*
+*	*	*	*	*	*
+*MM92	*MM92	*MM92	*MM92	*MM92	*MM92
 *	*	*	*I"Var.4.	*	*
 !!!OMD: ([quarter]=92.) Con bravura.
 !!!OMD: Var.4.
@@ -4293,9 +4299,9 @@
 .	16FnJJ	.	16ff#XJJ	.	.
 .	16gLL 16d 16Bn	.	16ddLL 16bn	.	.
 .	16F	.	16gg 16b	.	.
-.	16fni 16c#	.	16ee- 16cc#	.	.
+.	16fni 16cn	.	16ee- 16ccn	.	.
 !!!SIC@EN: 16c# and 16cc# are missing natural accidentals
-.	16FJJ	.	16aaJJ 16cc#	.	.
+.	16FJJ	.	16aaJJ 16ccn	.	.
 !!!SIC@EN: there should be 16cc instead of 16cc#
 =234	=234	=234	=234	=234	=234
 2ryy	16dLL 16B-	.	16b-LL 16f	.	p
@@ -4345,7 +4351,7 @@
 .	16d 16B-	.	16b- 16f	.	.
 .	16DJJ	.	16bb-JJ	.	.
 =239	=239	=239	=239	=239	=239
-2ryy	16e-LL 16B-	.	16bnLL 16g	.	.
+2ryy	16e-LL 16B-	.	16b-LL 16g	.	.
 .	16E-	.	16gg	.	.
 .	16f 16d	.	16b 16g	.	.
 .	16DJJ	.	16bbnJJ	.	.
@@ -4424,7 +4430,7 @@
 .	16dLL< 16D	.	8ff#L 8a 8f#	.	.
 .	16e- 16E-	.	.	.	.
 .	16d 16D	.	8ddJ 8a 8f#)	.	.
-.	16c#JJ 16C#	.	.	.	.
+.	16cnJJ 16Cn	.	.	.	.
 !!!SIC@EN: 16c# is missing a natural accidental. Also there should be 16Cn instead of 16C#
 =247	=247	=247	=247	=247	=247
 *	*	*	*^	*	*
@@ -4509,7 +4515,8 @@
 *	*k[b-e-a-d-g-]	*	*k[b-e-a-d-g-]	*	*
 *	*M4/4	*	*M4/4	*	*
 *	*met(c)	*	*met(c)	*	*
-*MM34.5	*MM34.5	*	*MM34.5	*	*
+*	*	*	*	*	*
+*MM34.5	*MM34.5	*MM34.5	*MM34.5	*MM34.5	*MM34.5
 !!!OMD: ([eighth]=69.) Adagio.
 !!!OMD: Var.5.
 *	*^	*	*	*	*
@@ -4705,7 +4712,7 @@
 !	!	!	!LO:TX:t=P:mixed beam:problem	!	!
 .	16ffLL<	.	16fff\LL	.	.
 *	*	*	*X8va	*	*
-.	16f	.	16f\	.	.
+.	16f	.	16ff\	.	.
 *	*clefF4	*	*	*	*
 !	!	!	!LO:TX:a:t=Loco.	!	!
 .	16F	.	16f\	.	.
@@ -4891,7 +4898,7 @@
 .	.	.	.	96dd-	.	.
 .	.	.	.	96b-	.	.
 .	.	.	.	96dd-	.	.
-.	.	.	.	96aa	.	.
+.	.	.	.	96aa-	.	.
 !!!SIC@EN: 96aa is missing a flat accidental
 .	.	.	.	96gg-	.	.
 *	*Xped	*	*	*	*	*
@@ -5103,7 +5110,8 @@
 *>K	*>K	*>K	*>K	*>K	*>K
 *	*k[b-e-]	*	*k[b-e-]	*	*
 *	*M3/4	*	*M3/4	*	*
-*MM96	*MM96	*	*MM96	*	*
+*	*	*	*	*	*
+*MM96	*MM96	*MM96	*MM96	*MM96	*MM96
 *	*	*	*I"ALLA POLACCA.	*	*
 !!!OMD: ([quarter]=96.)
 !!!OMD: ALLA POLACCA.
@@ -6339,7 +6347,7 @@
 !	!	!	!	!	!	!LO:DY:rj
 .	24F#iLL	8BB-L	.	(<24d#XLL	.	p
 .	24Bn	.	.	24f#X	.	.
-.	24AJJ	.	.	24ddJJ	.	.
+.	24AJJ	.	.	24dd#JJ	.	.
 !!!SIC@EN: 24ddJJ is missing a sharp accidental
 .	24GLL	8EnJ	.	24een`>LL>)	.	.
 .	24c	.	.	(<24a	.	.
@@ -6351,7 +6359,7 @@
 .	24B-XiLL	8GJ	.	24gg`>LL>)	.	.
 .	24e-X	.	.	(<24cc	.	.
 .	24dJJ	.	.	24b-JJ	.	.
-.	24cLL	8F#	.	24aLL>	.	.
+.	24cLL	8Fn	.	24aLL>	.	.
 !!!SIC@EN: 8F# is missing a natural accidental
 .	24f	.	.	24cc	.	.
 .	24e-JJ	.	.	24aaJJ)	.	.
@@ -6369,7 +6377,7 @@
 .	24aJJ	.	.	24ffJJ	.	.
 .	24gLL	8cL	.	24eeLL	.	.
 .	24cc	.	.	24gg	.	.
-.	24b-JJ	.	.	24eee-`JJ)	.	.
+.	24b-JJ	.	.	24eeen`JJ)	.	.
 !!!SIC@EN: 24eee-`JJ is missing a natural accidental
 .	24aLL	8fJ	.	(>24ffLL	.	.
 .	24dd	.	.	24aa	.	.
@@ -6603,13 +6611,13 @@
 .	8f-	8f- 8cJ 8G-	.	8ccc	8b-J	.	]	]
 *	*	*	*	*	*	*	*v	*v
 =341	=341	=341	=341	=341	=341	=341	=341
-2.ryy	8f-XL 8d-X	8GL<	.	(8bb-L/<	8b-\L	.	.
+2.ryy	8f-XL 8d-X	8G-L<	.	(8bb-L/<	8b-\L	.	.
 !!!SIC@EN: 8GL is missing a flat accidental. There should be 8G- in the whole measure
-.	16d-L	8GJ	.	16bb-L	16b-L	.	.
+.	16d-L	8G-J	.	16bb-L	16b-L	.	.
 .	16e-JJ 16c	.	.	16cccJJ	16aJJ	.	.
-.	8f-L 8B-	8GL<	.	4.ddd-X	8b-\L	.	>
-.	8f- 8B-	8G	.	.	8b-	.	.
-.	8f- 8B-	8G	.	.	8b-	.	.
+.	8f-L 8B-	8G-L<	.	4.ddd-X	8b-\L	.	>
+.	8f- 8B-	8G-	.	.	8b-	.	.
+.	8f- 8B-	8G-	.	.	8b-	.	.
 .	8d-J	8GJ	.	8een)	8b-J	.	]
 *	*	*	*	*v	*v	*	*
 *	*v	*v	*	*	*	*
@@ -7265,9 +7273,9 @@
 !	!	!	!	!LO:TX:b:i:t=leggieriss&colon;	!	!	!
 .	24eeen	.	.	24gggn	.	.	.
 !	!	!LO:TX:b:t=P:in the source 16gg# and 24gg# have common notehead:problem	!	!	!	!	!
-.	.	16gg#KL>	.	.	16eeeenKL>	.	.
+.	.	16ggnKL>	.	.	16eeeenKL>	.	.
 !	!	!	!	!LO:TX:t=P:in the source 16eeeen and 24eeeen have common notehead:problem	!	!	!
-.	24gg#JJ	.	.	24eeeenJJ	.	.	.
+.	24ggnJJ	.	.	24eeeenJJ	.	.	.
 !!!SIC@EN: 16gg# and 24gg# are missing natural accidentals
 .	24ff#XLL<	8ff#XJ	.	24eeee-XLL<	8eeee-XJ	.	.
 .	24cccn	.	.	24aaa	.	.	.
@@ -7301,7 +7309,7 @@
 .	24cc#XJJ	.	.	24bbb-XJJ	.	.	.
 .	24ccnLL<	8ccnJ	.	24aaaLL<	8aaaJ	.	.
 .	24ff#X	.	.	24eee-X	.	.	.
-.	24aaJJ	.	.	24ccc#JJ	.	.	.
+.	24aaJJ	.	.	24cccnJJ	.	.	.
 !!!SIC@EN: 24ccc# is missing a natural accidental
 .	24ffnLL<	16ryy	.	24dddLL<	16ryy	.	.
 .	24gg#X	.	.	24bbn	.	.	.

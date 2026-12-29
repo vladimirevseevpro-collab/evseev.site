@@ -233,7 +233,7 @@
                      </staffDef>
                   </staffGrp>
                </scoreDef>
-               <section xml:id="section-L5F1">
+               <section xml:id="section-L5F1">                  <expansion xml:id="expansion-L1" plist="#label-I #label-A #label-A1 #label-A #label-A2 #label-B #label-B1 #label-B #label-B2 #label-C #label-D #label-D1 #label-D #label-D2 #label-D2b #label-E #label-E1 #label-E #label-E2" />
                   
                   <pb xml:id="tiixuwl" />
                   <section xml:id="label-I">
@@ -743,7 +743,7 @@
                                  <chord xml:id="chord-L99F1" dur="8">
                                     <note xml:id="note-L99F1S1" oct="4" pname="c" />
                                     <note xml:id="note-L99F1S2" oct="3" pname="a" />
-                                    <note xml:id="note-L99F1S3" oct="3" pname="f" />
+                                    <note xml:id="note-L99F1S3" accid.ges="s" oct="3" pname="f" />
                                  </chord>
                               </beam>
                            </layer>
@@ -1145,7 +1145,7 @@
                                  <chord xml:id="chord-L154F1" dur="8">
                                     <note xml:id="note-L154F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L154F1S2" oct="4" pname="c" />
-                                    <note xml:id="note-L154F1S3" oct="3" pname="a" />
+                                    <note xml:id="note-L154F1S3" accid.ges="f" oct="3" pname="a" />
                                  </chord>
                               </beam>
                            </layer>
@@ -1686,12 +1686,12 @@
                               <beam xml:id="beam-L238F2-L241F2">
                                  <chord xml:id="chord-L238F2" dur="16">
                                     <note xml:id="note-L238F2S1" oct="5" pname="b" />
-                                    <note xml:id="note-L238F2S2" oct="5" pname="f" />
+                                    <note xml:id="note-L238F2S2" accid.ges="s" oct="5" pname="f" />
                                     <note xml:id="note-L238F2S3" oct="5" pname="c" />
                                  </chord>
                                  <note xml:id="note-L239F2" dur="16" oct="5" pname="a" />
                                  <chord xml:id="chord-L240F2" dur="16">
-                                    <note xml:id="note-L240F2S1" oct="5" pname="f" />
+                                    <note xml:id="note-L240F2S1" accid.ges="s" oct="5" pname="f" />
                                     <note xml:id="note-L240F2S2" oct="5" pname="c" />
                                  </chord>
                                  <note xml:id="note-L241F2" dur="16" oct="5" pname="d" />
@@ -2026,10 +2026,10 @@
                                     <note xml:id="note-L287F1S4" oct="3" pname="f" accid="s" />
                                  </chord>
                                  <chord xml:id="chord-L289F1" dur="8">
-                                    <note xml:id="note-L289F1S1" oct="4" pname="d" />
+                                    <note xml:id="note-L289F1S1" accid.ges="s" oct="4" pname="d" />
                                     <note xml:id="note-L289F1S2" oct="4" pname="c" />
                                     <note xml:id="note-L289F1S3" oct="3" pname="a" />
-                                    <note xml:id="note-L289F1S4" oct="3" pname="f" />
+                                    <note xml:id="note-L289F1S4" accid.ges="s" oct="3" pname="f" />
                                  </chord>
                               </beam>
                            </layer>
@@ -2095,7 +2095,7 @@
                                  </chord>
                                  <chord xml:id="chord-L302F2" dur="8">
                                     <note xml:id="note-L302F2S1" oct="5" pname="c" />
-                                    <note xml:id="note-L302F2S2" oct="4" pname="f" />
+                                    <note xml:id="note-L302F2S2" accid.ges="s" oct="4" pname="f" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L303F2-L306F2">
@@ -2608,7 +2608,7 @@
                                  <chord xml:id="chord-L377F1" dur="8">
                                     <note xml:id="note-L377F1S1" oct="4" pname="c" />
                                     <note xml:id="note-L377F1S2" oct="3" pname="a" />
-                                    <note xml:id="note-L377F1S3" oct="3" pname="f" />
+                                    <note xml:id="note-L377F1S3" accid.ges="s" oct="3" pname="f" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3009,7 +3009,7 @@
                                  <chord xml:id="chord-L432F1" dur="8">
                                     <note xml:id="note-L432F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L432F1S2" oct="4" pname="c" />
-                                    <note xml:id="note-L432F1S3" oct="3" pname="a" />
+                                    <note xml:id="note-L432F1S3" accid.ges="f" oct="3" pname="a" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3185,18 +3185,18 @@
                            <layer xml:id="layer-L455F2N1" n="1">
                               <chord xml:id="chord-L457F2" type="placed" dur="2" stem.dir="down">
                                  <note xml:id="note-L457F2S1" oct="6" pname="d" />
-                                 <note xml:id="note-L457F2S2" oct="5" pname="b" />
+                                 <note xml:id="note-L457F2S2" accid.ges="f" oct="5" pname="b" />
                                  <note xml:id="note-L457F2S3" oct="5" pname="f" />
                               </chord>
                            </layer>
                            <layer xml:id="layer-L455F3N2" n="2">
                               <rest xml:id="rest-L457F3" dur="8" ploc="g" oloc="4" />
                               <beam xml:id="beam-L458F3-L459F3">
-                                 <note xml:id="note-L458F3" dur="16" oct="4" pname="b" />
+                                 <note xml:id="note-L458F3" accid.ges="f" dur="16" oct="4" pname="b" />
                                  <note xml:id="note-L459F3" dur="16" oct="4" pname="a" />
                               </beam>
                               <beam xml:id="beam-L460F3-L462F3">
-                                 <note xml:id="note-L460F3" dur="16" oct="4" pname="b" />
+                                 <note xml:id="note-L460F3" accid.ges="f" dur="16" oct="4" pname="b" />
                                  <note xml:id="note-L461F3" dur="16" oct="5" pname="c" />
                                  <note xml:id="note-L462F3" dur="8" oct="5" pname="d" />
                               </beam>
@@ -3205,11 +3205,11 @@
                         <staff xml:id="staff-L455F1N1" n="2">
                            <layer xml:id="layer-L455F1N1" n="1">
                               <beam xml:id="beam-L457F1-L458F1">
-                                 <note xml:id="note-L457F1" dur="8" oct="2" pname="b" />
+                                 <note xml:id="note-L457F1" accid.ges="f" dur="8" oct="2" pname="b" />
                                  <chord xml:id="chord-L458F1" dur="8">
                                     <note xml:id="note-L458F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L458F1S2" oct="4" pname="d" />
-                                    <note xml:id="note-L458F1S3" oct="3" pname="b" />
+                                    <note xml:id="note-L458F1S3" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L460F1-L462F1">
@@ -3217,7 +3217,7 @@
                                  <chord xml:id="chord-L462F1" dur="8">
                                     <note xml:id="note-L462F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L462F1S2" oct="4" pname="d" />
-                                    <note xml:id="note-L462F1S3" oct="3" pname="b" />
+                                    <note xml:id="note-L462F1S3" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3278,13 +3278,13 @@
                         <staff xml:id="staff-L471F2N1" n="1">
                            <layer xml:id="layer-L471F2N1" n="1">
                               <chord xml:id="chord-L473F2" dur="4">
-                                 <note xml:id="note-L473F2S1" oct="5" pname="b" />
+                                 <note xml:id="note-L473F2S1" accid.ges="f" oct="5" pname="b" />
                                  <note xml:id="note-L473F2S2" oct="5" pname="g" />
                                  <note xml:id="note-L473F2S3" oct="5" pname="d" />
                               </chord>
                               <beam xml:id="beam-L476F2-L479F2">
                                  <chord xml:id="chord-L476F2" dots="1" dur="8">
-                                    <note xml:id="note-L476F2S1" oct="5" pname="b" />
+                                    <note xml:id="note-L476F2S1" accid.ges="f" oct="5" pname="b" />
                                     <note xml:id="note-L476F2S2" oct="5" pname="g" />
                                     <note xml:id="note-L476F2S3" oct="5" pname="d" />
                                  </chord>
@@ -3300,7 +3300,7 @@
                               <beam xml:id="beam-L476F3-L478F3">
                                  <note xml:id="note-L476F3" dur="16" oct="4" pname="g" />
                                  <note xml:id="note-L477F3" dur="16" oct="4" pname="a" />
-                                 <note xml:id="note-L478F3" dur="8" oct="4" pname="b" />
+                                 <note xml:id="note-L478F3" accid.ges="f" dur="8" oct="4" pname="b" />
                               </beam>
                            </layer>
                         </staff>
@@ -3310,14 +3310,14 @@
                                  <note xml:id="note-L473F1" dur="8" oct="2" pname="g" />
                                  <chord xml:id="chord-L474F1" dur="8">
                                     <note xml:id="note-L474F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L474F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L474F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L476F1-L478F1">
                                  <note xml:id="note-L476F1" dur="8" oct="3" pname="d" />
                                  <chord xml:id="chord-L478F1" dur="8">
                                     <note xml:id="note-L478F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L478F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L478F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3345,12 +3345,12 @@
                            <layer xml:id="layer-L481F1N1" n="1">
                               <beam xml:id="beam-L482F1-L483F1">
                                  <chord xml:id="chord-L482F1" dur="8">
-                                    <note xml:id="note-L482F1S1" oct="3" pname="b" />
-                                    <note xml:id="note-L482F1S2" oct="2" pname="b" />
+                                    <note xml:id="note-L482F1S1" accid.ges="f" oct="3" pname="b" />
+                                    <note xml:id="note-L482F1S2" accid.ges="f" oct="2" pname="b" />
                                  </chord>
                                  <chord xml:id="chord-L483F1" dur="8">
                                     <note xml:id="note-L483F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L483F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L483F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L485F1-L487F1" type="placed">
@@ -3526,18 +3526,18 @@
                            <layer xml:id="layer-L515F2N1" n="1">
                               <chord xml:id="chord-L517F2" type="placed" dur="2" stem.dir="down">
                                  <note xml:id="note-L517F2S1" oct="6" pname="d" />
-                                 <note xml:id="note-L517F2S2" oct="5" pname="b" />
+                                 <note xml:id="note-L517F2S2" accid.ges="f" oct="5" pname="b" />
                                  <note xml:id="note-L517F2S3" oct="5" pname="f" />
                               </chord>
                            </layer>
                            <layer xml:id="layer-L515F3N2" n="2">
                               <rest xml:id="rest-L517F3" dur="8" ploc="g" oloc="4" />
                               <beam xml:id="beam-L518F3-L519F3">
-                                 <note xml:id="note-L518F3" dur="16" oct="4" pname="b" />
+                                 <note xml:id="note-L518F3" accid.ges="f" dur="16" oct="4" pname="b" />
                                  <note xml:id="note-L519F3" dur="16" oct="4" pname="a" />
                               </beam>
                               <beam xml:id="beam-L520F3-L522F3">
-                                 <note xml:id="note-L520F3" dur="16" oct="4" pname="b" />
+                                 <note xml:id="note-L520F3" accid.ges="f" dur="16" oct="4" pname="b" />
                                  <note xml:id="note-L521F3" dur="16" oct="5" pname="c" />
                                  <note xml:id="note-L522F3" dur="8" oct="5" pname="d" />
                               </beam>
@@ -3546,11 +3546,11 @@
                         <staff xml:id="staff-L515F1N1" n="2">
                            <layer xml:id="layer-L515F1N1" n="1">
                               <beam xml:id="beam-L517F1-L518F1">
-                                 <note xml:id="note-L517F1" dur="8" oct="2" pname="b" />
+                                 <note xml:id="note-L517F1" accid.ges="f" dur="8" oct="2" pname="b" />
                                  <chord xml:id="chord-L518F1" dur="8">
                                     <note xml:id="note-L518F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L518F1S2" oct="4" pname="d" />
-                                    <note xml:id="note-L518F1S3" oct="3" pname="b" />
+                                    <note xml:id="note-L518F1S3" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L520F1-L522F1">
@@ -3558,7 +3558,7 @@
                                  <chord xml:id="chord-L522F1" dur="8">
                                     <note xml:id="note-L522F1S1" oct="4" pname="f" />
                                     <note xml:id="note-L522F1S2" oct="4" pname="d" />
-                                    <note xml:id="note-L522F1S3" oct="3" pname="b" />
+                                    <note xml:id="note-L522F1S3" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3618,13 +3618,13 @@
                         <staff xml:id="staff-L530F2N1" n="1">
                            <layer xml:id="layer-L530F2N1" n="1">
                               <chord xml:id="chord-L532F2" dur="4">
-                                 <note xml:id="note-L532F2S1" oct="5" pname="b" />
+                                 <note xml:id="note-L532F2S1" accid.ges="f" oct="5" pname="b" />
                                  <note xml:id="note-L532F2S2" oct="5" pname="g" />
                                  <note xml:id="note-L532F2S3" oct="5" pname="d" />
                               </chord>
                               <beam xml:id="beam-L535F2-L538F2">
                                  <chord xml:id="chord-L535F2" dots="1" dur="8">
-                                    <note xml:id="note-L535F2S1" oct="5" pname="b" />
+                                    <note xml:id="note-L535F2S1" accid.ges="f" oct="5" pname="b" />
                                     <note xml:id="note-L535F2S2" oct="5" pname="g" />
                                     <note xml:id="note-L535F2S3" oct="5" pname="d" />
                                  </chord>
@@ -3640,7 +3640,7 @@
                               <beam xml:id="beam-L535F3-L537F3">
                                  <note xml:id="note-L535F3" dur="16" oct="4" pname="g" />
                                  <note xml:id="note-L536F3" dur="16" oct="4" pname="a" />
-                                 <note xml:id="note-L537F3" dur="8" oct="4" pname="b" />
+                                 <note xml:id="note-L537F3" accid.ges="f" dur="8" oct="4" pname="b" />
                               </beam>
                            </layer>
                         </staff>
@@ -3650,14 +3650,14 @@
                                  <note xml:id="note-L532F1" dur="8" oct="2" pname="g" />
                                  <chord xml:id="chord-L533F1" dur="8">
                                     <note xml:id="note-L533F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L533F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L533F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L535F1-L537F1">
                                  <note xml:id="note-L535F1" dur="8" oct="3" pname="d" />
                                  <chord xml:id="chord-L537F1" dur="8">
                                     <note xml:id="note-L537F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L537F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L537F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3686,12 +3686,12 @@
                            <layer xml:id="layer-L541F1N1" n="1">
                               <beam xml:id="beam-L542F1-L543F1">
                                  <chord xml:id="chord-L542F1" dur="8">
-                                    <note xml:id="note-L542F1S1" oct="3" pname="b" />
-                                    <note xml:id="note-L542F1S2" oct="2" pname="b" />
+                                    <note xml:id="note-L542F1S1" accid.ges="f" oct="3" pname="b" />
+                                    <note xml:id="note-L542F1S2" accid.ges="f" oct="2" pname="b" />
                                  </chord>
                                  <chord xml:id="chord-L543F1" dur="8">
                                     <note xml:id="note-L543F1S1" oct="4" pname="d" />
-                                    <note xml:id="note-L543F1S2" oct="3" pname="b" />
+                                    <note xml:id="note-L543F1S2" accid.ges="f" oct="3" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L545F1-L547F1" type="placed">
@@ -3767,7 +3767,7 @@
                                  </chord>
                                  <chord xml:id="chord-L559F2" dur="16">
                                     <note xml:id="note-L559F2S1" oct="5" pname="g" />
-                                    <note xml:id="note-L559F2S2" oct="4" pname="b" />
+                                    <note xml:id="note-L559F2S2" accid.ges="f" oct="4" pname="b" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L561F2-L564F2">
@@ -3780,8 +3780,8 @@
                            <layer xml:id="layer-L555F3N2" n="2">
                               <space xml:id="njmh3zv" type="straddle" dur="4" />
                               <beam xml:id="beam-L561F3-L563F3">
-                                 <note xml:id="note-L561F3" dur="8" oct="4" pname="b" />
-                                 <note xml:id="note-L563F3" dur="8" oct="4" pname="b" />
+                                 <note xml:id="note-L561F3" accid.ges="f" dur="8" oct="4" pname="b" />
+                                 <note xml:id="note-L563F3" accid.ges="f" dur="8" oct="4" pname="b" />
                               </beam>
                            </layer>
                         </staff>
@@ -3824,7 +3824,7 @@
                                     <note xml:id="note-L568F2S1" oct="5" pname="f" />
                                     <note xml:id="note-L568F2S2" oct="4" pname="a" />
                                  </chord>
-                                 <note xml:id="note-L569F2" dur="16" oct="4" pname="b" />
+                                 <note xml:id="note-L569F2" accid.ges="f" dur="16" oct="4" pname="b" />
                                  <note xml:id="note-L570F2" dur="16" oct="5" pname="c" />
                               </beam>
                               <beam xml:id="beam-L571F2-L574F2">
@@ -3927,10 +3927,10 @@
                                     <note xml:id="note-L588F1S4" oct="3" pname="f" accid="s" />
                                  </chord>
                                  <chord xml:id="chord-L590F1" dur="8">
-                                    <note xml:id="note-L590F1S1" oct="4" pname="d" />
+                                    <note xml:id="note-L590F1S1" accid.ges="s" oct="4" pname="d" />
                                     <note xml:id="note-L590F1S2" oct="4" pname="c" />
                                     <note xml:id="note-L590F1S3" oct="3" pname="a" />
-                                    <note xml:id="note-L590F1S4" oct="3" pname="f" />
+                                    <note xml:id="note-L590F1S4" accid.ges="s" oct="3" pname="f" />
                                  </chord>
                               </beam>
                            </layer>
@@ -3994,7 +3994,7 @@
                                  </chord>
                                  <chord xml:id="chord-L603F2" dur="8">
                                     <note xml:id="note-L603F2S1" oct="5" pname="c" />
-                                    <note xml:id="note-L603F2S2" oct="4" pname="f" />
+                                    <note xml:id="note-L603F2S2" accid.ges="s" oct="4" pname="f" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L604F2-L607F2">
@@ -4097,7 +4097,7 @@
                                  </chord>
                                  <chord xml:id="chord-L619F2" dur="16">
                                     <note xml:id="note-L619F2S1" oct="4" pname="e" />
-                                    <note xml:id="note-L619F2S2" oct="4" pname="c" />
+                                    <note xml:id="note-L619F2S2" accid.ges="s" oct="4" pname="c" />
                                  </chord>
                                  <chord xml:id="chord-L620F2" dur="8">
                                     <note xml:id="note-L620F2S1" oct="4" pname="f" />
@@ -4189,8 +4189,8 @@
                                     <note xml:id="note-L634F2S2" oct="4" pname="e" />
                                  </chord>
                                  <chord xml:id="chord-L635F2" dur="16">
-                                    <note xml:id="note-L635F2S1" oct="4" pname="f" />
-                                    <note xml:id="note-L635F2S2" oct="4" pname="d" />
+                                    <note xml:id="note-L635F2S1" accid.ges="s" oct="4" pname="f" />
+                                    <note xml:id="note-L635F2S2" accid.ges="s" oct="4" pname="d" />
                                  </chord>
                                  <chord xml:id="chord-L636F2" dur="8">
                                     <note xml:id="note-L636F2S1" oct="4" pname="g" />
@@ -4287,8 +4287,8 @@
                                     <note xml:id="note-L651F2S2" oct="4" pname="b" />
                                  </chord>
                                  <chord xml:id="chord-L652F2" dur="16">
-                                    <note xml:id="note-L652F2S1" oct="5" pname="c" />
-                                    <note xml:id="note-L652F2S2" oct="4" pname="a" />
+                                    <note xml:id="note-L652F2S1" accid.ges="s" oct="5" pname="c" />
+                                    <note xml:id="note-L652F2S2" accid.ges="s" oct="4" pname="a" />
                                  </chord>
                                  <chord xml:id="chord-L653F2" dur="8">
                                     <note xml:id="note-L653F2S1" oct="5" pname="d" />
@@ -4393,13 +4393,13 @@
                               </chord>
                               <chord xml:id="chord-L666F1" dur="4">
                                  <note xml:id="note-L666F1S1" oct="4" pname="c" />
-                                 <note xml:id="note-L666F1S2" oct="3" pname="f" />
-                                 <note xml:id="note-L666F1S3" oct="3" pname="d" />
+                                 <note xml:id="note-L666F1S2" accid.ges="s" oct="3" pname="f" />
+                                 <note xml:id="note-L666F1S3" accid.ges="s" oct="3" pname="d" />
                               </chord>
                               <chord xml:id="chord-L667F1" dur="8">
                                  <note xml:id="note-L667F1S1" oct="4" pname="c" />
-                                 <note xml:id="note-L667F1S2" oct="3" pname="f" />
-                                 <note xml:id="note-L667F1S3" oct="3" pname="d" />
+                                 <note xml:id="note-L667F1S2" accid.ges="s" oct="3" pname="f" />
+                                 <note xml:id="note-L667F1S3" accid.ges="s" oct="3" pname="d" />
                               </chord>
                            </layer>
                         </staff>
@@ -4470,7 +4470,7 @@
                                  </chord>
                                  <chord xml:id="chord-L680F2" dur="16">
                                     <note xml:id="note-L680F2S1" oct="4" pname="e" />
-                                    <note xml:id="note-L680F2S2" oct="4" pname="c" />
+                                    <note xml:id="note-L680F2S2" accid.ges="s" oct="4" pname="c" />
                                  </chord>
                                  <chord xml:id="chord-L681F2" dur="8">
                                     <note xml:id="note-L681F2S1" oct="4" pname="f" />
@@ -4562,8 +4562,8 @@
                                     <note xml:id="note-L695F2S2" oct="4" pname="e" />
                                  </chord>
                                  <chord xml:id="chord-L696F2" dur="16">
-                                    <note xml:id="note-L696F2S1" oct="4" pname="f" />
-                                    <note xml:id="note-L696F2S2" oct="4" pname="d" />
+                                    <note xml:id="note-L696F2S1" accid.ges="s" oct="4" pname="f" />
+                                    <note xml:id="note-L696F2S2" accid.ges="s" oct="4" pname="d" />
                                  </chord>
                                  <chord xml:id="chord-L697F2" dur="8">
                                     <note xml:id="note-L697F2S1" oct="4" pname="g" />
@@ -4752,7 +4752,7 @@
                                  </chord>
                                  <chord xml:id="chord-L728F2" dur="8">
                                     <note xml:id="note-L728F2S1" oct="5" pname="c" />
-                                    <note xml:id="note-L728F2S2" oct="4" pname="f" />
+                                    <note xml:id="note-L728F2S2" accid.ges="s" oct="4" pname="f" />
                                  </chord>
                               </beam>
                               <beam xml:id="beam-L729F2-L732F2">

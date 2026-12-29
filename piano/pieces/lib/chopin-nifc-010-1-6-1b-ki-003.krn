@@ -16,7 +16,7 @@
 *k[f#c#g#d#]	*	*k[f#c#g#d#]	*	*
 *E:	*	*E:	*	*
 *M2/4	*	*M2/4	*	*
-*MM100	*	*MM100	*	*
+*MM50	*MM50	*MM50	*MM50	*MM50
 !	!	!LO:TX:a:Bi:t=legato.	!	!
 8r	.	8B	.	p
 =1	=1	=1	=1	=1
@@ -251,6 +251,7 @@ N[<16EE	.	.	16G#<	.	.
 [<16BBJJ	.	.	16B<JJ	.	.
 *	*	*v	*v	*	*
 =21	=21	=21	=21	=21
+*MM64	*MM64	*MM64	*MM64	*MM64
 !	!	!LO:TX:a:Bi:t=Poco più animato.	!	!
 !	!	!LO:TX:a:t=P:problem:"Poco" nad 16qqg#	!	!
 .	.	16qqg#/LL	.	.
@@ -369,11 +370,11 @@ N[<16EE	.	.	16G#<	.	.
 =31	=31	=31	=31	=31	=31	=31
 !LO:TX:b:t=P:kropka nad 8.AA - przedłużenie 8.E (z t. 30):problem	!	!	!	!	!	!
 !	!	!	!	!LO:TX:a:t=P:przedłużenie 8.e 8.d (z t. 30):problem	!	!
-16Eyy	8.AAL	.	(>8.cc#L 8.a	16eyy 16dnyy	.	p
-16EL	.	.	.	16eL 16c#	.	.
+16ryy	8.AAL	.	(>8.ccnL 8.a	16ryy	.	p
+16EL	.	.	.	16eL 16cn	.	.
 .	.	.	.	.	.	.
 8.EJ	.	.	.	8.fnJ 8.dn	.	.
-.	16EEJk	.	16cc#Jk 16a	.	.	.
+.	16EEJk	.	16ccnJk 16a	.	.	.
 .	8.BBL	.	8.b 8.g#L	.	.	.
 16EL	.	.	.	16fL 16d	.	.
 8EJ	.	.	.	8eJ 8d	.	.
@@ -419,7 +420,7 @@ N[<16EE	.	.	16G#<	.	.
 =35	=35	=35	=35	=35	=35	=35
 !	!	!	!	!LO:TX:a:t=P:przedłużenie 8.f# 8.e (z t. 34):problem	!	!
 !LO:TX:b:t=P:kropka nad 8.BB - przedłużenie 8.F# (z t. 34):problem	!	!	!	!	!	!
-16F#yy	8.BBL	.	(>8.ddnL 8.b	16f#yy 16eyy	.	p
+16ryy	8.BBL	.	(>8.ddnL 8.b	16ryy	.	p
 16F#L	.	.	.	16f#L 16dn	.	.
 8.F#J	.	.	.	8.gnJ 8.e	.	.
 .	16FF#Jk	.	16ddJk 16b	.	.	.
@@ -457,11 +458,11 @@ N[<16EE	.	.	16G#<	.	.
 16e#X'> 16dn'> 16G#'>	.	.	16ee#X'> 16b'>	.	.	.
 !	!	!	!LO:TX:a:t=P:dolne palcowanie prawej ręki nad znakami dynamicznymi:problem	!	!	!
 (>16BLL 16Fn	1	4	(>16ddnLL 16g#	5	2	<
-16A#X 16E#y	2	5	16cc#X 16gn	4	1	.
+16A#X 16E	2	5	16cc#X 16gn	4	1	.
 16AnJJ 16D#X	1	3	16ff#JJ 16ccn	5	2	[[
 16G#XLL 16Dn	2	4	16ee#LL 16b	4	1	<
 16Gn 16C#	1	3	16aa#X 16een	5	2	.
-16F 16Cn	2	4	16aan 16dd#X	4	1	.
+16F# 16Cn	2	4	16aan 16dd#X	4	1	.
 16FnJJ 16BB)	1	5	16dddnJJ 16gg#X)	5	2	.
 *	*	*	*	*v	*v	*
 =39	=39	=39	=39	=39	=39
@@ -482,17 +483,17 @@ N[<16EE	.	.	16G#<	.	.
 16F#LL< 16Cn	2	4	16dd#LL 16an	.	.
 16Fn 16BB	1	5	16gg# 16ddn	.	.
 16E 16AA#X	1	3	16ggn 16cc#X	.	[ <
-16D#JJ 16AAn)	2	4	16cccnJJ 16ffny)	.	.
+16D#JJ 16AAn)	2	4	16cccnJJ 16ff#)	.	.
 *	*v	*v	*	*	*
 !!LO:PB:g=original
 =41	=41	=41	=41	=41
 16DnLL 16GG#	.	16bbLL 16ffn	.	<
 16C# 16GGn	.	(>16eee 16aa#X	.	.
-16Cn 16FF#	.	16ddd# 16aa#)	.	.
+16Cn 16FF#	.	16ddd# 16aan)	.	.
 *	*	*8va	*	*
 16BBJJ 16FFn	.	16ggg#XJJ 16dddn	.	.
 16AA#XLL 16EE	.	16gggnLL 16ccc#	.	.
-16AAn 16DD#X	.	16ccccn 16fffny	.	.
+16AAn 16DD#X	.	16ccccn 16fff#	.	.
 16GG#X 16DDn	.	16bbb 16eee#X	.	.
 *ped	*	*	*	*
 16FF#XJJ 16CC#X	.	16eeeenJJ 16aaa#X	.	[
@@ -743,6 +744,7 @@ N[<16EE	.	.	16G#<	.	.
 .	.	16d#JJ 16B<)	.	.
 !!LO:LB:g=original
 =62	=62	=62	=62	=62
+*MM50	*MM50	*MM50	*MM50	*MM50
 *	*	*^	*	*
 *^	*	*	*	*	*
 !	!	!	!	!LO:TX:a:Bi:t=a Tempo.	!	!
@@ -777,7 +779,7 @@ N[<16EE	.	.	16G#<	.	.
 .	16BBJk	.	16bJk)	16d#JJ	.	]
 =65	=65	=65	=65	=65	=65	=65
 !	!	!	!	!	!	!LO:DY:a
-4EE/	16EEKL	.	(>16aLL	16ALL	.	.
+4EE/	16EEKL	.	(>16aLL	16BLL	.	.
 .	8BB	.	16g#	16e	.	.
 .	.	.	16d#	16G#	.	.
 .	16BBJk	.	16eJJ)	16BJJ	.	.
@@ -824,7 +826,7 @@ N[<16EE	.	.	16G#<	.	.
 16A#XLL 16F# 16E 16C#	.	(>16ee'>LL< 16a#X'> 16e'>	.	<
 16A# 16F# 16E 16C#	.	16ff#'> 16a#'> 16f#'>	.	.
 16A# 16F# 16E 16C#	.	16dd#'> 16a#'> 16d#'>	.	.
-16A#JJ 16F# 16E 16C#	.	16ee'>JJ 16a#'> 16d#'>	.	[
+16A#JJ 16F# 16E 16C#	.	16ee'>JJ 16a#'> 16e'>	.	[
 16A#LL 16F# 16E 16Cn	.	16ff#'>LL 16a#'> 16f#'>	.	<
 16A# 16F# 16E 16C	.	16gg#'> 16a#'> 16g#'>	.	.
 16A# 16F# 16E 16C	.	16ee'> 16a#'> 16e'>	.	.

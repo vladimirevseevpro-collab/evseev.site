@@ -18,8 +18,8 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *E-:	*E-:	*
 *M4/4	*M4/4	*
+*MM32	*MM32	*MM32
 *met(c)	*met(c)	*
-*MM60	*MM60	*
 =1-	=1-	=1-
 *	*^	*
 !	!LO:TX:i:c:t=(sotto voce)	!	!
@@ -430,7 +430,7 @@
 16E-	.	.	.
 16G	.	.	.
 16E-JJ	.	.	.
-.	32aJkk	.	.
+.	32a-Jkk	.	.
 16BB-LL	8f	8d)	.
 16D	.	.	.
 16F	32r	8ryy	.
@@ -1034,7 +1034,7 @@
 .	32fLLL	.
 .	32g	.
 .	32a-	.
-.	32a-JJJ)	.
+.	32anJJJ)	.
 =41	=41	=41
 *	*^	*
 !	!LO:TX:a:B:t=a tempo	!	!

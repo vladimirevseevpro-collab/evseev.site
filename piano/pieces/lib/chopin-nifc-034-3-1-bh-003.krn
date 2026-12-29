@@ -16,6 +16,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
+*MM216	*MM216	*MM216
 *	*	*
 =1	=1	=1
 !	!	!LO:DY:rj
@@ -350,14 +351,14 @@
 .	8ddd	.
 4f 4A)	8ccc	.
 *	*Xped	*
-.	8bb-J)	.
+.	8aaJ)	.
 *clefF4	*	*
 =45	=45	=45
 *	*ped	*
 4C/	(>8eeeL	.
 .	8ddd	.
 4e 4c 4B-	8ccc	.
-.	8bb-	.
+.	8gg	.
 4e 4c 4B-	8eee	.
 *	*Xped	*
 .	8dddJ	.
@@ -1005,7 +1006,7 @@
 =135	=135	=135
 *ped	*	*
 4FF	8fML\	.
-.	8a	.
+.	8e	.
 4c 4A	8f	.
 .	8a	.
 4c 4A	8cc	.

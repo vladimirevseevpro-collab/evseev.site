@@ -15,6 +15,7 @@
 *k[]	*k[]	*	*
 *a:	*a:	*	*
 *M3/8	*M3/8	*	*
+*MM88	*MM88	*MM88	*MM88
 =1	=1	=1	=1
 !	!LO:TX:a:t=risoluto	!	!
 !	!	!	!LO:DY:rj
@@ -107,6 +108,7 @@
 .	.	24dJJ	.	.
 !!LO:LB:g=original
 =11	=11	=11	=11	=11
+*MM100	*MM100	*MM100	*MM100	*MM100
 !	!	!LO:TX:a:t=più animato	!	!
 8e-XL	4G]	24f#XLL	.	.
 .	.	24cc	.	.
@@ -356,6 +358,7 @@
 .	16ggJk	.	.
 !!LO:LB:g=original
 =34	=34	=34	=34
+*MM52	*MM52	*MM52	*MM52
 !	!LO:TX:a:t=con anima	!	!
 !	!LO:TX:a:B:t=Più lento [eighth] = 104.	!	!
 *ped	*	*	*
@@ -857,6 +860,7 @@
 !!LO:PB:g=original
 =88||	=88||	=88||	=88||
 *M3/4	*M3/4	*	*
+*MM88	*MM88	*MM88	*MM88
 !	!LO:TX:a:B:t=[quarter] = 88.	!	!
 !	!LO:TX:a:t=ALLEGRO. vivace.	!	!
 !	!	!	!LO:DY:rj

@@ -187,7 +187,7 @@
 .	16ddd-Jk 16dd-	.
 =18	=18	=18
 *ped	*	*
-4FF 4FFF	2ddd-:/ 2gg-:/ 2een:/ 2b-:/	.
+4FF 4FFF	2ddd-:/ 2ggn:/ 2een:/ 2b-:/	.
 !!!SIC@EN: 2gg- instead of 2ggn
 *Xped	*	*
 4gn> 4d-> 4B- 4F	.	.
@@ -215,22 +215,22 @@
 16qqFF/JJ	.	.	.
 !LO:TX:t=P:pedal mark below 16qqEEn:problem	!	!	!
 !LO:TX:t=P:trill between 4E-< and 2FF-:problem	!	!	!
-2FF-TT	(4f 4An< 4E-<	4d-	.
+2FFnTT	(4f 4An< 4E-<	4d-	.
 !!!SIC@EN: 2FF- instead of 2FF
 .	4f 4A< 4E-<	4c	.
 *Xped	*	*	*
 16qqEE/L	.	.	p
-16qqFF-/J	.	.	.
+16qqFFn/J	.	.	.
 !!!SIC@EN: 16qqFF- instead of 16qqFF
 !LO:TX:t=P:pedal up mark below 16qqEE:problem	!	!	!
 (4GG-^<	2B-< 2D-<)	2ryy	.
-8FF-L	.	.	.
+8FFnL	.	.	.
 !!!SIC@EN: 8FF- instead of 8FF
 8DD-J	.	.	.
 *	*v	*v	*
 =21	=21	=21
 *^	*	*
-4ryy	4BBB-)	(>4B-< 4F< 4BB-<	.
+4ryy	4FF 4BBB-)	(>4B-< 4F< 4BB-<	.
 !	!	!	!LO:DY:rj
 4G-\	4D- 4GG- 4DD-	8.B-<L	p
 .	.	16B-<Jk	.
@@ -248,7 +248,7 @@
 !	!	!LO:TX:a:t=P:lack of dot next to 8.F-<:problem	!
 !	!	!	!LO:DY:a
 !	!	!	!LO:DY:rj
-.	8.BB--L 8.BBB-X	8.d-L 8.A--< 8.F-<	ff <
+.	8.BB--L 8.BBB--	8.d-L 8.A--< 8.F-<	ff <
 !!!SIC@EN: 8.BBB- instead of 8.BBB--
 .	16AA-Jk 16AAA-	16e-Jk 16c 16G-<	.
 *v	*v	*	*
@@ -287,7 +287,7 @@
 .	16ddd-Jk 16dd-	.
 =26	=26	=26
 *ped	*	*
-4FF 4FFF	2ddd-:/ 2gg-:/ 2een:/ 2b-:/	.
+4FF 4FFF	2ddd-:/ 2ggn:/ 2een:/ 2b-:/	.
 !!!SIC@EN: 2gg- instead of 2ggn
 4gn> 4d-> 4B- 4F	.	.
 4an> 4c 4An 4F	4ccc 4ff 4cc	.
@@ -316,22 +316,22 @@
 16qqFF/JJ	.	.	.
 !	!	!LO:TX:a:t=P:4d- and 4c are right behind the notes from the first subspine:problem	!
 !LO:TX:t=P:trill between 4E-< and 2FF-:problem	!	!	!
-2FF-TT	(4f 4An< 4E-<	4d-	.
+2FFnTT	(4f 4An< 4E-<	4d-	.
 !!!SIC@EN: 2FF- instead of 2FF
 .	4f 4A< 4E-<	4c	.
 *Xped	*	*	*
 !LO:TX:t=P:pedal up below 16qqEE:problem	!	!	!
 16qqEE/LL	.	.	p
-16qqFF-/JJ	.	.	.
+16qqFFn/JJ	.	.	.
 !!!SIC@EN: 16qqFF- instead of 16qqFF
 (>4GG-^<	2B-< 2D-<)	2ryy	.
-8FF-L	.	.	.
+8FFnL	.	.	.
 !!!SIC@EN: 8FF- instead of 8FF
 8DD-J	.	.	.
 *	*v	*v	*
 =29	=29	=29
 *^	*	*
-4ryy	4BBB-)	(>4B-< 4F< 4BB-<	.
+4ryy	4FF 4BBB-)	(>4B-< 4F< 4BB-<	.
 !	!	!	!LO:DY:rj
 4G-\	4D-\ 4GG- 4DD-	8.B-<L	p
 .	.	16B-<Jk	.
@@ -409,7 +409,7 @@
 8dnJ)	8ddnJ	.
 =36	=36	=36
 *ped	*	*
-(>8EE-L	8ee-L	.
+(>8EE-L	8ee-ML	.
 8BB-	8ddn	.
 8G-	8ee-	.
 *Xped	*	*
@@ -468,7 +468,7 @@
 *ped	*	*
 !	!LO:TX:b:t=cresc _:problem:dynamics with extention line	!
 !	!	!LO:HP:b:i:t=cresc
-(8BBB-L<	4g-\	<
+(8BBB-L<	4gn\	<
 !!!SIC@EN: 4g- instead of 4gn
 8BB-	.	.
 8E-	4ff	.
@@ -556,7 +556,7 @@
 *ped	*	*
 8EE-L	4gg-	[ >
 8E-	.	.
-8A	4a-\)	]
+8A-	4a-\)	]
 !!!SIC@EN: 8A instead of 8A-
 *Xped	*	*
 8g-J 8c	.	.
@@ -842,13 +842,13 @@
 *ped	*	*
 4D- 4DD-	8.aanL 8.ff 8.dd- 8.an	.
 .	16bb-Jk 16b-	.
-4f 4d- 4B- 4F	8.cccL 8.cc	.
+4f 4d- 4B- 4F	8.cccL 8.ff 8.cc	.
 *Xped	*	*
 .	.	.
 .	16ddd-Jk 16dd-	.
 =73	=73	=73
 *ped	*	*
-4FF 4FFF	2ddd-/ 2gg-/ 2een/ 2b-/	.
+4FF 4FFF	2ddd-/ 2ggn/ 2een/ 2b-/	.
 !!!SIC@EN: 2gg- instead of 2ggn
 4gn> 4d-> 4B- 4F	.	.
 *Xped	*	*
@@ -877,22 +877,22 @@
 16qqEEn/LL	.	.	.
 16qqFF/JJ	.	.	.
 !LO:TX:t=P:trill should be between 4E-< and 2FF-:problem	!	!	!
-2FF-TT	(4f 4An< 4E-<	4d-	.
+2FFnTT	(4f 4An< 4E-<	4d-	.
 !!!SIC@EN:2FF- instead of 2FF
 .	4f 4A< 4E-<	4c	.
 *Xped	*	*	*
 !LO:TX:t=P:pedal up below 16qqEE:problem	!	!	!
 16qqEE/LL	.	.	p
-(>16qqFF-/JJ	.	.	.
+(>16qqFFn/JJ	.	.	.
 !!!SIC@EN:16qqFF- instead of 16qqFF
 4GG-^<	2B-< 2D-<)	2ryy	.
-8FF-L	.	.	.
+8FFnL	.	.	.
 !!!SIC@EN:8FF- instead of 8FF
 8DD-J	.	.	.
 *	*v	*v	*
 =76	=76	=76
 *^	*	*
-4ryy	4BBB-)	(>4B-< 4F< 4BB-<	.
+4ryy	4FF 4BBB-)	(>4B-< 4F< 4BB-<	.
 !	!	!	!LO:DY:rj:ignore
 4G-\	4D- 4GG- 4DD-	8.B-<L	p
 .	.	16B-<Jk	.
@@ -908,7 +908,7 @@
 4ryy	4BB- 4FF 4BBB-	4B-< 4F<)	.
 !	!	!	!LO:DY:a
 !	!	!	!LO:DY:rj
-4ryy	8.BB--L 8.BBB-X	8.d-L 8.A--<	ff <
+4ryy	8.BB--L 8.BBB--	8.d-L 8.A--< 8.F-<	ff <
 !!!SIC@EN: 8.BBB- instead of 8.BBB--
 .	16AA-Jk 16AAA-	16e-Jk 16c 16G-<	.
 *v	*v	*	*
@@ -953,7 +953,7 @@
 .	16ddd-Jk 16dd-	.
 =81	=81	=81
 *ped	*	*
-4FF 4FFF	2ddd-:/ 2gg-:/ 2een:/ 2b-:/	.
+4FF 4FFF	2ddd-:/ 2ggn:/ 2een:/ 2b-:/	.
 !!!SIC@EN: 2gg- instead of 2ggn
 4gn> 4d-> 4B- 4F	.	.
 *Xped	*	*
@@ -982,22 +982,22 @@
 16qqEEn/LL	.	.	.
 16qqFF/JJ	.	.	.
 !LO:TX:t=P:trill between 4E-< and 2FF-:problem	!	!	!
-2FF-TT	(4f 4An< 4E-<	4d-	.
+2FFnTT	(4f 4An< 4E-<	4d-	.
 !!!SIC@EN: 2FF- instead of 2FF
 .	4f 4A< 4E-<	4c	.
 *Xped	*	*	*
 !LO:TX:t=P:pedal up below 16qqEE:problem	!	!	!
 16qqEE/LL	.	.	p
-16qqFF-/JJ	.	.	.
+16qqFFn/JJ	.	.	.
 !!!SIC@EN: 16qqFF- instead of 16qqFF
 (4GG-^<	2B-< 2D-<)	2ryy	.
-8FF-L	.	.	.
+8FFnL	.	.	.
 !!!SIC@EN: 8FF- instead of 8FF
 8DD-J	.	.	.
 *	*v	*v	*
 =84	=84	=84
 *^	*	*
-4ryy	4BBB-)	(>4B-< 4F< 4BB-<	.
+4ryy	4FF 4BBB-)	(>4B-< 4F< 4BB-<	.
 !	!	!	!LO:DY:rj:ignore
 4G-\	4D- 4GG- 4DD-	8.B-<L	p
 .	.	16B-<Jk	.

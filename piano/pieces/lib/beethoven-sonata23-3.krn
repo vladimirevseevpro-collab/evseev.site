@@ -669,12 +669,12 @@
 16c 16e-LL	16ggLL	<
 16G 16g	16ccc	.
 16c 16e-JJ	16eee-JJ	.
-16F 16gLL	16gggLL	.
+16G 16gLL	16gggLL	.
 16c 16e-	16aaa-	.
 16G 16g	16ggg	.
 16c 16e-JJ	16fffJJ	[
 =73	=73	=73
-16F 16gLL	16eee-LL	>
+16G 16gLL	16eee-LL	>
 16c 16e-	16fff	.
 16G 16g	16eee-	.
 16c 16e-JJ	16dddnJJ	.
@@ -739,7 +739,7 @@
 .	16bbJJ)	.
 4ee- 4gg)	16r	.
 .	(16cccLL	.
-.	16ddd-	.
+.	16dddn	.
 .	16cccJJ)	.
 =80	=80	=80
 !	!	!LO:DY:b=2
@@ -870,7 +870,7 @@
 .	16ff#	.
 .	16fff#JJ	.
 =93	=93	=93
-4BBn 4Dn 4F-	16r	.
+4BBn 4Dn 4F	16r	.
 .	16fffnLL	.
 .	16ffn	.
 .	16fffJJ	.
@@ -1432,7 +1432,7 @@
 16fJJ	.	.
 !!LO:LB:g=original
 =150	=150	=150
-16d-LL	8dd- 8ddd-	.
+16B- 16d-LL	8dd- 8ddd-	.
 16fJJ	.	.
 *clefF4	*	*
 *	*	*^

@@ -398,9 +398,9 @@
 4e c G	16gg gL	.
 .	16cc	.
 .	16ee	.
-.	[16aa [ff [>dd [ccJ	.
-8d DL	16aa] ff] dd] cc]L	.
-.	16aa ff dd cc	.
+.	[16aa [ff# [>dd [ccJ	.
+8d DL	16aa] ff#] dd] cc]L	.
+.	16aa ff# dd cc	.
 8G GGJ	8bbn ffn ddJ	.
 =46	=46	=46
 8c CL	[4ccc [ee [cc	.
@@ -590,7 +590,7 @@
 8e- A FJ	16a	.
 .	[16ff [aJ	.
 8FFL	16ff] a]L	.
-.	16ee	.
+.	16ee-	.
 8e- A FJ	16g	.
 .	16aJ	.
 =70	=70	=70
@@ -627,7 +627,7 @@
 .	16ggJ	.
 =74	=74	=74
 8c CL	8ffL	.
-8F FFJ	16g	.
+8F FFJ	16a	.
 .	[16ee- [ccJ	.
 8A AAL	8.ee-] cc]L	.
 8A- AA-J	.	.
@@ -687,7 +687,7 @@
 8c CL	8ffL	.
 8F FFJ	16a	.
 .	[16ee- [ccJ	.
-8G GGL	8.ee-] cc]L	.
+8A AAL	8.ee-] cc]L	.
 8A- AA-J	.	.
 .	[16gg [dd [b [gJ	.
 =83	=83	=83
@@ -704,7 +704,7 @@
 8C CCL	8ee-] cc] g]L	.
 8D DDJ	8dd bn g fJ	.
 8E- EE-L	8cc g e-L	.
-8En EEnJ	8gg cc# bJm	.
+8En EEnJ	8gg cc# b-Jm	.
 =85	=85	=85
 8F FFL	16ff dd b-L<	.
 .	16f	.

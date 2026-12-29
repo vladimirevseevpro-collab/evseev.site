@@ -13,7 +13,7 @@
 *k[b-e-]	*k[b-e-]	*
 *B-:	*B-:	*
 *M2/4	*M2/4	*
-*MM84	*MM84	*
+*MM60	*MM60	*
 !LO:TX:i:b:t=legato	!	!
 4r	16r	.
 !	!	!LO:DY:b
@@ -1038,7 +1038,7 @@
 *clefF4	*	*
 =93	=93	=93
 *	*^	*
-8.B- (8.dL	(8.dd-L	4b-	sf
+8.B- (8.d-L	(8.dd-L	4b-	sf
 16A- 16cJk)	32ee-LL	.	.
 .	32ffJJJ)	.	.
 8.G- (8.B-L	(8.gg-L	4dd-	sf

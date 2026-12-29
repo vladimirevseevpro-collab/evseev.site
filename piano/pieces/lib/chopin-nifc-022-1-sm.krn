@@ -79,7 +79,7 @@
 16D	.	.	.	.
 16G	.	.	.	.
 16B	.	.	.	.
-16d-	.	.	.	.
+16d	.	.	.	.
 16BJJ	.	.	.	.
 16G\LL	.	4dd	.	.
 16D	.	.	.	.
@@ -203,7 +203,7 @@
 16GG	.	8r	.	.
 16DJJ)	.	.	.	.
 =13	=13	=13	=13	=13
-(>16GG-LL	.	(4.bb	.	.
+(>16GGLL	.	(4.bb	.	.
 16D	.	.	.	.
 16G	.	.	.	.
 16B	.	.	.	.
@@ -1070,7 +1070,7 @@
 16GG	.	16ggg	.	.
 16DJJ)	.	16eeeJJ	.	.
 =63	=63	=63	=63	=63
-(>16GGLL	.	16ddfLL	.	.
+(>16GGLL	.	16dddLL	.	.
 16D	.	16eee	.	.
 16G	.	16ddd	.	>
 16B	.	16bb	.	.
@@ -1667,6 +1667,7 @@
 *Xcue	*	*Xcue	*	*
 !!LO:LB:g=original
 =131	=131	=131	=131	=131
+*MM96	*MM96	*MM96	*MM96	*MM96
 *	*	*ped	*	*
 !	!	!LO:TX:B:t=sostenuto	!	!
 !	!	!LO:TX:B:a:t=Solo.	!	!
@@ -1823,7 +1824,7 @@
 .	.	8qfff/	.	.
 8b-J 8B-	.	16eee-^<LL 16ccc	.	.
 *	*	*X8va	*	*
-.	.	16b-JJ	.	.
+.	.	16bb-JJ	.	.
 !	!	!LO:TX:a:t=loco	!	!
 .	.	8qddd/	.	.
 8a-L 8f	.	16ccc^<LL 16aa-	.	.
@@ -1860,7 +1861,7 @@
 8b-J 8B-	.	24fffLL 24ccc	.	.
 .	.	24eee-	.	.
 *	*	*X8va	*	*
-.	.	24b-JJ	.	.
+.	.	24bb-JJ	.	.
 !	!	!LO:TX:a:t=loco	!	!
 8a-L 8f	.	24dddLL 24aa-	.	.
 .	.	24ccc	.	.
@@ -1925,7 +1926,7 @@
 .	.	16aanJJ)	.	.
 .	.	32r	.	.
 *	*	*Xped	*	*
-.	.	(32ddd\KLL 32bb-\	.	.
+.	.	(32eee-\KLL 32bb-\	.	.
 8gL 8e- 8B- 8G	.	16ff#XJJ)	.	.
 *	*	*X8va	*	*
 .	.	32r	.	.
@@ -2534,49 +2535,46 @@
 *	*	*cue	*	*
 *	*	*Xtuplet	*	*
 !	!	!LO:TX:t=P:problem:single beamed tuplet	!	!
-8a-X 8d 8B-)	.	(>\248%6anLL	.	.
+8a-X 8d 8B-)	.	(>\40anLL	.	.
 !	!	!LO:TX:a:t=leggieriss	!	!
-.	.	248%6b-	.	.
-.	.	248%6bn	.	.
-.	.	248%6cc	.	.
-.	.	248%6cc#X	.	.
-.	.	248%6dd-y	.	.
-8rD	.	.	.	.
-.	.	248%6dd#X	.	.
-.	.	248%6een	.	.
-.	.	248%6ff	.	.
+.	.	40b-	.	.
+.	.	40bn	.	.
+.	.	40cc	.	.
+.	.	40cc#X	.	.
+8rD	.	40dd-y	.	.
+.	.	40dd#X	.	.
+.	.	40een	.	.
+.	.	40ff	.	.
 !	!	!LO:TX:t=P:problem:brak kreski taktowej	!	!
-.	.	248%6ff#XJJ	.	.
+.	.	40ff#XJJ	.	.
 =176	=176	=176	=176	=176
 !!mixed beam:problem
-.	.	248%6gg\LL	.	.
-(8EE-'/L	.	.	.	.
-.	.	248%6aa-X	.	.
-.	.	248%6aan	.	.
-.	.	248%6bb-	.	.
-.	.	248%6bbn	.	.
-.	.	248%6ccc	.	.
+(8EE-'/L	.	42gg\LL	.	.
+.	.	42aa-X	.	.
+.	.	42aan	.	.
+.	.	42bb-	.	.
+.	.	42bbn	.	.
+.	.	42ccc	.	.
 16e-\L 16G\	.	.	.	.
-.	.	248%6ccc#X	.	.
-.	.	248%6ddd	.	.
-*	*	*8va	*	*
-.	.	248%6eee-	.	.
-.	.	.	.	.
+.	.	42ccc#X	.	.
+.	.	42ddd	.	.
 16e-JJ 16G	.	.	.	.
-.	.	248%6eeen	.	.
-.	.	248%6fff	.	.
+*	*	*8va	*	*
+.	.	42eee-	.	.
+.	.	42eeen	.	.
+.	.	42fff	.	.
 8gL 8B-	.	.	.	.
-.	.	248%6fff#X	.	.
-.	.	248%6ggg	.	.
-.	.	248%6ddd	.	.
-.	.	248%6eee	.	.
-.	.	248%6ddd	.	.
+.	.	42fff#X	.	.
+.	.	42ggg	.	.
+.	.	42ddd	.	.
+.	.	42eee	.	.
+.	.	42ddd	.	.
 8e- 8G	.	.	.	.
-.	.	248%6ccc#X	.	.
-.	.	248%6ddd	.	.
-.	.	248%6fff#	.	.
-.	.	248%6eee	.	.
-.	.	248%6cccJJ	.	.
+.	.	42ccc#X	.	.
+.	.	42ddd	.	.
+.	.	42fff#	.	.
+.	.	42eee	.	.
+.	.	42cccJJ	.	.
 *	*	*Xcue	*	*
 *	*	*X8va	*	*
 !	!	!LO:TX:a:t=loco	!	!
@@ -2658,7 +2656,7 @@
 .	.	24aan 24ff#X	.	.	.
 .	.	24aa-XJJ 24ffn	.	.	.
 8b-J 8B-)	.	24ee-LL	24ggLL	.	.
-.	.	24dd\JJ	24gg	.	.
+.	.	24dd\JJ	24ff	.	.
 .	.	.	.	.	]
 .	.	24ryy	24bb-/JJ)	.	.
 *clefF4	*	*	*	*	*
@@ -2753,7 +2751,7 @@
 .	.	(>32cccKLL 32gg	.	.
 8g 8e 8c 8B-	.	16dd#XJJ)	.	.
 .	.	32r	.	.
-.	.	(32ggKLL 32ee-	.	.
+.	.	(32ggKLL 32een	.	.
 8gJ 8e 8c 8B-	.	16.bn^	.	.
 *	*	*Xped	*	*
 .	.	32ccJJk)	.	.
@@ -4320,11 +4318,11 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 *clefF4	*	*	*	*
 *	*	*ped	*	*
 !	!	!LO:TX:a:t=loco	!	!
-[8f#X^<L	.	(>32a-y^LLL	.	.
+[8f#X^<L	.	(>32any^LLL	.	.
 .	.	32b-	.	.
-.	.	32a-y	.	.
+.	.	32any	.	.
 .	.	32g#XJJJ	.	.
-(>24f#L]	.	32a-yLLL	.	<
+(>24f#L]	.	32anyLLL	.	<
 .	.	32cc	.	.
 24e-	.	.	.	.
 .	.	32ee-	.	.
@@ -4544,7 +4542,7 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 .	.	16b-	.	<
 8dJ 8F	.	16cc#X	.	.
 .	.	16ddJJ	.	.
-8b- 8B-)	.	16eenLL	.	.
+8a- 8B-)	.	16eenLL	.	.
 .	.	16ff	.	.
 *	*	*Xped	*	*
 8r	.	16gg	.	[
@@ -5308,49 +5306,47 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 *	*	*Xtuplet	*	*
 *	*	*cue	*	*
 !	!	!LO:TX:t=P:problem:single beamed tuplet	!	!
-8a-X 8d 8B-)	.	(>\248%6anLL	.	.
-.	.	248%6b-	.	.
+8a-X 8d 8B-)	.	(>\40anLL	.	.
+.	.	40b-	.	.
 !	!	!LO:TX:a:t=leggieriss	!	!
-.	.	248%6bn	.	.
-.	.	248%6cc	.	.
-.	.	248%6cc#X	.	.
-.	.	248%6dd-y	.	.
-8rD	.	.	.	.
-.	.	248%6dd#X	.	.
-.	.	248%6een	.	.
-.	.	248%6ff	.	.
+.	.	40bn	.	.
+.	.	40cc	.	.
+.	.	40cc#X	.	.
+8rD	.	40dd-y	.	.
+.	.	40dd#X	.	.
+.	.	40een	.	.
+.	.	40ff	.	.
 !	!	!LO:TX:t=P:problem:cross-measure beam	!	!
-.	.	248%6ff#XJJ	.	.
+.	.	40ff#XJJ	.	.
 !	!	!LO:TX:t=P:problem:brak kreski taktowej w prawej ręce	!	!
 =320	=320	=320	=320	=320
 !!mixed beam:problem
-.	.	248%6gg\LL	.	.
-(>/8EE-'L	.	.	.	.
-.	.	248%6aa-X	.	.
-.	.	248%6aan	.	.
-.	.	248%6bb-	.	.
-.	.	248%6bbn	.	.
-.	.	248%6ccc	.	.
+(>/8EE-'L	.	42gg\LL	.	.
+.	.	42aa-X	.	.
+.	.	42aan	.	.
+.	.	42bb-	.	.
+.	.	42bbn	.	.
+.	.	42ccc	.	.
 16e-\L 16G\	.	.	.	.
-.	.	248%6ccc#X	.	.
-.	.	248%6ddd	.	.
-*	*	*8va	*	*
-.	.	248%6eee-	.	.
+.	.	42ccc#X	.	.
+.	.	42ddd	.	.
 16e-\JJ 16G\	.	.	.	.
-.	.	248%6eeen	.	.
-.	.	248%6fff	.	.
+*	*	*8va	*	*
+.	.	42eee-	.	.
+.	.	42eeen	.	.
+.	.	42fff	.	.
 8gL 8B-	.	.	.	.
-.	.	248%6fff#X	.	.
-.	.	248%6ggg	.	.
-.	.	248%6ddd	.	.
-.	.	248%6eee	.	.
-.	.	248%6ddd	.	.
+.	.	42fff#X	.	.
+.	.	42ggg	.	.
+.	.	42ddd	.	.
+.	.	42eee	.	.
+.	.	42ddd	.	.
 8e- 8G	.	.	.	.
-.	.	248%6ccc#X	.	.
-.	.	248%6ddd	.	.
-.	.	248%6fff#y	.	.
-.	.	248%6eee-y	.	.
-.	.	248%6cccnJJ	.	.
+.	.	42ccc#X	.	.
+.	.	42ddd	.	.
+.	.	42fff#y	.	.
+.	.	42eee-y	.	.
+.	.	42cccnJJ	.	.
 *	*	*Xcue	*	*
 *	*	*X8va	*	*
 !	!	!LO:TX:a:t=loco	!	!
@@ -5676,7 +5672,7 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 .	.	24fffJJ	.	.
 *	*	*X8va	*	*
 !	!	!LO:TX:a:t=loco	!	!
-.	.	24bb-yLL	.	.
+.	.	24bbnyLL	.	.
 .	.	24ddd	.	.
 .	.	24ccc	.	.
 8a 8e-	.	24ff	.	.
@@ -5731,7 +5727,7 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 8EE-'J)	.	8ee-'J)	.	.
 16A-'LL 16E- 16AA-	.	16e-'LL 16c-X	.	.
 16A-'J 16E- 16AA-	.	16a-'J 16e- 16c-	.	.
-8A-'J 8E- 8AA-	.	8cc'J 8e- 8c-	.	.
+8A-'J 8E- 8AA-	.	8cc-'J 8e- 8c-	.	.
 *	*	*ped	*	*
 (<24G/LL	.	(<24B-LL^<	.	.
 24E-	.	24b-	.	.
@@ -5903,7 +5899,7 @@ N(<8DD'L	.	4.ff#X\^>	4ryy	.	p
 8b-L 8a- (<8d	.	24cccLL	.	.
 .	.	24aan	.	.
 .	.	24cccJJ	.	.
-8B-J)	.	24bbLL	.	.
+8B-J)	.	24bb-LL	.	.
 *	*	*Xped	*	*
 .	.	24cccc	.	.
 .	.	24bbb-JJ	.	.

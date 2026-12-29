@@ -132,7 +132,7 @@
 16AA#X\LL	.	8a#X'< 8d# 8c#	.	.
 16BB	.	.	.	.
 16AA#	.	8r	.	.
-16F#XJJ)	.	.	.	.
+16F##JJ)	.	.	.	.
 =7	=7	=7	=7	=7
 *^	*	*	*	*
 16rcyy	16GG#LL	.	8b 8g# 8d# 8B	.	.
@@ -283,7 +283,7 @@
 =15	=15	=15	=15	=15	=15
 (>16BB#XLL	.	(>4dd#	2.a 2.f#	.	.
 16C#	.	.	.	.	<
-16AA#	.	.	.	.	.
+16AA##	.	.	.	.	.
 16BB#JJ	.	.	.	.	.
 16C#LL	.	4cc#	.	.	<
 16D#	.	.	.	.	.
@@ -324,7 +324,7 @@
 .	.	16a#X	.	.
 8r	.	16f##	.	.
 .	.	16g#JJ	.	.
-8c#X'> 8A	.	16a#LL	.	.
+8c#X'> 8A#	.	16a#LL	.	.
 .	.	16b	.	.
 8r	.	16g#	.	.
 .	.	16a#JJ	.	.
@@ -454,7 +454,7 @@
 16G-X	.	.	.	.
 16En	.	8r	.	.
 16FJJ	.	.	.	.
-16G-LL	.	8e-'< 8cn 8B-	.	.
+16G-LL	.	8e'< 8cn 8B-	.	.
 16A-	.	.	.	.
 16F	.	8r	.	.
 16G-JJ)	.	.	.	.
@@ -492,11 +492,11 @@
 .	.	16bn	.	.	[
 8r	.	16g##X	.	.	.
 .	.	16a#JJ	.	.	f
-4Bn 4BBn	.	16bb-'>LL 16b-y\	4rGyy	.	.
+4Bn 4BBn	.	16bbn'>LL 16bn\	4rGyy	.	.
 .	.	16cc	.	.	>
 .	.	16a#X	.	.	.
 !	!	!LO:TX:t=P: nie wyświetla się ligatura:problem	!	!	!
-.	.	N[16b-JJ	.	.	]
+.	.	N[16bnJJ	.	.	]
 *	*	*v	*v	*	*
 *kcancel	*	*kcancel	*	*
 =27	=27	=27	=27	=27
@@ -523,7 +523,7 @@
 *clefG2	*	*	*	*	*
 !!LO:LB:g=original
 =28	=28	=28	=28	=28	=28
-4f#X 4B	.	16dd#X^>LL	4a#X	.	.
+4f## 4B	.	16dd#X^>LL	4a#X	.	.
 .	.	16ee	.	.	.
 .	.	16cc##X	.	.	.
 .	.	16dd#JJ	.	.	[
@@ -572,7 +572,7 @@
 .	.	16ee#X	.	.	.
 .	.	16ff#JJ	.	.	.
 (<16d#LL	.	16b^>LL	4f#	.	.
-16c#X	.	16cc	.	.	.
+16c##	.	16cc	.	.	.
 16d#	.	16a#X	.	.	.
 16F#JJ	.	16bJJ)	.	.	.
 =31	=31	=31	=31	=31	=31
@@ -734,7 +734,7 @@
 !	!	!LO:TX:a:B:t=Loco	!	!
 (<16cc#^>LL	.	(>16ff##^>LL	.	.
 16f##	.	16gg#	.	.
-16e	.	16ff#	.	.
+16e	.	16ff##	.	.
 16A#XJJ)	.	16eeeJJ)	.	.
 =40	=40	=40	=40	=40
 (<16a#XLL	.	(>16eeLL	.	.
@@ -790,7 +790,7 @@
 16D#JJ	.	16ff#JJ	.	.
 16d#LL	.	16f#LL	.	.
 16G##	.	16g#X	.	.
-16F##	.	16f#	.	.
+16F#	.	16f#	.	.
 16BB#XJJ	.	16dd#JJ	.	.
 =43	=43	=43	=43	=43
 16C#LL	.	16e#XLL>	.	<
@@ -804,12 +804,12 @@
 !	!	!LO:TX:b:t=P:diminuendolike accent:problem	!	!
 16g#LL	.	(>16bn^<LL	1	.
 16dn	.	16cc#X	.	.
-16B#	.	16b	.	.
+16Bn	.	16b	.	.
 16E#XJJ	.	16gg#XJJ)	.	.
 !	!	!LO:TX:b:t=P:diminuendolike accent:problem	!	!
 16e#LL	.	(>16g#^<\LL	.	.
-16B#	.	16a#	.	.
-16G##	.	16g#	.	.
+16Bn	.	16a#	.	.
+16G#	.	16g#	.	.
 16DnJJ	.	16ee#XJJ)	.	.
 !!LO:LB:g=original
 =44	=44	=44	=44	=44
@@ -837,7 +837,7 @@
 .	.	.	16ff#	.	.
 .	.	.	16aaJJ	.	.
 *	*	*	*8va	*	*
-8g#/)	.	.	16bbLL	.	.
+8g#/)	.	.	16bb#LL	.	.
 .	.	.	16ddd#	.	.
 8r	.	.	16fff#	.	.
 .	.	.	16aaaJJ	.	.
@@ -943,7 +943,7 @@
 .	.	16a#	.	.
 .	.	16bJJ	.	.
 (<16GG#LL	.	16b#X/LL	.	[[
-16FF#	.	16cc	.	.
+16FF#	.	16cc#	.	.
 16EE	.	16bn	.	.
 16DD#JJ)	.	16b#XJJ	.	.
 =51	=51	=51	=51	=51
@@ -1087,7 +1087,7 @@
 .	.	16a#XJJ	.	.	.
 8d#J)	.	16f#XLL	8f#X	.	.
 .	.	16bJJ	.	.	.
-(>8f#^<L	.	16a#LL	8a#	.	.
+(>8f#^<L	.	16anLL	8an	.	.
 .	.	16b#XJJ	.	.	.
 8eJ)	.	16g#LL	8g#	.	.
 .	.	16cc#JJ	.	.	.
@@ -1318,7 +1318,7 @@
 !!LO:LB:g=original
 =71	=71	=71	=71	=71
 *8ba	*	*	*	*
-8CCC#	.	8cc# 8g# 8e 8c#	.	fz
+8CCC# 8CC#	.	8cc# 8g# 8e 8c#	.	fz
 *X8ba	*	*	*	*
 8r	.	8r	.	.
 8G#^<L 8GG#	.	(>16gg#LL	.	ff
@@ -1328,7 +1328,7 @@
 .	.	16eeeJJ)	.	.
 8A#X^L 8AA#X	.	(>16ff##LL	.	.
 .	.	16gg#	.	.
-8CC#J	.	16ff#	.	.
+8CC#J	.	16ff##	.	.
 .	.	16eeeJJ)	.	.
 8An^L 8AAn	.	(>16ff#XLL	.	.
 .	.	16gg#	.	.
@@ -1362,7 +1362,7 @@
 .	.	16eeeJJ)	.	.
 8A#X^<L 8AA#X	.	(>16ff##LL	.	.
 .	.	16gg#	.	.
-8CC#J	.	16ff#	.	.
+8CC#J	.	16ff##	.	.
 .	.	16eeeJJ)	.	.
 8An^<L 8AAn	.	(>16ff#XLL	.	.
 .	.	16gg#	.	.
@@ -1490,7 +1490,7 @@
 .	.	16ggg#	.	.
 .	.	16cccc#JJ	.	.
 =80	=80	=80	=80	=80
-8e'>: 8G#: 8C#:	.	16edeeLL	5	.
+8e'>: 8G#: 8C#:	.	16eeeeLL	5	.
 .	.	16ggg#	2	.
 8r	.	16ccc#	1	.
 .	.	16ccc#JJ	4	.
@@ -1519,7 +1519,7 @@
 16r	.	16r	.	.
 *8ba	*	*	*	*
 !	!	!	!	!LO:DY:rj
-16CCC#/	.	16c# 16C#<	.	ff
+16CCC#/ 16CC#	.	16c# 16C#<	.	ff
 *X8ba	*	*	*	*
 =82	=82	=82	=82	=82
 *8ba	*	*	*	*

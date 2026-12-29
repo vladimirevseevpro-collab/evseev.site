@@ -9,7 +9,7 @@
 **kern	**kern	**dynam
 *staff2	*staff1	*staff1/2
 *Ipiano	*Ipiano	*Ipiano
-*>[I,A,A2,A,A2,B,B1,B,B2,C]	*>[I,A,A2,A,A2,B,B1,B,B2,C]	*>[I,A,A2,A,A2,B,B1,B,B2,C]
+*>[I,A,A1,A,A2,B,B1,B,B2,C]	*>[I,A,A1,A,A2,B,B1,B,B2,C]	*>[I,A,A1,A,A2,B,B1,B,B2,C]
 *>norep[I,A,A2,B,B2,C]	*>norep[I,A,A2,B,B2,C]	*>norep[I,A,A2,B,B2,C]
 *>I	*>I	*>I
 *clefF4	*clefG2	*
@@ -602,7 +602,7 @@
 .	8GJ	.
 =75	=75	=75
 *ped	*	*
-4a	8cL	.
+4C	8cL	.
 .	8G	.
 *clefG2	*	*
 4e	8c	.

@@ -224,7 +224,7 @@
 8AA-`>L	.	.
 8E-X`>J 8c`>	8e-X^< 8g-X^< 8ee-X^<)	.
 8AA-`>L<	8r	.
-8E-`>J 8A`>	8c^< 8g-^< 8a-^<	.
+8E-`>J 8A-`>	8c^< 8g-^< 8a-^<	.
 =22	=22	=22
 *	*^	*
 8AA-X`>L	2reeeyy	8r	.
@@ -239,11 +239,11 @@
 8F`>J 8d-X`>	[>8dd-XL	8f 8a-	.
 =23	=23	=23	=23
 8AA-X`>L	8dd-XJ]	8rg	.
-8E`>J 8c`>	4cc	8e-X 8a-X	.
+8E-`>J 8c`>	4cc	8e-X 8a-X	.
 8AA-`>L<	.	8rg	.
 !	!LO:TX:a:t=Cres-cen-do:dur=ext=ud:problem:text with extention lines	!	!
 !	!	!	!LO:HP:a
-8D-X`>J 8B`>	4b-X	8d-X 8a-	<
+8D-X`>J 8B-`>	4b-X	8d-X 8a-	<
 8AA-`>L<	.	8rg	.
 8C`>J 8A-y`>	4a-	8c 8a-	.
 8AA-`>L	.	8rg	.
@@ -410,7 +410,7 @@
 8A-`>J 8dny`>	[>8ddnL	8f 8a-	.
 =37	=37	=37	=37
 8C`>L	8ddJ]	8re	.
-8c`>J	4cc	8e 8g	.
+8G`>J 8c`>	4cc	8e 8g	.
 8BBn`>L	.	8re	.
 8A-X`>J 8d`>	4dd	8f 8a-X	.
 8C`>L	.	8re	.
@@ -519,10 +519,10 @@
 8BB`>L	.	8r	.
 8F`>J 8d`>	.	8a 8dd	.
 8E`>L	.	8r	.
-8B`>J 8e`>	8gg#XL	8g#X 8ee	.
+8B`>J 8e`>	[8gg#XL	8g#X 8ee	.
 !!LO:LB:g=original
 =48	=48	=48	=48
-8C`>L	8gg#XJ)	8r	.
+8C`>L	8gg#XJ)]	8r	.
 8A`>J 8e`>	(4aa	8a 8ee	.
 8AA`>L	.	8r	.
 8A`>J 8e`>	2ccc	8cc 8ee	.
@@ -620,7 +620,7 @@
 !	!	!LO:TX:t=P:ligatura kończy się skierowana w dół:problem	!
 8AA`>L<	8b]	8dL] 8g#]	.
 *Xped	*	*	*
-8E`>J 8A`>	(2..a	8cJ	.
+8E`>J 8A`>	[(2..a	8cJ	.
 8D`>L	.	8rc	.
 8F`>J 8A`>	.	8d N(>8f	.
 8AA`>L<	.	8rc	.
@@ -629,7 +629,7 @@
 8F`>J 8A`>	.	8d 8f	.
 =57	=57	=57	=57
 *	*	*	*^
-8AA`>L<	4.aN)	8rc	.	.
+8AA`>L<	4.aN)]	8rc	.	.
 8E`>J 8A`>	.	8c 8e	.	.
 8C`>L	.	8rc	.	.
 !	!	!	!	!LO:DY:rj
@@ -699,11 +699,11 @@
 8EE`>L<	.	.
 *Xped	*	*
 !	!LO:TX:a:t=P:cross-measure beam:problem	!
-8E`>J 8Bn`>	(8dL [8g#X^>	.
+8E`>J 8Bn`>	[(8dL [8g#X^>	.
 =61	=61	=61
 *	*^	*
 *ped	*	*	*
-8AA`>L<	8g#XJ)])	8dL	.
+8AA`>L<	8g#XJ)])	8dL]	.
 *Xped	*	*	*
 8E`>J 8A`>	(2a	8cJ	.
 8D`>L	.	8re	.
@@ -729,6 +729,7 @@
 *v	*v	*	*	*
 *	*v	*v	*
 =63	=63	=63
+*MM60	*MM60	*MM60
 !	!LO:TX:a:i:t=lento	!
 .	8qqd	.
 [1AA: 1D: [1F: 1B-X:	[1d:^< [<1f: (>[1b-X:	.

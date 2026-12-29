@@ -1646,6 +1646,7 @@
 2.AA; 2.C#; 2.E; 2.A;	2.a; 2.cc#; 2.ee; [2.gg;	.
 !!LO:LB:g=original
 =173||	=173||	=173||
+*MM60	*MM60	*MM60
 !!!OMD: Andante
 1ryy	(8.ggL]	.
 .	16eeJk)	.
@@ -1683,6 +1684,7 @@
 .	24aJJ)	.
 4ryy	4gT;	f
 =-	=-	=-
+*MM120	*MM120	*MM120
 8ryy	(16f#LL	.
 .	16gJJ	.
 *	*cue	*
@@ -1707,6 +1709,7 @@
 8ryy	8r;	.
 !!LO:LB:g=original
 =-	=-	=-
+*MM44	*MM44	*MM44
 !!!OMD: Adagio
 8ryy	(16aanLL	p
 .	16ggn'JJ)	.
@@ -1730,6 +1733,7 @@
 .	8bb	.
 .	8aaJ)	.
 =174||	=174||	=174||
+*MM120	*MM120	*MM120
 !! Tempo primo
 .	(>32aqq/	.
 4r	(4aa)	fp
@@ -1959,7 +1963,7 @@
 .	16cccn	.
 8B	16ddd	.
 .	16bb	.
-8dJ	16bb	.
+8dJ	16aa	.
 .	16ggJJ	.
 =199	=199	=199
 8F#L	16cccnLL	.

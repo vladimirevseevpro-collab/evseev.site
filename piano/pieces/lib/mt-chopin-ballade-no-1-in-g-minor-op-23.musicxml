@@ -71,7 +71,7 @@
           <words font-weight="bold" font-size="12">Largo.</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="68"/>
+        <sound tempo="66"/>
         </direction>
       <direction placement="below">
         <direction-type>
@@ -1528,7 +1528,7 @@
           <words font-weight="bold" font-size="12">Moderato.</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="122"/>
+        <sound tempo="108"/>
         </direction>
       <note>
         <pitch>
@@ -10798,7 +10798,7 @@
           <words font-weight="bold" font-style="italic" font-size="12">a tempo</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="122"/>
+        <sound tempo="108"/>
         </direction>
       <direction placement="below">
         <direction-type>
@@ -12544,7 +12544,7 @@
         <duration>1440</duration>
         </forward>
       </measure>
-    <measure number="40">
+    <measure number="40"><direction placement="above"><direction-type><words></words></direction-type><staff>1</staff><sound tempo="254"/></direction>
       <direction placement="below">
         <direction-type>
           <dynamics>
@@ -14604,7 +14604,7 @@
         <staff>2</staff>
         </note>
       </measure>
-    <measure number="45">
+    <measure number="45"><direction placement="above"><direction-type><words></words></direction-type><staff>1</staff><sound tempo="291"/></direction>
       <note>
         <pitch>
           <step>F</step>
@@ -21694,7 +21694,7 @@
           <words font-weight="bold" font-size="12">Meno mosso.</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="138"/>
+        <sound tempo="144"/>
         </direction>
       <direction placement="above">
         <direction-type>
@@ -28031,7 +28031,7 @@
         <staff>2</staff>
         </direction>
       </measure>
-    <measure number="94">
+    <measure number="94"><direction placement="above"><direction-type><words></words></direction-type><staff>1</staff><sound tempo="200"/></direction>
       <attributes>
         <clef number="2">
           <sign>F</sign>
@@ -40484,10 +40484,7 @@
         </note>
       <note>
         <chord/>
-        <pitch>
-          <step>A</step>
-          <octave>6</octave>
-          </pitch>
+        <pitch><step>B</step><octave>6</octave></pitch>
         <duration>480</duration>
         <voice>1</voice>
         <type>quarter</type>
@@ -41091,7 +41088,7 @@
         <staff>2</staff>
         </note>
       </measure>
-    <measure number="126">
+    <measure number="126"><direction placement="above"><direction-type><words></words></direction-type><staff>1</staff><sound tempo="278"/></direction>
       <direction placement="below">
         <direction-type>
           <dynamics>
@@ -50444,10 +50441,7 @@
         <beam number="1">continue</beam>
         </note>
       <note>
-        <pitch>
-          <step>F</step>
-          <octave>5</octave>
-          </pitch>
+        <pitch><step>G</step><octave>5</octave></pitch>
         <duration>240</duration>
         <voice>1</voice>
         <type>eighth</type>
@@ -61221,13 +61215,10 @@
           </notations>
         </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>D</step><alter>-1</alter><octave>4</octave></pitch>
         <duration>160</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>eighth</type><accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -62715,13 +62706,10 @@
           </notations>
         </note>
       <note>
-        <pitch>
-          <step>D</step>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>D</step><alter>-1</alter><octave>4</octave></pitch>
         <duration>160</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>eighth</type><accidental>flat</accidental>
         <time-modification>
           <actual-notes>3</actual-notes>
           <normal-notes>2</normal-notes>
@@ -64482,7 +64470,8 @@
         </note>
       <note>
         <pitch>
-          <step>D</step>
+          <step>E</step>
+          <alter>-1</alter>
           <octave>5</octave>
           </pitch>
         <duration>240</duration>
@@ -64598,7 +64587,7 @@
           <words font-weight="bold" font-size="12">Meno mosso.</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="120"/>
+        <sound tempo="112"/>
         </direction>
       <note>
         <pitch>
@@ -70666,7 +70655,7 @@
           <words font-weight="bold" font-size="12">Presto con fuoco.</words>
           </direction-type>
         <staff>1</staff>
-        <sound tempo="160"/>
+        <sound tempo="232"/>
         </direction>
       <direction placement="below">
         <direction-type>
@@ -76652,13 +76641,10 @@
         <beam number="1">continue</beam>
         </note>
       <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-          </pitch>
+        <pitch><step>E</step><alter>-1</alter><octave>5</octave></pitch>
         <duration>240</duration>
         <voice>1</voice>
-        <type>eighth</type>
+        <type>eighth</type><accidental>flat</accidental>
         <stem>down</stem>
         <staff>1</staff>
         <beam number="1">end</beam>

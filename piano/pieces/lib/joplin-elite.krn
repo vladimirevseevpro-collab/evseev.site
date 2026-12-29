@@ -267,7 +267,7 @@
 .	16b-JJ
 8CL	16aLK
 .	8b-
-8eJ c	.
+8eJ c B-	.
 .	16gJk
 =31	=31
 8FL	16fLL
@@ -443,7 +443,7 @@
 !!LO:LB:g=z
 =51	=51
 8FFL	16aaLL ff a
-.	16gg
+.	16gg#
 8fJ c A	16aa
 .	[16cccJJ
 8AAL	16cccLL]
@@ -593,7 +593,7 @@
 =69	=69
 8FL	16ffLL
 .	16ddd
-8dJ B-	16ccc
+8dJ B-	16bb-
 .	16ffJJ
 8FFL	16ggLL
 .	16ee-
@@ -650,8 +650,8 @@
 8dL D	16ggLL g
 .	16b-
 8dJ B- F	16dd
-.	[16ffJJ f
-8dL B- F	16ff]LK f
+.	[16ffJJ [f
+8dL B- F	16ff]LK f]
 .	8gg g
 8FJ FF	.
 .	16b-Jk

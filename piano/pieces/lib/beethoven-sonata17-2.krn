@@ -15,7 +15,7 @@
 *k[b-e-]	*k[b-e-]	*
 *B-:	*B-:	*
 *M3/4	*M3/4	*
-*MM60	*MM60	*
+*MM39	*MM39	*MM39
 =1-	=1-	=1-
 2.BBB-: 2.FF: 2.BB-:	2.D: 2.F: 2.B-:	p
 *	*clefG2	*
@@ -869,12 +869,12 @@
 !!LO:LB:g=original
 =66	=66	=66
 *	*^	*
-8r	8.e- (8.ccL	4f	.
+8r	8.e- (8.ccL	[4f	.
 16r	.	.	.
 (48FLLL	16c# 16aJk	.	.
 48FF	.	.	.
 48FJJJ)	.	.	.
-8FF'	8d' 8f' 8b-')	2ryy	.
+8FF'	8d' 8f'] 8b-')	2ryy	.
 *clefG2	*	*	*
 16r	8d 8f (>8b-L	.	.
 (48fffLLL	.	.	.

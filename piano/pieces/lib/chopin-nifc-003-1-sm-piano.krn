@@ -15,6 +15,7 @@
 *k[]	*k[]	*	*
 *C:	*C:	*	*
 *M4/4	*M4/4	*	*
+*MM89	*MM89	*MM89	*MM89
 *met(c)	*met(c)	*	*
 *I"Introduzione.	*	*	*
 =1	=1	=1	=1
@@ -572,6 +573,7 @@
 .	16c<JJ	.	.
 =24	=24	=24	=24
 *ped	*	*	*
+*MM100	*MM100	*MM100	*MM100
 !	!LO:TX:a:t=Poco più mosso.	!	!
 8GG\L	(>32B<LLL 32D<	.	.
 .	32F#<X	.	.
@@ -1000,6 +1002,7 @@
 *M3/4	*M3/4	*	*
 *I"Alla Polacca.	*	*	*
 !!!OMD: M.M. [quarter] = 96.
+*MM96	*MM96	*MM96	*MM96
 8C\L	8c<L	.	f
 (>24GGL	(>24G<L	.	.
 24AA	24A<	.	.
@@ -1306,7 +1309,7 @@
 *ped	*	*	*
 8G#XL 8E	8bbb	.	>
 16BL 16BB	24ggg#XLL	.	.
-.	24ffd#X	.	.
+.	24fff#X	.	.
 16BJ 16BB	.	.	.
 .	24eeeJJ	.	.
 8G# 8E	24ddd#XLL	.	.
@@ -1444,7 +1447,7 @@
 8e->\ 8c>\	24gg#XLL	8ryy	.	.
 .	24aa	.	.	.
 .	24cccJJ	.	.	.
-8c>\	24aaaLL	4dd#X/	.	.
+8c>\	24aaaLL	4d#X/	.	.
 .	24ddd#X	.	.	.
 .	24cccJJ	.	.	.
 8F\J	24bbnLL	.	.	.
@@ -1544,7 +1547,7 @@
 4r	4r	.	.
 =77	=77	=77	=77
 !LO:TX:a:t=1	!LO:TX:a:t=1	!	!
-1rcc	1rcc	.	.
+2.rcc	2.rcc	.	.
 !LO:CL:ed	!	!	!
 *clefF4	*	*	*
 !LO:TX:t=P:clef visible in next measure:problem	!	!	!
@@ -2698,7 +2701,7 @@
 8ggg	24ccc#XLL	.	.
 .	24bbb-X	.	.
 .	24eee-JJ	.	.
-8ffd#XJ	24cccnLL	.	.
+8fff#XJ	24cccnLL	.	.
 .	24aaa	.	.
 .	24eee-XJJ	.	.
 =162	=162	=162	=162

@@ -16,7 +16,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M2/4	*M2/4	*
-*MM64	*MM64	*
+*MM96	*MM96	*MM96
 =1	=1	=1
 !	!LO:TX:b:t=P:'Rondo' po lewej stronie akolady:problem	!
 !	!	!LO:DY:rj
@@ -194,7 +194,7 @@
 8gL 8e- 8B-	16ffffLL	.
 .	16eeee-	.
 8gJ 8e- 8B-	16ggg	.
-.	16aaaJJ)	.
+.	16aaa-JJ)	.
 =24	=24	=24
 8a-L 8f 8B-	(>16aaanLL	.
 .	16bbb-	.
@@ -343,7 +343,7 @@
 8ccJ 8g	8ee-/	16ee-LL\	.
 .	.	16eee-JJ	]
 8f 8d 8G/	8bn/	16bnLL\	.
-.	.	16bb-JJ	.
+.	.	16bbnJJ	.
 =41	=41	=41	=41
 8e- 8c	8cc/	16ccLL\	.
 .	.	16cccJJ	.
@@ -443,7 +443,7 @@
 8e-/	.	8ee-/	16ee-LL\	.
 .	.	.	16eee-JJ	.
 8dd-XL/	4dd-X\	4ff-X/	16ff-XLL\	.
-.	.	.	16fff	.
+.	.	.	16fff-	.
 8e-J	.	.	16ddd-X	.
 .	.	.	16bb-JJ	.
 =52	=52	=52	=52	=52
@@ -462,7 +462,7 @@
 8e-J	.	8ee-/	16ee-LL\	.
 .	.	.	16eee-JJ	.
 8dd-XL/	4dd-X\	4ff-X/	16ff-XLL\	.
-.	.	.	16fff	.
+.	.	.	16fff-	.
 8e-J	.	.	16ddd-X	.
 .	.	.	16bb-JJ	.
 =54	=54	=54	=54	=54
@@ -583,6 +583,7 @@
 .	16aa#JJ	.
 *clefF4	*	*
 =65||	=65||	=65||
+*MM66	*MM66	*MM66
 !	!LO:TX:a:Bi:t= piulento Madz; Met; [eighth] = 132.	!
 !LO:TX:Bi:a:t=con molto espres;	!	!
 8E 8EE/	4bb	.
@@ -893,6 +894,7 @@
 .	16d#JJ)	.	.
 .	.	32f##XJJk	.
 =100	=100	=100	=100
+*MM96	*MM96	*MM96	*MM96
 *	*	*^	*
 !	!	!	!LO:TX:Bi:a:t=atempo.con.fuoco.	!
 !LO:N:vis=4	!	!	!	!
@@ -1151,7 +1153,7 @@
 32e#X>LLL\	8rdd	.
 32g#>	.	.
 32b>	.	.
-32dd#>JJJ	.	.
+32ddn>JJJ	.	.
 8r	32eeLLL/	.
 .	32gg#	.
 .	32bb	.
@@ -1242,7 +1244,7 @@
 .	32aa#X	.	.
 16G#JJ	32gg#	.	.
 .	32ee#XJJJ	.	.
-16f#LL\	32bbLLL	8cc#J	.
+16f##LL\	32bbLLL	8cc#J	.
 .	32aa#	.	.
 16G#JJ	32ff##X	.	.
 .	32ddJJJ	.	.
@@ -1400,6 +1402,7 @@
 16D#JJ 16DD#	16d#<JJ 16c#< 16F##X<	[[
 !!LO:LB:g=original
 ==130!!	==130!!	==130!!
+*MM96	*MM96	*MM96
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 !	!LO:TX:a:Bi:t= atempo primo Mdz. Metr. [eighth] = 108	!
 (>24AA-LL	8A-	.
@@ -1814,7 +1817,7 @@
 !	!LO:TX:a:t=P:obiegnik pod belką:problem	!
 8GnL 8GG\	8gnS<L	.
 8fJ 8d 8G\	16anL	.
-.	16b-JJ	.
+.	16bnJJ	.
 8e- 8c 8G	8ccL/	.
 8r	8ee-J	.
 =159	=159	=159
@@ -1947,7 +1950,7 @@
 8g 8e- 8B-\	16eee-LL	.
 .	16fff	.
 8r	16ggg	.
-.	16aaaJJ	.
+.	16aaa-JJ	.
 =176	=176	=176
 8B-L 8BB-\	16aaanLL	.
 .	16bbb-	.
@@ -2967,6 +2970,7 @@ N(<16A-\	16A-<LL/	f
 !LO:CL:ed	!	!
 *clefF4	*	*
 ==275!!	==275!!	==275!!
+*MM66	*MM66	*MM66
 !	!LO:TX:Bi:a:t=Piu lento [eighth] 132	!
 !	!LO:TX:Bi:t=atempo.	!
 8D- 8DD-/	4aa-	.
@@ -3243,35 +3247,36 @@ N(<16A-\	16A-<LL/	f
 .	16ccJJ	.
 24E-JJ)	.	.
 =307||	=307||	=307||
+*MM96	*MM96	*MM96
 !	!LO:TX:a:Bi:t=Malz de Wdz. [eighth]=108.	!
 (>24GGnLL\	16bn\	.
 !	!LO:TX:i:t=atempo	!
 24Dn	.	.
 .	32r	.
-24G-	.	.
-.	32gg-KLL\ 32g-	.
-24Bn	16.gg- 16.g-	.
-24G-	.	.
+24Gn	.	.
+.	32ggnKLL\ 32gn	.
+24Bn	16.ggn 16.gn	.
+24Gn	.	.
 24DJJ)	.	.
-.	32gg-JJk 32g-	.
+.	32ggnJJk 32gn	.
 *	*ped	*
-(>24GGLL\	8gg- 8g-\	.
+(>24GGLL\	8ggn 8gn\	.
 24E-	.	.
-24G-	.	.
+24Gn	.	.
 24c	8ee- 8cc\	.
-24G-	.	.
+24Gn	.	.
 24E-JJ)	.	.
 =308	=308	=308
 (>24GGnLL\	16ddn 16bn\	.
 24D-	.	.
 .	32r	.
-24G-	.	.
-.	32ggnKLL\ 32g-	.
-24B-	16.gg 16.g-	.
-24G-	.	.
+24Gn	.	.
+.	32ggnKLL\ 32gn	.
+24B-	16.gg 16.gn	.
+24Gn	.	.
 24D-JJ)	.	.
-.	32ggJJk 32g-	.
-(>24GGLL\	8ggL 8g-\	.
+.	32ggJJk 32gn	.
+(>24GGLL\	8ggL 8gn\	.
 24E-	.	.
 24G-X	.	.
 24c	8aanJ 8ee- 8cc	.
@@ -3282,29 +3287,29 @@ N(<16A-\	16A-<LL/	f
 24GGnL/	16bb- 16ddn 16bn	.
 24Dn	.	.
 .	32rdd	.
-24G-J	.	.
-.	32ggnKLL 32g-	.
-24BnLL\	16.gg 16.g-	.
-24G-	.	.
+24GnJ	.	.
+.	32ggnKLL 32gn	.
+24BnLL\	16.gg 16.gn	.
+24Gn	.	.
 24DJJ	.	.
-.	32ggJJk 32g-	.
-24GGLL/	8gg 8g-\	.
+.	32ggJJk 32gn	.
+24GGLL/	8gg 8gn\	.
 24E-	.	.
-24G-	.	.
+24Gn	.	.
 24c	8ee- 8cc\	.
-24G-	.	.
+24Gn	.	.
 24E-JJ	.	.
 =310	=310	=310
 24GGnLL/	16ddn 16bn\	.
 24Dn	.	.
 .	32r	.
-24G-	.	.
-.	32ggnKLL\ 32g-	.
-24Bn	16.gg 16.g-	.
-24G-	.	.
+24Gn	.	.
+.	32ggnKLL\ 32gn	.
+24Bn	16.gg 16.gn	.
+24Gn	.	.
 24DJJ	.	.
-.	32ggJJk 32g-	.
-24GGLL/	8ggL 8g-\	.
+.	32ggJJk 32gn	.
+24GGLL/	8ggL 8gn\	.
 24E-	.	.
 24G-X	.	.
 24c	8aanJ 8ee- 8cc	.
@@ -3315,78 +3320,78 @@ N(<16A-\	16A-<LL/	f
 24Dn	.	.
 .	32r	.
 24Gn	.	.
-.	32ggnK 32g-	.
-24Bn	16.gg 16.g-	.
+.	32ggnK 32gn	.
+24Bn	16.gg 16.gn	.
 24G	.	.
 24DJJ	.	.
-.	32ggJJk 32g-	.
-24GGLL\	8ggL 8g-	.
+.	32ggJJk 32gn	.
+24GGLL\	8ggL 8gn	.
 24E-	.	.
 24G	.	.
-24c	[>8ggg-J [>8gg	.
+24c	[>8gggnJ [>8gg	.
 24G	.	.
 24E-JJ	.	.
 =312	=312	=312
-24GGnLL\	16ggg-] 16ggnX]	.
+24GGnLL\	16gggn] 16ggnX]	.
 24Dn	.	.
 .	32r	.
-24G-	.	.
-.	32ggKLL\ 32g-	.
-24Bn	16.gg 16.g-	.
-24G-	.	.
+24Gn	.	.
+.	32ggKLL\ 32gn	.
+24Bn	16.gg 16.gn	.
+24Gn	.	.
 24DJJ	.	.
-.	32ggJJk 32g-	.
-24GGLL\	8ggL 8g-\	.
+.	32ggJJk 32gn	.
+24GGLL\	8ggL 8gn\	.
 24E-	.	.
-24G-	.	.
-24c	[>8ggg-J [>8gg	.
-24G-	.	.
+24Gn	.	.
+24c	[>8gggnJ [>8gg	.
+24Gn	.	.
 24E-JJ	.	.
 =313	=313	=313
-24GGnLL\	8ggg-L] 8ggnX]\	.
+24GGnLL\	8gggnL] 8ggnX]\	.
 24Dn	.	.
-24G-	.	.
+24Gn	.	.
 !	!	!LO:DY:rj
-24Bn	8ggJ 8g-	p
-24G-	.	.
+24Bn	8ggJ 8gn	p
+24Gn	.	.
 24DJJ	.	.
-24GGLL\	8ggg-L\ 8gg	.
+24GGLL\	8gggnL\ 8gg	.
 24D	.	.
-24G-	.	.
-24B	8ggJ 8g-	.
-24G-	.	.
+24Gn	.	.
+24B	8ggJ 8gn	.
+24Gn	.	.
 24DJJ	.	.
 !!LO:LB:g=original
 =314	=314	=314
-24GGnLL\	8ggg-L 8ggn\	.
+24GGnLL\	8gggnL 8ggn\	.
 24Dn	.	.
-24G-	.	.
-24Bn	8ggJ 8g-	.
-24G-	.	.
+24Gn	.	.
+24Bn	8ggJ 8gn	.
+24Gn	.	.
 24DJJ	.	.
-24GGLL\	8ggg-L 8ggn\	.
+24GGLL\	8gggnL 8ggn\	.
 24D	.	.
-24G-	.	.
-24B	8ggJ 8g-	.
-24G-	.	.
+24Gn	.	.
+24B	8ggJ 8gn	.
+24Gn	.	.
 24DJJ	.	.
 =315	=315	=315
 *	*ped	*
-8GGn/	8ggg-L 8ggn\	.
+8GGn/	8gggnL 8ggn\	.
 8r	8ra	.
 4r	8ra	.
-.	8gg^>J 8g-\	pp
+.	8gg^>J 8gn\	pp
 =316	=316	=316
 *clefG2	*	*
-8r	8ggg- 8gg	.
-8gg- 8g-	8r	.
-8r	8ggg- 8gg	.
-8gg- 8g-	8r	.
+8r	8gggn 8ggn	.
+8ggn 8gn	8r	.
+8r	8gggn 8ggn	.
+8ggn 8gn	8r	.
 =317	=317	=317
-4r	8ggg- 8ggn	.
+4r	8gggn 8ggn	.
 .	8r	.
 8r	8r;>	.
-8r;>	8g-/	.
+8r;>	8gn/	.
 *clefF4	*	*
 ==318!!	==318!!	==318!!
 *k[b-e-a-]	*k[b-e-a-]	*
@@ -3529,7 +3534,7 @@ N(<16A-\	16A-<LL/	f
 8g 8e- 8B-	16eee-LL	.
 .	16fff	.
 8r	16ggg	.
-.	16aaaJJ	.
+.	16aaa-JJ	.
 =336	=336	=336
 8B-L 8BB-\	16aaanLL	.
 .	16bbb-	.
@@ -3551,7 +3556,7 @@ N(<16A-\	16A-<LL/	f
 =338	=338	=338
 .	8qfff#X/	.
 8GL 8GG	8gggL\	.
-8fJ 8B- 8G	8ggJ	.
+8fJ 8Bn 8G	8ggJ	.
 *	*X8va	*
 !	!LO:TX:a:i:t=loco.	!
 8e- 8c 8G	8cccL	.
@@ -3600,7 +3605,7 @@ N(<16A-\	16A-<LL/	f
 8A-XJ	16g-X/LL	8e-X\	.
 .	16cJJ	.	.
 =345	=345	=345	=345
-8GL\	16g- 16e-LL/	8e-\	.
+8GL\	16gn 16e-LL/	8e-\	.
 .	16cJJ	.	.
 8F 8GGJ	16gLL 16d/	8d\	.
 .	16BnJJ	.	.

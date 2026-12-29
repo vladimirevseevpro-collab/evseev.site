@@ -15,6 +15,7 @@
 *k[f#c#g#]	*k[f#c#g#]	*
 *f#:	*f#:	*
 *M4/4	*M4/4	*
+*MM76	*MM76	*MM76
 *met(c)	*met(c)	*
 =1-	=1-	=1-
 *	*^	*
@@ -952,7 +953,7 @@
 (>12D#XL	8dd#L	.
 12F##X	.	.
 .	8cc#J	.
-12dJ	.	.
+12d#J	.	.
 !	!LO:TX:a:t=P:note-head-side tuplet number:problem	!
 4c#)	12cc#L	.
 *Xped	*	*
@@ -989,6 +990,7 @@
 =57||	=57||	=57||
 *k[fncngnb-e-a-d-g-]	*k[fncngnb-e-a-d-g-]	*
 *M3/4	*M3/4	*
+*MM58	*MM58	*MM58
 *	*	*
 !	!LO:TX:B:a:t=Molto piu lento.	!
 4D-\ 4AA- 4DD-	(>4f 4d- 4A-< 4F<	f<
@@ -1211,7 +1213,7 @@
 (8.DD-L\	(>8.g-<L/ 8.B--<	>
 16AA-Jk	16f<Jk 16A-<	]
 *	*	*below
-4D-)\ 4DD-]	4d-< [4F<)/	.
+4D-)\ 4DD-	4d-< [4F<)/	.
 4C\ 4CC	(>4f/ 4e-/ 4An</ 4F<]/	.
 =81	=81	=81
 4BB- 4BBB-	4dd- 4f 4d-	.
@@ -1265,7 +1267,7 @@
 4en>\	4C\]	4cc 4gnX])	.
 8.BnL	2C	(>8.ffL/ 8.a- 8.f	.
 16cJk	.	16eenJk [>16gn	[
-4ryy	.	4cc/ 4g/ 4e/]	<
+4ryy	.	4cc/ 4g/] 4e/	<
 *v	*v	*	*
 *ped	*	*
 =88	=88	=88
@@ -1410,6 +1412,7 @@
 =101||	=101||	=101||
 *k[f#c#g#]	*k[f#c#g#]	*
 *M4/4	*M4/4	*
+*MM76	*MM76	*MM76
 *met(c)	*met(c)	*
 *ped	*	*
 8qAAA#X/	(>8qF#</	.
@@ -1882,7 +1885,7 @@
 .	.	.	12BJ	.
 *ped	*	*	*	*
 !	!	!LO:TX:a:t=sempre.	!	!
-2ryy	(12CC#L\	2c#	8c#<L/	.
+2ryy	(12CC#L\	[2c#	8c#<L/	.
 .	12C#	.	.	.
 .	.	.	8B<	.
 .	12c#J	.	.	.
@@ -1895,7 +1898,7 @@
 =131	=131	=131
 *ped	*	*
 !	!	!LO:DY:a
-(<12FF#L\	4c#) 4F#<	p
+(<12FF#L\	4c#)] 4F#<	p
 12C#	.	.
 12A#XJ	.	.
 *Xped	*	*

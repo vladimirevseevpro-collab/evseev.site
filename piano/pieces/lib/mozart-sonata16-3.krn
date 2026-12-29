@@ -568,7 +568,7 @@
 2.ryy	8r	8gg'L	.
 .	8e-'>L	8gg'	.
 .	8d'>	8ff#'	.
-.	8Bn'>J	8ff#'J	.
+.	8Bn'>J	8ffn'J	.
 .	8c'>L	8een'L	.
 .	8An'>	8ee-'	.
 [4B-	(>8B-	8dd'	.
@@ -595,10 +595,10 @@
 8E	8cc	.
 8EJ	8b-J	.
 =50	=50	=50
-8cL	8anL	.
-8c	8a-	.
-8c	8ddn	.
-8cJ	8ee-XJ	.
+8c-L	8anL	.
+8c-	8a-	.
+8c-	8ddn	.
+8c-J	8ee-XJ	.
 8DnL	8ffL	.
 8D	8cc-	.
 8D	8b-	.
@@ -995,7 +995,7 @@
 8F	4r	.
 8FJ	.	.
 4F	8r	.
-.	(8fL	.
+.	(8d 8fL	.
 4r	8en 8g	.
 .	8e-) 8aJ	.
 =89	=89	=89

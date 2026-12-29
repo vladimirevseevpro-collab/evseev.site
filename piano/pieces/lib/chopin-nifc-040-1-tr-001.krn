@@ -119,7 +119,7 @@
 8BBJ	8B<J)	.
 8E 8EE	8gg#' 8ee 8g#	]
 =10	=10	=10
-8BB 8BBB	8bb' 8dd#X 8b 8a	.
+8BB 8BBB	8bb' 8ff# 8dd#X 8b 8a	.
 *Xtuplet	*tuplet	*
 !	!LO:TUP:a	!
 24BLL 24BB	(>24ff#'LL 24dd# 24b 24a	.
@@ -196,7 +196,7 @@
 8AL\ 8AA	8ff#L) 8cc# 8f#	.
 8G# 8GG#	8gg# 8ee 8cc# 8g#	.
 8F# 8FF#	8aa 8ee 8cc# 8a	.
-8BBJ 8BBB	8bbJ 8dd 8b 8a	[
+8BBJ 8BBB	8bbJ 8dd# 8b 8a	[
 =16	=16	=16
 *	*^	*
 8EL 8EE	4ryy	8eeL\ 8g# 8e	.
@@ -345,7 +345,7 @@
 16GJJ 16GG	.	.
 .	[<24bJJ [24g [24d	.
 8GL 8GG	8bL] 8g] 8d] 8B	.
-8F# 8FF#	8cc# 8a#X 8c#	.
+8F# 8FF#	8cc# 8a#X 8f# 8c#	.
 8BB 8BBB	8dd 8b 8f# 8d	.
 8AAJ 8AAA	8eeJ 8cc# 8an# 8e	.
 .	.	[
@@ -354,8 +354,8 @@
 16dLL 16D	24ff#LL 24dd 24a	.
 .	24f#	.
 16dJJ 16D	.	.
-.	[24ff#JJ [24dd [>24a	.
-8dL 8D	8ff#L] 8dd] 8a] 8f#	<
+.	(>24ff#JJ [24dd [>24a	.
+8dL 8D	8ggL) 8dd] 8a] 8f#	<
 8c# 8C#	8gg#X 8ee#X 8cc# 8g#y	.
 8F# 8FF#	8aa 8ff# 8cc# 8a	.
 8EnJ 8EEn	8bbJ 8gg# 8een 8b	[
@@ -426,10 +426,10 @@
 16fJJ 16e- 16c 16F	.	16aaJJ 16ee- 16a	.
 8fL 8e- 8c 8F	.	8aaL 8ee- 8a	.
 16fL 16e- 16c 16F	.	16ggL 16ee- 16a	.
-16fJJ 16e- 16c 16F	.	16aaJJ 16ff# 16ee- 16a	.
+16fJJ 16e- 16c 16F	.	16aaJJ 16ffn 16ee- 16a	.
 !LO:TX:t=P:problem:mixed beam	!	!	!
-8fL\ 8d 8B-X	4bb-X)	8ff# 8ddL 8b-y	.
-8BB-yJ/ 8BBB-y	.	8ff# 8ddJ 8b-	.
+8fL\ 8d 8B-X	4bb-X)	8ffn 8ddL 8b-y	.
+8BB-yJ/ 8BBB-y	.	8ffn 8ddJ 8b-	.
 =38	=38	=38	=38
 !LO:TX:t=P:problem:mixed beam	!	!	!
 8GGL /8GGG	2ryy	8bbnL 8ffni 8bn	.
@@ -458,7 +458,7 @@
 *	*8va	*
 8aL 8g 8e 8c# 8A	16aaaLL 16eee 16aa	.
 .	16aaa#X 16aa#X	.
-8aJ 8g 8e 8A	16bbb 16bb	.
+8aJ 8g 8e 8c# 8A	16bbb 16bb	.
 .	16cccc#JJ 16ccc#	.
 (<4a 4g 4c# 4A	4eeee 4aaa# 4eee	.
 8a 8f# 8d)	8dddd 8ddd)	.
@@ -594,7 +594,7 @@
 8BB-yJ/ 8BBB-y	.	8ffJ 8dd 8b-	.
 =54	=54	=54	=54
 !LO:TX:t=P:problem:mixed beam	!	!	!
-8GGL/ 8GGG	2ryy	8bbn'L 8bn)	.
+8GGL/ 8GGG	2ryy	8bbn'L 8ffni 8bn)	.
 16gL\ 16fni 16d 16G	.	(>16bbL 16ffni 16b	.
 16gJJ 16f 16d 16G	.	16bbJJ 16ff 16b	.
 8gL 8f 8d 8G	.	8bbL 8ff 8b	.

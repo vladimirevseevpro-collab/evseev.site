@@ -7297,11 +7297,7 @@
         <staff>1</staff>
         </note>
       <note default-x="76.16" default-y="-35.00">
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
+        <pitch><step>G</step><octave>4</octave></pitch>
         <duration>12</duration>
         <voice>1</voice>
         <type>quarter</type>

@@ -137,7 +137,7 @@
 .	16gg#X	8.reyy	3	.
 8r	16aa	.	4	.
 .	16aa#XJJ	.	3	.
-8g#'> 8e'> 8B'>	16bbLL	16ggny 16ee	4	.
+8g'> 8e'> 8B'>	16bbLL	16ggny 16ee	4	.
 .	16ccc	8.ryy	5	.
 8r	16bb	.	4	.
 .	16aa#JJ	.	3	.
@@ -314,7 +314,7 @@
 .	16bb-XJJ	.	3	.
 *	*X8va	*	*	*
 !	!LO:TX:a:B:i:t= loco.	!	!	!
-8e'> 8A'> 8E'>	16aaLL	16ee-y 16ccn	5	.
+8e'> 8A'> 8E'>	16aaLL	16ee 16ccn	5	.
 .	16gg#X	8.rcyy	4	.
 8r	16ggn	.	5	.
 .	16ff#XJJ	.	4	.
@@ -330,11 +330,11 @@
 .	16ddJJ	.	4	]]
 4c 4A 4E)	16bnLL	16a 16en	3	.
 .	16ccn	8.rcyy	4	>
-.	16ee-	.	5	.
+.	16een	.	5	.
 .	16ccJJ	.	4	.
 (4E^>	16a#XLL	16g#X 16d	3	.
 .	16b	8.reyy	4	.
-.	16ee-	.	5	.
+.	16een	.	5	.
 .	16bJJ	.	4	.
 =18	=18	=18	=18	=18
 4A 4AA)	16anLL	16e 16c	5	<
@@ -376,7 +376,7 @@
 8r	16ffn	.	5	.
 .	16ddnyJJ	.	4	.
 =20	=20	=20	=20	=20
-8CC'<	16dd-XLL	16b-X	3	.
+8CC'<	16dd-XLL	16b-X 16e	3	.
 .	16cc	8.reyy	4	.
 8r	16bn	.	3	.
 .	16ccJJ	.	4	.
@@ -503,7 +503,7 @@
 .	16ggnLL	16ee- 16cc	5	.
 .	16ff#X	8.ryy	4	.
 .	16ffn	.	5	.
-.	16ee-JJ	.	4	.
+.	16eeJJ	.	4	.
 4d 4D	16ee-XLL	16cc 16f#X	3	.
 .	16dd	8.reyy	4	.
 .	16cc#X	.	3	.
@@ -697,7 +697,7 @@
 .	16cccnJJ	.	.	.
 !!LO:PB:g=original
 =37	=37	=37	=37	=37
-8AA'<	16ccc#XLL	16aa 16ee	.	.
+8AA'< 8AAA	16ccc#XLL	16aa 16ee	.	.
 .	16ddd	8.rgyy	.	.
 8r	16ddd#X	.	.	.
 .	16eeeJJ	.	.	.
@@ -791,7 +791,7 @@
 .	16ccc#XJJ	.	3	.
 *	*8va	*	*	*
 8d'> 8B-X'> 8F'> 8D'>	16dddnLL	16bb-X 16ff	4	.
-.	16dfd#X	8.reyy	3	.
+.	16ddd#X	8.reyy	3	.
 8r	16eee	.	4	.
 .	16fffJJ	.	5	.
 8E'< 8EE'<	16eeeLL	16dddn 16gg#X	4	.
@@ -805,7 +805,7 @@
 !!LO:LB:g=original
 =43	=43	=43	=43	=43
 !	!LO:TX:t=P:źle wyświetlają się wysokości:problem	!	!	!
-8F'< 8FF'<	16aaaLL	16ccc	4	f
+8F'< 8FF'<	16aaaLL	16fff 16ccc	4	f
 .	16ggg#X	8.reyy	3	.
 8r	16gggn	.	5	.
 .	16fff#XJJ	.	4	.

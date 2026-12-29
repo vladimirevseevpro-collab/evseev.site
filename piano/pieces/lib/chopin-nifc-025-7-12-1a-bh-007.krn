@@ -273,7 +273,7 @@
 (>16G#LL]\	.	.	8e 8B	.	.
 16AA#X	.	.	.	.	.
 !	!	!LO:TX:a:t=P:pusta wartość 8 bez pauzy w źródle:problem	!	!	!
-16C#	.	.	8ryy	.	.
+16C#	.	.	8e 8B	.	.
 16BBJJ	.	.	.	.	.
 !	!	!LO:TX:a:t=P:note position:problem	!	!	!
 8.F#L	.	4b	8a 8d# 8B	.	.
@@ -416,7 +416,7 @@
 48FF#	.	.	.	.
 48FFnJJJ	.	.	.	.
 48EELLL	.	.	8dd#J 8a	.
-48DD-X	.	.	.	.
+48EE-X	.	.	.	.
 48DDn	.	.	.	.
 48DD-X	.	.	.	.
 48CCn	.	.	.	.
@@ -560,16 +560,16 @@
 16BLL	.	4.dd#/	8b\L]	.
 *ped	*	*	*	*
 16Gn	.	.	.	.
-16E	.	.	8bn 8g# 8e	.
+16E	.	.	8bn 8gn 8e	.
 *Xped	*	*	*	*
 16F#JJ	.	.	.	.
-16GLL	.	.	8b 8g# 8e	.
+16GLL	.	.	8b 8g 8e	.
 *ped	*	*	*	*
 16BB	.	.	.	.
-16BBBJJ	.	8cc#L	8g# 8e	.
+16BBBJJ	.	8cc#L	8gn 8e	.
 16r)	.	.	.	.
-(>8.d#L	.	8b	8g# 8e	.
-.	.	(>8cc#Jk	8b 8g# 8eJ	.
+(>8.d#L	.	8b	8g 8e	.
+.	.	(>8cc#Jk	8b 8g 8eJ	.
 *Xped	*	*	*	*
 16c#Jk	.	.	.	.
 =33	=33	=33	=33	=33

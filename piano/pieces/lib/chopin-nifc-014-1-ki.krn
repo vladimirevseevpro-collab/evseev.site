@@ -315,6 +315,7 @@
 *	*	*	*v	*v	*	*
 !!LO:LB:g=original
 ==40||	==40||	==40||	==40||	==40||	==40||
+*MM207	*MM207	*MM207	*MM207	*MM207	*MM207
 *	*clefG2	*	*	*	*
 *	*	*	*8va	*	*
 !	!	!	!LO:TX:a:B:t=ALLEGRO MOLTO. [dotted half note]=69.	!	!
@@ -570,6 +571,7 @@
 *	*clefF4	*	*	*	*
 *	*^	*	*	*	*
 *M2/4	*M2/4	*	*	*M2/4	*	*
+*MM104	*MM104	*MM104	*MM104	*MM104	*MM104	*MM104
 *	*cue	*cue	*	*cue	*	*
 !!LO:TX:B:a:t=RONDO.
 !	!	!	!	!LO:TX:t=P:RONDO przed systemem w równej odległości między pięcioliniami:problem	!	!
@@ -1076,7 +1078,7 @@
 2r	8f 8c 8F	.	8aa) 8a	.	.
 .	8r	.	8r	.	.
 .	.	.	8qddd	.	.
-.	4En 4DDn	.	4ccc^< 4gg^< 4cc^<	.	ff
+.	4En 4EEn	.	4ccc^< 4gg^< 4cc^<	.	ff
 =118	=118	=118	=118	=118	=118
 2r	4F 4FF	.	4ccc^< 4aa^< 4cc^<	.	.
 .	8EL 8EE	.	8ccc'>L< 8gg'> 8cc'>	.	.
@@ -1316,7 +1318,7 @@
 .	.	.	16fffJJ	.	.
 .	8.AA-XL 8.AAA-X	.	16aaa-XLL	.	.
 .	.	.	16cccc	.	.
-.	.	.	16ffd	.	.
+.	.	.	16fff	.	.
 .	16BB-Jk 16BBB-	.	16cccJJ	.	[
 *	*	*	*X8va	*	*
 =144	=144	=144	=144	=144	=144
@@ -2426,7 +2428,7 @@
 8fJ 8c 8A	8f'<J	.	8ff'>J	.	.
 =252	=252	=252	=252	=252	=252
 *ped	*	*	*	*	*
-8CL<	8f'<L	.	8gg'>L	.	.
+8CL<	8g'<L	.	8gg'>L	.	.
 8e 8c 8B-	8b-'<	.	8bb-'>	.	.
 8e 8c 8B-	8a'<	.	8aa'>	.	.
 *Xped	*	*	*	*	*
@@ -3330,6 +3332,7 @@
 2r	2c#X 2A;]	.	2aa;]	2a)	.	.
 *	*	*	*v	*v	*	*
 =342	=342	=342	=342	=342	=342
+*MM92	*MM92	*MM92	*MM92	*MM92	*MM92
 !	!	!	!LO:TX:a:i:t=poco piu lento.	!	!
 2r	4A 4D	.	(>4a 4f	.	p
 .	8AL< 8D	.	8gL 8e	.	.
@@ -3357,6 +3360,7 @@
 2r	2G\ 2GG\	.	2e 2c#X	.	.
 *	*Xcue	*	*Xcue	*	*
 =348	=348	=348	=348	=348	=348
+*MM104	*MM104	*MM104	*MM104	*MM104	*MM104
 *	*ped	*	*	*	*
 !	!	!	!LO:TX:a:i:t=Solo.	!	!
 !	!	!	!LO:TX:a:i:t=Tempo 1.	!	!
@@ -3546,7 +3550,7 @@
 =363	=363	=363	=363	=363	=363
 *	*ped	*	*	*	*
 2r	16ggLL	.	16gggLL	.	>
-.	16dd	.	16cccn	.	.
+.	16dd	.	16bbn	.	.
 .	16g	.	16gg	.	.
 .	16gJJ	.	16ggJJ	.	.
 *	*clefF4	*	*	*	*
@@ -5582,6 +5586,7 @@
 .	4r;	.	4r;	.	.
 !!LO:LB:g=original
 =558||	=558||	=558||	=558||	=558||	=558||
+*MM92	*MM92	*MM92	*MM92	*MM92	*MM92
 *	*	*	*^	*	*
 *	*cue	*	*cue	*cue	*	*
 !	!	!	!LO:TX:a:i:t=Poco piu lento.	!	!	!
@@ -5608,6 +5613,7 @@
 2r	2D\)	.	2a 2f#X 2d)	.	.
 *	*Xcue	*	*Xcue	*	*
 =562	=562	=562	=562	=562	=562
+*MM104	*MM104	*MM104	*MM104	*MM104	*MM104
 *	*clefG2	*	*	*	*
 *	*	*	*8va	*	*
 !	!	!	!LO:TX:b:i:t=Tempo 1.	!	!
@@ -6589,7 +6595,7 @@
 *	*clefG2	*	*	*	*
 .	(8a-X'<L 8c-'<	.	16ddd-LL	.	.
 .	.	.	16ff	.	.
-.	8f-y'<J 8A-X'<)	.	16bb-X	.	.
+.	8f'<J 8A-X'<)	.	16bb-X	.	.
 .	.	.	16aa-XJJ	.	.
 =665	=665	=665	=665	=665	=665
 2r	8G-X'<L	.	16gg-XLL	.	.
@@ -6724,6 +6730,7 @@
 .	.	.	16ggJJ 16b-)	.	.
 *	*Xcue	*	*Xcue	*	*
 =678	=678	=678	=678	=678	=678
+*MM94	*MM94	*MM94	*MM94	*MM94	*MM94
 !	!	!	!LO:TX:a:i:t=Solo.	!	!
 !	!	!	!LO:TX:a:i:t=Poco meno mosso.	!	!
 2r	8F: 8C: 8AA: 8FF:	.	8ff: 8cc: 8a: 8f:	.	fz
@@ -7078,7 +7085,7 @@
 .	16bn	.	16gg#X	.	.
 .	16ddnyJJ	.	16fffJJ	.	.
 .	16b-XLL	.	16eeeLL	.	.
-.	16dd-X	.	16ggn#	.	.
+.	16dd-X	.	16ggn	.	.
 .	16g	.	16ddd-X	.	.
 .	16eeJJ)	.	16cccJJ)	.	.
 =712	=712	=712	=712	=712	=712
@@ -7231,7 +7238,7 @@
 .	16bb-JJ	.	16ddddJJ	.	[
 =727	=727	=727	=727	=727	=727
 2r	16aaLL	.	16ccccLL	.	.
-.	16cc	.	16ffd	.	.
+.	16cc	.	16fff	.	.
 .	16ff	.	16ffff	.	.
 .	16bb-JJ	.	16ddddJJ	.	.
 .	16aaLL	.	16ccccLL	.	.

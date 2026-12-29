@@ -16,7 +16,7 @@
 *k[f#]	*k[f#]	*	*
 *e:	*e:	*	*
 *M3/4	*M3/4	*	*
-*MM148	*MM148	*	*
+*MM184	*MM184	*MM184	*MM184
 !LO:TX:a:i:t=scherzando	!	!	!
 !	!LO:TX:a:i:t=leggiero	!	!
 4r	4b/	.	.
@@ -124,8 +124,8 @@
 4a: 4c 4A 4C	(16cccKL 16dd#X	.	.
 .	8.eeJ)	.	.
 *Xped	*	*	*
-4r	(16cccKL 16cc#X	.	.
-.	8.dd#J)	.	.
+4r	(16bbKL 16cc#X	.	.
+.	8.ddJ)	.	.
 =15	=15	=15	=15
 *^	*	*	*
 *ped	*	*	*	*
@@ -170,7 +170,7 @@
 4rdyy	4AA'>\	(16bbKL 16cc#X	.	.
 .	.	8.ddJ)	.	.
 2d	4r	(16aaKL 16b	.	.
-.	.	8.cc#J)	.	.
+.	.	8.ccJ)	.	.
 *Xped	*	*	*	*
 .	4c 4F# 4D	(16ddKL\ 16g#X	.	.
 .	.	8.aJ)	.	.
@@ -182,7 +182,7 @@
 .	.	8.bJ)	.	.
 *Xped	*	*	*	*
 .	4c 4F# 4D	(16ddKL\ 16g#	.	.
-.	.	8.a#J)	.	.
+.	.	8.aJ)	.	.
 !!LO:LB:g=original
 =21	=21	=21	=21	=21
 *ped	*	*	*	*
@@ -223,7 +223,7 @@
 .	.	8bJ)	.	.
 *Xped	*	*	*	*
 .	4c 4F# 4D	(8ddL\ 8g#	.	.
-.	.	8a#J)	.	.
+.	.	8aJ)	.	.
 *v	*v	*	*	*
 =25	=25	=25	=25
 *	*ped	*	*
@@ -257,7 +257,7 @@
 !	!LO:TX:a:B:t=Loco	!	!
 2.rdd	(>8bbL 8ff#	.	.
 .	8ggJ	.	.
-.	8ggL 8cc	.	.
+.	8ggL 8cc#	.	.
 .	8ddJ	.	.
 .	8ddL 8a#X	.	.
 .	.	.	]
@@ -397,6 +397,7 @@
 *^	*	*	*
 *ped	*	*	*	*
 *	*	*Xtuplet	*	*
+*MM168	*MM168	*MM168	*MM168	*MM168
 !	!	!LO:TX:a:B:t=Piu lento	!	!
 !LO:TX:a:i:t=ben tenuto	!	!LO:N:vis=3	!	!
 (>2B	2.E	(>12B<L	.	.
@@ -489,7 +490,7 @@
 .	.	.	12gg#J	.	.
 *Xped	*	*	*	*	*
 4c#/	.	4f##	12f##XL	.	.
-.	.	.	12gg# 12a#X	.	.
+.	.	.	12ff## 12a#X	.	.
 .	.	.	12dd#J	.	.
 *	*	*v	*v	*	*
 =52	=52	=52	=52	=52
@@ -570,7 +571,7 @@
 .	.	12a#XJ	.	.
 4C#/	4ryy	12eeL	.	.
 .	.	12eee 12gg#	.	.
-.	.	12aaJ	.	.
+.	.	12aa#J	.	.
 *v	*v	*	*	*
 =58	=58	=58	=58
 *	*^	*	*
@@ -599,15 +600,15 @@
 !LO:TX:b:t=P:4DDD# con 8va with "8" below:problem 	!	!	!	!
 !LO:TX:b::t=8	!	!	!	!
 !	!LO:N:vis=24	!	!	!
-4DDD#/ 4DDDD#	12A#XL	12A#L	.	.
-.	12a/ 12c#/	12c#\J	.	.
+4DD#/ 4DDD#	12A#XL	12A#L	.	.
+.	12a#/ 12c#/	12c#\J	.	.
 .	12f##XJ	12ryy	.	.
 *X8ba	*	*	*	*
 !!LO:LB:g=original
 =60	=60	=60	=60	=60
 !	!	!LO:N:vis=24	!	!
 2.GG# 2.GGG#)	12A#XL	12A#L	.	.
-.	12a/ 12c#/	12c#\J	.	.
+.	12a#/ 12c#/	12c#\J	.	.
 .	12d#J	12ryy	.	.
 !	!	!LO:N:vis=24	!	!
 .	12A#L	12A#L	.	.
@@ -666,7 +667,7 @@
 .	12gg#J)	.	.
 !!LO:PB:g=original
 =65	=65	=65	=65
-(>2.A 2.AA	(>12bL/	.	.
+(>2.A 2.AA	(>12eL/	.	.
 .	12dd#\ 12f#\	.	.
 .	12cc#J	.	.
 *	*ped	*	*
@@ -792,7 +793,7 @@
 .	12eeeJ)	.	.
 *	*X8va	*	*
 !	!LO:TX:a:B:t=Loco	!	!
-(>4e\ 4c#\ 4G#\	(>12ggnL	.	.
+(>4e\ 4c#\ 4Gn\	(>12ggnL	.	.
 .	12aa#y 12cc#	.	.
 .	12eeJ	.	.
 4d# 4cn 4F#)	12f#L	.	.
@@ -842,11 +843,11 @@
 .	.	.	12ff# 12b	.	.
 .	.	.	12cc#J	.	.
 4E	.	4gn/	12gnL\	.	.
-.	.	.	12gg# 12b	.	.
+.	.	.	12ggn 12b	.	.
 .	.	.	12cc#J	.	[
 =78	=78	=78	=78	=78	=78
-4E	2.BB_	4g#/	12g#L\	.	.
-.	.	.	12gg# 12b	.	.
+4E	2.BB_	4g/	12gL\	.	.
+.	.	.	12gg 12b	.	.
 .	.	.	12cc#J	.	.
 4.B	.	4f#/	12f#L\	.	.
 .	.	.	12ff# 12b	.	.
@@ -917,7 +918,7 @@
 *	*	*v	*v	*	*
 =83	=83	=83	=83	=83
 *ped	*	*	*	*
-(>4EE\	2.C#/	(>16G#<^LL	.	.
+(>4CC#\	2.C#/	(>16G#<^LL	.	.
 .	.	16g# 16c#	.	.
 .	.	16e	.	.
 .	.	16g#JJ	.	.
@@ -1080,10 +1081,10 @@
 .	.	16dd#	.	.	.
 .	.	16a	.	.	.
 *Xped	*	*	*	*	*
-.	.	16aJJ 16B	.	.	.
+.	.	16aJJ 16B#	.	.	.
 4r	4ryy	16d#LL/	16rFyy	.	.
 .	.	16G#	8G#^<\	.	.
-.	.	16g#X 16B	.	.	.
+.	.	16g#X 16B#	.	.	.
 .	.	16d#JJ)	16rFyy	.	.
 *	*	*v	*v	*	*
 !!LO:LB:g=original
@@ -1166,6 +1167,7 @@
 *kcancel	*kcancel	*	*
 ==98|!	==98|!	==98|!	==98|!
 *k[f#]	*k[f#]	*	*
+*MM184	*MM184	*MM184	*MM184
 !	!LO:TX:a:B:t=Tempo I°.	!	!
 4G:\ 4BB\ 4EE\	(16bKL 16g 16d#X	.	p
 .	8.eJ)	.	.
@@ -1278,7 +1280,7 @@
 *Xped	*	*	*
 8f\)	8bJ)	.	<
 *ped	*	*	*
-(>8F#\	(8bbL 8ff 8cc#X	.	.
+(>8Fn\	(8bbL 8ff 8cc#X	.	.
 *Xped	*	*	*
 8g#X\)	8ddJ)	.	.
 *clefG2	*	*	*
@@ -1293,7 +1295,7 @@
 .	8ffnJ)	.	.
 .	.	.	.
 *Xped	*	*	*
-4a 4e 4A	(8cccL 8aa 8dd#X	.	.
+4a 4e 4A 4c	(8cccL 8aa 8dd#X	.	.
 .	8eeJ)	.	.
 4gn 4e 4B	(8bbL 8gg 8dd#	.	.
 .	8eeJ)	.	.
@@ -1403,7 +1405,7 @@
 4e 4G 4E	8ee^ 8b^ 8f#^	.	.
 .	8g	.	.
 .	.	.	.
-4e 4G 4D	8gg^ 8ee^ 8a#X^	.	.
+4e 4G 4D#	8gg^ 8ee^ 8a#X^	.	.
 .	8bJ	.	.
 =123	=123	=123	=123
 4e 4G 4Dn	8bb^L 8gg^ 8dd#X^	.	<

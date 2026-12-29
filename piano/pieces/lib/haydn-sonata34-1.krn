@@ -16,7 +16,7 @@
 *k[f#c#]	*k[f#c#]	*k[f#c#]
 *D:	*D:	*D:
 *M2/4	*M2/4	*M2/4
-*MM120	*MM120	*MM120
+*MM93	*MM93	*MM93
 !	!	!LO:DY:rj
 8r	(32ALLL	f
 .	32d	.
@@ -195,7 +195,7 @@
 .	16e	<
 .	16f#	.
 .	16gJJ	.
-8r	16aLL	.
+8r	16a#LL	.
 .	16b	.
 8GG 8G	16g	[
 .	16eJJ	.
@@ -351,7 +351,7 @@
 .	16f#JJ	.
 =40	=40	=40
 4G# 4B	16eLL	.
-.	16d	.
+.	16d#	.
 .	16e	.
 .	16f#JJ	.
 4r	16eLL	.
@@ -458,7 +458,7 @@
 =52	=52	=52
 2r;	8ff#	.
 .	8r;	.
-*MM60	*MM60	*MM60
+*MM47	*MM47	*MM47
 !	!LO:TX:a:i:t=adagio	!
 .	(16ddLL	pp
 .	16cc#	.
@@ -466,7 +466,7 @@
 .	16ddJJ	.
 =53	=53	=53
 4.r;	4.ff#;)	.
-*MM120	*MM120	*MM120
+*MM93	*MM93	*MM93
 .	(>e#8q	.
 !	!LO:TX:a:i:t=allegro	!
 8r	8ee#)	f
@@ -1506,7 +1506,7 @@
 2r;	8bb'	.
 .	8r;	.
 *	*clefF4	*clefF4
-*MM60	*MM60	*MM60
+*MM47	*MM47	*MM47
 !	!LO:TX:a:i:t=adagio	!
 .	(16GLL	pp
 .	16F#	.
@@ -1517,7 +1517,7 @@
 .	8r	.
 8r;	8r;	.
 *	*clefG2	*clefG2
-*MM120	*MM120	*MM120
+*MM93	*MM93	*MM93
 !	!LO:TX:a:i:t=allegro	!
 .	(>d#8q	.
 8r	8dd#)	f

@@ -25,7 +25,7 @@
 *cue	*	*cue	*	*
 8C#L 8CC#	.	8c#'L	.	ff
 8D# 8DD#	.	8d#'	.	.
-8GG#J 8BBB	.	8G#<'J	.	.
+8GG#J 8GGG#	.	8G#<'J	.	.
 8r	.	8r	.	.
 =2	=2	=2	=2	=2
 .	.	.	.	.
@@ -41,7 +41,7 @@
 =5	=5	=5	=5	=5
 8C#L 8CC#	.	8c#'L	.	ff
 8D# 8DD#	.	8d#'	.	.
-8GG#J 8AAA	.	8G#<'J	.	.
+8GG#J 8GGG#	.	8G#<'J	.	.
 8r	.	8r	.	.
 =6	=6	=6	=6	=6
 .	.	.	.	.
@@ -170,7 +170,7 @@
 *Xped	*	*	*	*
 .	.	.	.	[
 *	*	*8va	*	*
-.	.	16ffff#JJ)	.	.
+.	.	16fff#JJ)	.	.
 =24	=24	=24	=24	=24
 8c#L 8F#	.	16aaa#X`LL	.	.
 *clefG2	*	*	*	*
@@ -545,7 +545,7 @@
 !	!	!	!	!LO:TX:a:t=P:nie wyświetla się kasownik:problem	!	!
 8cc#L]	4an	.	.	(>8ffn#L	.	.
 [8bJ	.	.	.	16gg#L	.	.
-.	.	.	.	16aa#JJ)	.	.
+.	.	.	.	16aanJJ)	.	.
 *	*v	*v	*	*	*	*
 =64	=64	=64	=64	=64	=64
 *	*	*	*^	*	*
@@ -1585,7 +1585,7 @@
 .	.	24ff#	.	.
 .	.	24fff#JJ)	.	.
 *clefF4	*	*	*	*
-8e'L 8E	.	8b`L	.	.
+8e'L 8E	.	8bb`L	.	.
 *clefG2	*	*	*	*
 *	*	*8va	*	*
 8dd#J 8a	.	(>24aa#XL	.	.
@@ -2293,7 +2293,7 @@
 .	.	.	24dd#JJ	.	.
 8ryy	8BB^	.	24ff#LL	.	.
 .	.	.	24bb	.	.
-.	.	.	24aaa#yJJ	.	.
+.	.	.	24aaanJJ	.	.
 .	.	.	.	.	[
 *v	*v	*	*	*	*
 =231	=231	=231	=231	=231
@@ -2667,7 +2667,7 @@
 24AAJJ	.	24A<JJ/	.	.
 24FF#LL\	.	24F#<LL/	.	.
 24EE	.	24E<	.	.
-24CCnyJJ	.	24C#<JJ	.	.
+24CCnyJJ	.	24Cn<JJ	.	.
 8AAA\	.	8AA<)	.	.
 8rDD	.	8rE<	.	.
 *Xped	*	*	*	*
@@ -3193,7 +3193,7 @@ N(>8B	.	8bb/ 8dd#)	.	.
 !!LO:LB:g=original
 =303	=303	=303	=303	=303
 8d#L\ 8B 8G# 8D#	.	8ddd#L\ 8bb 8gg# 8dd#	.	.
-8d# 8c# 8A 8D#	.	8fff##X 8ccc# 8aa#X	.	.
+8d# 8c# 8A# 8D#	.	8fff##X 8ccc# 8aa#X	.	.
 8d#J 8B 8G#	.	8ggg#J 8bb 8gg#	.	.
 8G#\ 8GG#	.	8g#	.	.
 =304	=304	=304	=304	=304
@@ -3841,7 +3841,7 @@ N(>8B	.	8bb/ 8dd#)	.	.
 .	.	.	24gny	.	.
 .	.	.	24eJJ	.	.
 [<8GGGny\	.	.	24eLL 24B	.	.
-.	.	.	24G#<	.	.
+.	.	.	24Gn<	.	.
 *	*	*	*Xped	*	*
 .	.	.	24E<JJ)	.	.
 *v	*v	*	*	*	*
@@ -5750,7 +5750,7 @@ N(>8B	.	8bb/ 8dd#)	.	.
 24C#JJ	.	24c#JJ	.	.
 24BBLL	.	24B<LL	.	.
 24AA	.	24A<	.	.
-24FF#JJ	.	24G#<JJ)	.	.
+24GG#JJ	.	24G#<JJ)	.	.
 !!LO:LB:g=original
 =512	=512	=512	=512	=512
 *ped	*	*	*	*

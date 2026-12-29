@@ -137,7 +137,7 @@
 (8E-L	.	.
 8G	.	.
 8E-	.	.
-8B-	8e-L]	.
+8A-	8e-L]	.
 8BB-J)	8dJ	.
 =14	=14	=14
 8r	[2a-	.
@@ -189,18 +189,18 @@
 4.F 4.f)	4bb-	(4dd	>
 .	8aan)	8cc)	]
 *clefG2	*	*	*
-(8b-L	(8ggL	4.cc	fz
+(8b-L	(8ggL	[4.cc	fz
 8an	8ff	.	.
 8gJ	8eenJ	.	.
 =21	=21	=21	=21
-4g	4een	4.cc	p
+4g	4een	4.cc]	p
 8an)	8ff)	.	.
-(8b-L	(8ggL	4.cc	fz
+(8b-L	(8ggL	[4.cc	fz
 8a	8ff	.	.
 8gJ	8eeJ	.	.
 !!LO:LB:g=z
 =22	=22	=22	=22
-4g	4een	4.cc	p
+4g	4een	4.cc]	p
 8an)	8ff)	.	.
 (8b-L	(8ggL	8dd-L	fz
 8a	8ff	8cc	.
@@ -344,7 +344,7 @@
 16GLL	8.cccSSsL	.
 16e-	.	.
 16c	.	.
-16e-JJ	16dddJk	.
+16e-JJ	16dddSSJk	.
 16GLL	8eee-L)	.
 16e-	.	.
 16c	16r	.
@@ -1219,7 +1219,7 @@
 *^	*	*	*
 4a-	2c)	4ff]	2cc)	.
 4g)	.	4ee-X)	.	.
-(4an	4ryy	([4ee- 4ff#	[4cc	fz
+(4a-	4ryy	([4ee- 4ff#	[4cc	fz
 *v	*v	*	*	*
 =122	=122	=122	=122
 4.g)	4.gg)	((4cc] 4ee-]	.
@@ -1478,7 +1478,7 @@
 (8E-L	.	.
 8G	.	.
 8E-	.	.
-8B-	8e-L]	.
+8A-	8e-L]	.
 8BB-J)	8dJ)	.
 !!ONB: slur from nowhere?
 =145	=145	=145
@@ -1554,9 +1554,9 @@
 =154	=154	=154
 [2.A- [2.cn [2.f	8r	.
 .	(8ccL	mf
-.	8ff	.
-.	8een	.
 .	8gg	.
+.	8een	.
+.	8aa-	.
 .	8ffJ	.
 =155	=155	=155
 2.A-] 2.c] 2.f]	8bbnL	.
@@ -1681,7 +1681,7 @@
 16CLL	8.ffSSsL	.
 16A-	.	.
 16F	.	.
-16A-JJ	16ggJk	.
+16A-JJ	16ggSSJk	.
 16CLL	8aa-L)	.
 16A-	.	.
 16F	16r	.
@@ -1755,9 +1755,9 @@
 !!LO:LB:g=z
 =171	=171	=171
 *	*^	*
-2B- 2g	2ryy	4.ee-)	.
+[2B- 2g	2ryy	4.ee-)	.
 .	.	(8ee-sSSs	p
-4B- 4a-	8ggL	4dd	.
+4B-] 4a-	8ggL	4dd	.
 .	8ffJ	.	.
 *clefF4	*	*	*
 *	*v	*v	*

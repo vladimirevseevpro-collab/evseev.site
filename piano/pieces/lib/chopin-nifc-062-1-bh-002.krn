@@ -15,6 +15,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *E:	*E:	*
 *M4/4	*M4/4	*
+*MM60	*MM60	*MM60
 *met(c)	*met(c)	*
 !	!LO:TX:b:i:t=sostenuto	!
 4r	(>4B	.
@@ -613,10 +614,11 @@
 *	*	*v	*v
 !!LO:PB:g=original
 =40	=40	=40
+*MM68	*MM68	*MM68
 *^	*	*
 !!mixed beam:original
 !	!	!LO:TX:a:t=agitato.	!
-16e>KL]	4r	8eL	f
+16e>KL	4r	8eL	f
 8A/ 8F#/	.	.	.
 .	.	16d#L	.
 8A 8F#/	.	16c#JJ	.
@@ -1040,6 +1042,7 @@ N(>16DD#\LL	8ccnL 8a	4rByy	.
 *	*	*v	*v
 !!LO:PB:g=original
 =58	=58	=58
+*MM60	*MM60	*MM60
 !	!LO:TX:a:B:t=in tempo	!
 *ped	*	*
 (>4BBB	(>4.g#	p

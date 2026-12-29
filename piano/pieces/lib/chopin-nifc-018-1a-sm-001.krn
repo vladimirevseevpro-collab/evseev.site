@@ -15,9 +15,10 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *E-:	*E-:	*
 *M3/4	*M3/4	*
-*> [A,A1,A,A2]	*> [A,A1,A,A2]	* [A,A1,A,A2]
+*MM230	*MM230	*MM230
+*>[I,A,A1,A,A2,T,B,B1,B,B2,U,C,C1,C,C2,D,D1,D,D2,E]	*>[I,A,A1,A,A2,T,B,B1,B,B2,U,C,C1,C,C2,D,D1,D,D2,E]	*>[I,A,A1,A,A2,T,B,B1,B,B2,U,C,C1,C,C2,D,D1,D,D2,E]
 *	*I"VALSE	*
-*>A	*>A	*>A
+*>I	*>I	*>I
 =1	=1	=1
 2.rF	2b-^<	.
 .	8b-'L	.
@@ -38,6 +39,7 @@
 .	8b-'L	.
 .	8b-'J	.
 =5!|:	=5!|:	=5!|:
+*>A	*>A	*>A
 *ped	*	*
 4BB-\`	4b-'	.
 4a- 4f 4B-	(8ddL	<
@@ -169,8 +171,7 @@
 *v	*v	*	*
 !!LO:LB:g=original
 =22|!	=22|!	=22|!
-*> [B,B1,B,B2]	*> [B,B1,B,B2]	* [B,B1,B,B2]
-*>B	*>B	*>B
+*>T	*>T	*>T
 !	!LO:TX:a:t= leggieramente.	!
 *ped	*	*
 4AA-	8ee-'L))	p
@@ -532,6 +533,7 @@
 4r	(>\4a-	.
 !!LO:PB:g=original
 =70!|:	=70!|:	=70!|:
+*>B	*>B	*>B
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
 *ped	*	*
 4AA-'	2gg-^< 2ee-	.
@@ -634,8 +636,7 @@
 4r	4r	ff
 4d- 4A- 4D-	4ff 4f	.
 =87	=87	=87
-*> [C,C1,C,C2]	*> [C,C1,C,C2]	*> [C,C1,C,C2]
-*>C	*>C	*>C
+*>U	*>U	*>U
 .	8qff/	.
 4d- 4B- 4E-	4ee-` 4gn	.
 4r	4g\`	.
@@ -849,6 +850,7 @@
 4r	4d-^	.
 *ped	*	*
 =119!|:	=119!|:	=119!|:
+*>C	*>C	*>C
 !	!LO:TX:a:t= con anima.	!
 4DD-	4a- 4f	.
 4c-X 4A- 4D-	4r	.
@@ -957,7 +959,6 @@
 4r	(4ff	.
 *clefF4	*	*
 =136!|:	=136!|:	=136!|:
-*> [D,D1,D,D2]	*> [D,D1,D,D2]	*> [D,D1,D,D2]
 *>D	*>D	*>D
 .	8qff/	.
 4BB-'\	4gg-X'^<)	.
@@ -1194,7 +1195,6 @@
 *clefF4	*	*
 !!LO:PB:g=original
 ==169	==169	==169
-*> [E,E1,E,E2]	*> [E,E1,E,E2]	*> [E,E1,E,E2]
 *>E	*>E	*>E
 *^	*	*
 !	!	!LO:TX:a:t= dolce.	!
@@ -1985,9 +1985,9 @@
 =282	=282	=282
 4EE-\	(8ccL	.
 .	8b-	.
-4G 4BB-	8g	.
+4G 4E- 4BB-	8g	.
 .	8e-J	.
-4G 4BB-	4B-)	.
+4G 4E- 4BB-	4B-)	.
 =283	=283	=283
 *	*^	*
 4EE-\	8cc-'<XL	8d	.

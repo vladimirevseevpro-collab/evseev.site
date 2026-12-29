@@ -10,6 +10,9 @@
 !!!OMD: Vivace
 !!!OMD: M M [half-dot] = 63.
 **kern	**kern	**dynam	**kern	**text	**dynam
+*>[A,B,C,B]	*>[A,B,C,B]	*>[A,B,C,B]	*>[A,B,C,B]	*>[A,B,C,B]	*>[A,B,C,B]
+*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]
+*>A	*>A	*>A	*>A	*>A	*>A
 *part2	*part2	*part2	*part1	*	*part1
 *staff3	*staff2	*	*staff1	*	*
 *I"PIANO.	*	*	*I"CANTO.	*	*
@@ -17,6 +20,7 @@
 *k[]	*k[]	*	*k[]	*	*
 *C:	*C:	*	*C:	*	*
 *M3/4	*M3/4	*	*M3/4	*	*
+*MM189	*MM189	*MM189	*MM189	*MM189	*MM189
 *	*	*	*	*	*
 =1	=1	=1	=1	=1	=1
 *	*	*	*	*	*
@@ -136,11 +140,12 @@
 *	*	*	*	*v	*v	*
 !!LO:PB:g=original
 =17|!	=17|!	=17|!	=17|!	=17|!	=17|!
+*>B	*>B	*>B	*>B	*>B	*>B
 !	!	!LO:DY:rj	!	!	!
 *ped	*	*	*	*	*
 !LO:TX:t=[segno]	!LO:TX:a:t=[segno]	!	!LO:TX:a:t=[segno]	!	!
 !LO:TX:t=P:złe wyświetlanie segno:problem	!	!	!	!	!
-4B 4G 4F 4C	(>8g\L]	f<	2.rdd	.	.
+4B 4G 4F 4C	(>8g\L	f<	2.rdd	.	.
 .	8ddJ	.	.	.	.
 4B 4G 4F 4C	4.gg)	[	.	.	.
 4B 4G 4F 4C	.	>	.	.	.
@@ -196,6 +201,7 @@
 !LO:TX:a:B:t=FINE.	!	!	!	!	!
 4r	4r	.	.	.	.
 =25|!	=25|!	=25|!	=25|!	=25|!	=25|!
+*>C	*>C	*>C	*>C	*>C	*>C
 *	*	*	*	*	*
 !	!	!LO:DY:rj	!	!	!
 4GG\ 4GGG\	4G<	f	2.rdd	.	.

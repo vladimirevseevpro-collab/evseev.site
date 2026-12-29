@@ -73,6 +73,7 @@
 !LO:TX:a:i:t=l.h.	!	!	!
 16rD	8AAA-	2ryy	p
 !LO:TX:a:i:t=r.h.	!	!	!
+*rh	*	*	*
 (<16AA-LL	.	.	.
 16C-	8rCC	.	.
 16A-JJ)	.	.	.
@@ -82,6 +83,7 @@
 (<16A-LL	.	.	.
 16c-	8rGG	.	.
 16a-JJ)	.	.	.
+*Xrh	*	*	*
 *v	*v	*	*
 =8	=8	=8
 8A-	16r	.
@@ -367,6 +369,7 @@
 !LO:TX:a:i:t=l.h.	!	!	!
 16rD	8AAA-	2ryy	p
 !LO:TX:a:i:t=r.h.	!	!	!
+*rh	*	*	*
 16AA-LL	.	.	.
 16C-	8rCC	.	.
 16A-JJ	.	.	.
@@ -376,6 +379,7 @@
 16A-LL	.	.	.
 16c-	8rGG	.	.
 16a-JJ	.	.	.
+*Xrh	*	*	*
 *v	*v	*	*
 =42	=42	=42
 8A-	16r	.

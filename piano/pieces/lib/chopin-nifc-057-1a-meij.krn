@@ -16,6 +16,7 @@
 *k[b-e-a-d-g-]	*	*k[b-e-a-d-g-]	*	*
 *D-:	*	*D-:	*	*
 *M6/8	*	*M6/8	*	*
+*MM48	*MM48	*MM48	*MM48	*MM48
 *	*	*	*	*
 =1	=1	=1	=1	=1
 !	!	!	!	!LO:DY:rj
@@ -278,7 +279,7 @@
 *Xped	*	*	*	*
 .	.	32ee-	.	.
 .	.	32ccJJJ	.	.
-8e-	.	32gn\LLL	.	.
+8g- 8e-	.	32gn\LLL	.	.
 .	.	32a-X\	.	.
 .	.	32cc\	.	.
 .	.	32b-\JJJ	.	.
@@ -430,16 +431,16 @@
 .	.	24bbb-i 24ggg-X	.	.
 .	.	24aaa-JJ 24fff	.	.
 8g- 8c	.	24bbb-iLL 24ggg-	.	.
-.	.	24aaa- 24eee	.	.
+.	.	24aaa- 24eee-	.	.
 !!!SIC@EN: 24eee is missing a flat accidental
 .	.	24bbb-iJJ 24ggg-	.	[
-4A-)	.	24aaa-LL 24ddd#	.	.
+4A-)	.	24aaa-LL 24ddd-	.	.
 !!!SIC@EN: 24ddd# is missing a flat accidental
 .	.	24bbb-i 24ggg-	.	.
-.	.	24aaa-JJ 24ccc#	.	.
+.	.	24aaa-JJ 24ccc	.	.
 !!!SIC@EN: 24ccc# is missing a natural accidental
 .	.	24bbb-iLL 24ggg-	.	.
-.	.	24aaa- 24bb	.	.
+.	.	24aaa- 24bb-	.	.
 !!!SIC@EN: 24bb is missing a flat accidental
 .	.	24bbb-iJJ 24ggg-)	.	.
 !!LO:LB:g=original
@@ -556,7 +557,7 @@
 .	.	24ggg- 24eee-	.	.
 .	.	24ggg-JJ 24eee-	.	.
 *Xped	*	*	*	*
-.	.	24fff-LL 24dddn	.	.
+.	.	24fffnLL 24dddn	.	.
 !!!SIC@EN: 24fff- is missing a natural accidental
 .	.	24fff-X 24ddd-X	.	.
 .	.	24fff-JJ 24ddd-	.	]
@@ -735,7 +736,7 @@
 *	*	*^	*	*
 *ped	*	*	*	*	*
 (8DD-L	.	8ryy	(>8fff 8aa-)	.	.
-8A-	.	48ryy	48b-LLL	.	.
+8A-	.	48ryy	48bb-LLL	.	.
 !!!SIC@EN: 8va should start from 48b-, so it should be 48bb-
 *	*	*8va	*	*	*
 .	.	24ggg-LL	48ggg-	.	.
@@ -1142,7 +1143,7 @@
 .	.	24gg-	.	.
 .	.	24bb-JJ	.	.
 *ped	*	*	*	*
-8g- 8e-	.	24a-LL	.	.
+8g- 8e-	.	24aa-LL	.	.
 !!!SIC@EN: 8va should start from 24a-, so there should be 24aa-
 *	*	*8va	*	*
 .	.	24aaa-^	.	.

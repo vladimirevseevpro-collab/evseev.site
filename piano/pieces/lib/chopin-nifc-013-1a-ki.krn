@@ -15,8 +15,8 @@
 *k[f#c#g#]	*	*k[f#c#g#]	*	*
 *A:	*	*A:	*	*
 *M4/4	*	*M4/4	*	*
+*MM84	*MM84	*MM84	*MM84	*MM84
 *met(c)	*	*met(c)	*	*
-*MM84	*	*MM84	*	*
 =1	=1	=1	=1	=1
 *cue	*	*cue	*	*
 !!LO:TX:b:B:t=INTRODUZIONE.
@@ -1084,6 +1084,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 !!LO:PB:g=original
 ==56||	==56||	==56||	==56||	==56||
 *M6/8	*	*M6/8	*	*
+*MM69	*MM69	*MM69	*MM69	*MM69
 *	*	*	*	*
 !!LO:TX:a:B:t=AIR&colon; ,,Jaż miesiąc zaszedł,,
 !	!	!LO:TX:a:B:t=ANDANTINO ([quarter] = 69.) 	!	!
@@ -2139,7 +2140,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 16E\LL)	.	24g#LL	.	.
 .	.	24e	.	.
 *Xped	*	*	*	*
-16gBB\JJ	.	.	.	.
+16BB\JJ	.	.	.	.
 .	.	24BJJ)	.	.
 =108	=108	=108	=108	=108
 *tuplet	*	*	*	*
@@ -2600,6 +2601,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 !!LO:LB:g=original
 ==128||	==128||	==128||	==128||	==128||
 *M2/4	*	*M2/4	*	*
+*MM84	*MM84	*MM84	*MM84	*MM84
 !!LO:TX:a:B:t=(THÈME de Charles Kurpinski.)
 !	!	!LO:TX:B:a:t=ALLEGRETTO. [quarter] = 84	!	!
 *cue	*	*cue	*	*
@@ -2717,6 +2719,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 16BB#X 16BBB#X	.	16B#X	.	ff
 ==149||	==149||	==149||	==149||	==149||
 *M2/2	*	*M2/2	*	*
+*MM168	*MM168	*MM168	*MM168	*MM168
 *met(c|)	*	*met(c|)	*	*
 !	!	!LO:TX:B:a:t=PRESTO CON FUOCO. ([half-note] = 84.)	!	!
 [1BB#X 1BBB#X;>	.	[1B#X;>	.	ff
@@ -2836,6 +2839,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 *tuplet	*	*	*	*
 ==155||	==155||	==155||	==155||	==155||
 *M2/4	*	*M2/4	*	*
+*MM50	*MM50	*MM50	*MM50	*MM50
 *	*	*	*	*
 !	!	!LO:TX:B:a:t=([quarter] = 50.)	!	!
 !	!	!LO:TX:B:a:t=LENTO QUASI ADAGIO.	!	!
@@ -3408,6 +3412,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 ==182||	==182||	==182||	==182||	==182||
 *	*^	*	*	*
 *Xtuplet	*	*	*Xtuplet	*	*
+*MM84	*MM84	*MM84	*MM84	*MM84	*MM84
 !	!	!	!LO:TX:B:i:a:t=a Tempo.	!	!
 !	!	!	!LO:TX:B:a:i:t=Molto più mosso. ([quarter] = 84.)	!	!
 !	!	!	!LO:TX:i:B:t=agitato.	!	!
@@ -3860,7 +3865,7 @@ N[>2A	2FF#	.	8cc#L	2c#	.	.
 *clefG2	*	*	*	*
 8b-X/J 8g-X/ 8e-X/ 8cn/	.	32ggg-XLLL	.	.
 *	*	*Xped	*	*
-.	.	32ege-X	.	.
+.	.	32eee-X	.	.
 .	.	32cccn	.	.
 .	.	32bb-XJJJ	.	]
 .	.	8qaan/	.	.
@@ -4654,6 +4659,7 @@ N[<8EE\	.	32G#</L	.	>
 *	*	*	*	*v	*v
 ==246||	==246||	==246||	==246||	==246||
 *M3/4	*	*M3/4	*	*
+*MM198	*MM198	*MM198	*MM198	*MM198
 *	*	*	*	*
 *	*	*^	*	*
 *cue	*	*	*Xcue	*	*

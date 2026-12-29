@@ -12,8 +12,8 @@
 **kern	**kern	**dynam
 *staff2	*staff1	*staff1/2
 *Ipiano	*Ipiano	*Ipiano
-*>[I,A,A1,A,B]	*>[I,A,A1,A,B]	*>[I,A,A1,A,B]
-*>norep[I,A,B]	*>norep[I,A,B]	*>norep[I,A,B]
+*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]	*>[I,A,A1,A,A2,B]
+*>norep[I,A,A2,B]	*>norep[I,A,A2,B]	*>norep[I,A,A2,B]
 *>I	*>I	*>I
 *clefF4	*clefG2	*
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
@@ -2679,13 +2679,13 @@
 .	.	32e	.
 .	.	32f##	.
 .	.	[32a#JJJ	.
-4ryy	8FFF##] 8AAA#] 8CC#] 8EE] 8FF#]	[4c# [4e 4f## 4a#_ [4cc#	.
+4ryy	8FFF##] 8AAA#] 8CC#] 8EE] 8FF##]	[4c# [4e 4f## 4a#_ [4cc#	.
 .	[[32FF##XLLL<	.	.
 .	[[32AA#	.	.
 .	[[32C#	.	.
 .	[<32EJJJ	.	.
 =165	=165	=165	=165
-4F##/	4FF#\]] 4AA\]] 4C#\]] 4E\]	8c#] 8e] 8f## 8a#] 8cc#]	.
+4F##/	4FF##\]] 4AA#\]] 4C#\]] 4E\]	8c#] 8e] 8f## 8a#] 8cc#]	.
 *v	*v	*	*
 .	[[32cc#LLL	.
 .	[[32ee	.
@@ -3116,6 +3116,7 @@
 .	4GG#<')	.
 *	*Xcue	*
 =189	=189	=189
+*MM60	*MM60	*MM60
 !!!OMD: Adagio
 !LO:TX:b:i:t=m.g.	!	!
 !LO:TX:a:i:t=m.d.	!	!
@@ -3123,6 +3124,7 @@
 =190	=190	=190
 1GGG# 1GG#	1r	.
 =191	=191	=191
+*MM154	*MM154	*MM154
 !!!OMD: Tempo 1o
 16CC#LL	4C#<	p
 16C#	.	.

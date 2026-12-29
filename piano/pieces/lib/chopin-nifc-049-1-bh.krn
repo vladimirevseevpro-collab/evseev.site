@@ -12,6 +12,7 @@
 *clefF4	*clefG2	*	*
 *k[b-e-a-d-]	*k[b-e-a-d-]	*	*
 *M4/4	*M4/4	*	*
+*MM76	*MM76	*MM76	*MM76
 *met(c)	*met(c)	*	*
 =1	=1	=1	=1
 !	!	!	!LO:DY:rj
@@ -504,6 +505,7 @@
 *	*v	*v	*	*
 =43||	=43||	=43||	=43||
 *M2/2	*M2/2	*	*
+*MM120	*MM120	*MM120	*MM120
 *met(c|)	*met(c|)	*	*
 *^	*^	*	*
 *	*	*	*^	*	*
@@ -559,6 +561,7 @@
 *^	*	*	*	*
 *	*	*	*^	*	*
 *ped	*	*	*	*	*	*
+*MM152	*MM152	*MM152	*MM152	*MM152	*MM152	*MM152
 12ryy	12CCL	4e-] 4c])	(12A-<L]	4ryy	.	.
 [<6C	12C	.	12C<	.	.	.
 .	[12GJ	.	12G<J	.	.	.
@@ -2221,7 +2224,7 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 12G-J)	.	.	.
 =161	=161	=161	=161
 *ped	*	*	*
-(12BB-XL	8ddnL 8bn	.	.
+(12BB-XL	8ddnL 8b-	.	.
 12F	.	.	.
 .	8fJ 8dn)	.	.
 12A-X	.	.	.
@@ -2852,6 +2855,7 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 *M3/4	*M3/4	*	*
 *	*	*	*
 !!!OMD: Lento sostenuto.
+*MM66	*MM66	*MM66	*MM66
 !	!LO:S:s=1:note:problem:note-level slur	!	!
 4BB\ 4BBB\	(>4f# 4d# 4F#<	.	.
 !	!LO:S:s=1:note:problem:note-level slur	!	!
@@ -3023,6 +3027,7 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 *M2/2	*M2/2	*	*
 *met(c|)	*met(c|)	*	*
 !!!OMD: tempo primo
+*MM160	*MM160	*MM160	*MM160
 !	!	!	!LO:DY:rj
 !LO:S:s=1:note:problem:note-level slur	!	!	!
 !LO:S:s=2:note:problem:note-level slur	!	!	!
@@ -3453,7 +3458,7 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 *	*v	*v	*	*
 =246	=246	=246	=246
 *ped	*	*	*
-12A-L	8bcb-L 8ccc	.	.
+12A-L	8bbb-L 8ccc	.	.
 12cc	.	.	.
 .	8aaa- 8eee-	.	.
 *Xped	*	*	*
@@ -4422,6 +4427,7 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 !!LO:LB:g=original
 =320||	=320||	=320||	=320||
 !!!OMD: Adagio. | sostenuto
+*MM60	*MM60	*MM60	*MM60
 *M3/4	*M3/4	*	*
 *	*	*	*
 !	!LO:TX:t=P:rendering:slur:problem	!	!
@@ -4473,10 +4479,11 @@ N[2B- N[>2A-	12ffL	4.f^< 4.d	.	.
 4ryy	4rr;	4ryy	.	.	.
 *	*Xcue	*	*	*	*
 2E- 2EE-	&(>[2d-<^> [2G<	2ryy	.	.	.
-*v	*v	*	*	*	*
+*	*v	*v	*	*	*
 *	*	*	*v	*v
 =322||	=322||	=322||	=322||
 !!!OMD: All|o. assai.
+*MM160	*MM160	*MM160	*MM160
 *M2/2	*M2/2	*	*
 *met(c|)	*met(c|)	*	*
 *	*^	*	*

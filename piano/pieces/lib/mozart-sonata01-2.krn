@@ -22,7 +22,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
-*MM108	*MM108	*
+*MM76	*MM76	*MM76
 16r	16f	f
 =1	=1	=1
 !LO:TX:b:i:t=legato	!	!
@@ -208,7 +208,7 @@
 .	.	12ggnJ)	.
 8ryy	8r	12ffnML	.
 .	.	12ee	.
-8Gn 8B	8F#	.	f
+8Gn 8B	8Fn	.	f
 .	.	12ddJ	.
 !!LO:LB:g=original
 =16	=16	=16	=16
@@ -242,7 +242,7 @@
 4GGn 4Gn	12r	p
 .	(12ee- 12cccL	.
 .	12dd 12bbJ)	.
-4BB- 4B-	12r	f
+4BBn 4Bn	12r	f
 .	(12een 12gg#L	.
 .	12ff 12aaJ)	.
 =19	=19	=19

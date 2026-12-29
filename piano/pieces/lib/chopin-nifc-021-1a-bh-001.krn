@@ -848,7 +848,7 @@
 .	.	24aan	.	.
 .	.	24bb-	.	.
 .	.	24ddd-JJ	.	.
-4r	.	18aaanyLL)	.	.
+4r	.	18aaa-yLL)	.	.
 .	.	36rccc	.	.
 .	.	(>36ggg	.	>
 .	.	36eeen	.	.
@@ -861,7 +861,7 @@
 .	.	24g	.	.
 .	.	24cc	.	.
 .	.	24b-	.	.
-.	.	24anyJJ)	.	.
+.	.	24a-yJJ)	.	.
 =82	=82	=82	=82	=82
 *^	*	*	*	*
 !	!	!	!LO:TX:t=P:problem:diminuendolike accent:problem	!	!
@@ -1514,10 +1514,10 @@
 .	.	.	16aa-	.	.
 .	.	.	16ddd-JJ	.	.
 .	2d- 2B- 2G	.	16cccLL	.	.
-.	.	.	16bbny	.	.
+.	.	.	16bb-y	.	.
 .	.	.	16aa-	.	.
 .	.	.	16ggJJ	.	.
-[>4e-X	.	.	16bbnyLL	.	.
+[>4e-X	.	.	16bb-yLL	.	.
 .	.	.	16ff	.	.
 .	.	.	16ee-X	.	.
 .	.	.	16dd-JJ)	.	.
@@ -1566,7 +1566,7 @@
 .	.	.	.	.	16ccJJ	.	.
 4dn	.	4ryy	.	.	16cc-XLL	.	.
 .	.	.	.	.	16b	1	.
-.	.	.	.	.	16bbny	.	.
+.	.	.	.	.	16bb-y	.	.
 .	.	.	16ryy	.	16aanJJ	.	.
 =118	=118	=118	=118	=118	=118	=118	=118
 4ryy	4e- 4G 4E-]	4ryy	2ryy	.	16aa-XLL	.	.
@@ -1585,7 +1585,7 @@
 !LO:TX:t=P:problem:łuk jest przerwany ale kończy się w następnym takcie	!	!	!	!	!	!	!
 4dn/	.	4ryy	.	.	16ccc-XLL	.	.
 .	.	.	.	.	16bb	.	.
-.	.	.	.	.	16bbbny	.	.
+.	.	.	.	.	16bbb-y	.	.
 .	.	.	.	.	16aaanJJ	.	.
 *	*	*v	*v	*	*	*	*
 *	*v	*v	*	*	*	*
@@ -1608,7 +1608,7 @@
 4dn 4A- [<4E-	.	16dddnLL>	.	.
 .	.	16ccc-X	.	.
 .	.	16aa-	.	.
-.	.	16ff-yJJ	.	.
+.	.	16ffnyJJ	.	.
 *	*	*X8va	*	*
 =120	=120	=120	=120	=120
 *^	*	*	*	*
@@ -1630,7 +1630,7 @@
 4ryy	(>4dn 4A-	.	16ddnLL>	.	.
 .	.	.	16cc-X	.	.
 .	.	.	16a-	.	.
-.	.	.	16f-yJJ	.	.
+.	.	.	16fnyJJ	.	.
 *v	*v	*	*	*	*
 =121	=121	=121	=121	=121
 *	*	*^	*	*
@@ -1783,7 +1783,7 @@
 .	.	.	28ff#X	.	.
 .	.	.	28gg	.	.
 .	8fJ	.	.	.	[
-.	.	.	28bbny	.	.
+.	.	.	28bb-y	.	.
 .	.	.	28aa-	.	.
 .	.	.	56rcc	.	.
 .	.	.	56ggJJk)	.	.
@@ -1976,7 +1976,7 @@
 8E-	.	.	.	.	.
 .	.	12ff'<J	.	.	.
 8e-	.	12ee-'<L	.	.	.
-.	.	12dd'<	.	.	.
+.	.	12dd-'<	.	.	.
 8A-J	.	.	.	.	.
 .	.	12cc'<J)	.	.	.
 *	*	*tuplet	*	*	*
@@ -2147,7 +2147,7 @@
 .	.	36g	.	.
 .	.	36an	.	.
 8dn 8A- 8F	.	36bn	.	.
-.	.	36cc#y	.	.
+.	.	36ccny	.	.
 .	.	36ddny	.	.
 .	.	36ee-	.	.
 .	.	36gg	.	.
@@ -3064,12 +3064,12 @@
 .	.	.	16bbn 16ff	.	.
 .	.	.	16cc	.	.
 .	16A-Jk 16AA-	.	16cccJJ 16ee-	.	.
-8.EnL 8.EEn	2ryy	.	16bnyLL<	.	.
+8.EnL 8.EEn	2ryy	.	16b-yLL<	.	.
 .	.	.	16gg 16dd-X	.	.
 .	.	.	16a-	.	.
 16FJk 16FF	.	.	16aa-JJ 16cc	.	.
 8.CL 8.CC	.	.	16gLL<	.	.
-.	.	.	16een 16bny	.	.
+.	.	.	16een 16b-y	.	.
 .	.	.	16f	.	.
 16D-Jk 16DD-	.	.	16ffJJ 16a-	.	.
 *v	*v	*	*	*	*
@@ -4225,12 +4225,12 @@
 16d-XJJ	.	16dd-XJJ 16b-X	.	.
 16cLL	.	16ccLL 16an	.	.
 16c-X	.	16cc- 16a-	.	.
-16B-	.	16b- 16g-y	.	.
+16B-	.	16b- 16gny	.	.
 16AnJJ	.	16anJJ 16f#X	.	.
 16A-XLL	.	16a-LL 16fn	.	.
 16G-y	.	16g-	.	.
 16G-X	.	16g-X	.	.
-16F-yJJ)	.	16fJJ)	.	.
+16FnyJJ)	.	16fJJ)	.	.
 =257	=257	=257	=257	=257
 !	!	!LO:TX:a:t=Tutti.	!	!
 8C	.	8c	.	.
@@ -4543,7 +4543,7 @@
 !	!	!	!	!LO:TX:t=P:problem:diminuendolike accent:problem	!	!
 4B-	8ryy	(>8B-L	.	2bb- 2dd-^<)	.	.
 .	4f/	8f	.	.	.	.
-4A	.	8A	.	.	.	.
+4A-	.	8A-	.	.	.	.
 !	!LO:N:vis=4	!	!	!	!	!
 .	8f-/	8f-XJ)	.	.	.	.
 *	*v	*v	*	*	*	*
@@ -4867,12 +4867,12 @@
 .	.	.	16bbnyJJ	.	.
 *ped	*	*	*	*	*
 8ryy	(>8D-XL	.	16ffLL	.	.
-.	.	.	16bbny	.	.
+.	.	.	16bb-y	.	.
 4.A-	8A-	.	16fff	.	.
-.	.	.	16bbnyJJ	.	.
+.	.	.	16bb-yJJ	.	.
 *	*	*	*8va	*	*
 .	8g)	.	16fffLL	.	.
-.	.	.	16bbbny	.	.
+.	.	.	16bbb-y	.	.
 .	8fJ	.	16fff	.	.
 *Xped	*	*	*	*	*
 .	.	.	16ffffJJ	.	[
@@ -5656,7 +5656,7 @@
 16bJJ	.	16bbJJ)	.	.
 =333	=333	=333	=333	=333
 *	*	*8va	*	*
-(>16ccLL	.	(>16aa-LL	.	.
+(>16ccLL	.	(>16cccLL	.	.
 16ff	.	16fff	.	.
 16aa-	.	16aaa-	.	.
 16bbnJJ	.	16bbbnJJ	.	.

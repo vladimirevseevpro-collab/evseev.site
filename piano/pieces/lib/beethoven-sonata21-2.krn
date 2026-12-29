@@ -15,7 +15,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M6/8	*M6/8	*
-*MM40	*MM40	*
+*MM22	*MM22	*MM22
 =1-	=1-	=1-
 4.FFF 4.FF	8r	pp
 .	16.CLL<	.
@@ -188,7 +188,7 @@
 *	*clefF4	*
 !!LO:LB:g=original
 =17	=17	=17
-4.FF	8r	pp
+4.FF 4.FFF	8r	pp
 .	16.CLL	.
 .	32CJk	.
 .	8AJ	.

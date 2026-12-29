@@ -16,7 +16,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M4/4	*M4/4	*
-*MM40	*MM40	*
+*MM40	*MM40	*MM40
 =1-	=1-	=1-
 !!!OMD: Grave
 !	!	!LO:DY:rj
@@ -240,7 +240,7 @@
 *>A	*>A	*>A
 !!!OMD: Allegro molto e con brio
 *M2/2	*M2/2	*
-*MM320	*MM320	*
+*MM288	*MM288	*MM288
 8CCL	2.c	p
 8C	.	.
 8CC	.	.
@@ -1220,7 +1220,7 @@
 *>B	*>B	*>B
 !!!OMD: Tempo primo
 *M4/4	*M4/4	*
-*MM40	*MM40	*
+*MM40	*MM40	*MM40
 [4GGG [4BBB- [4DD [4GG	[4G [4B- [4d [4g	fp
 16.GGG] 16.BBB-] 16.DD] 16.GGLL<]	16.G] 16.B-] 16.d] 16.gLL]	.
 32B-k	32d 32gk	.
@@ -1249,9 +1249,9 @@
 (8c	(>4f# 4a 4dd#	p
 4Bn)	.	.
 .	4en 4g 4een	.
-(8B	.	.
+[8B	.	.
 =138	=138	=138
-8Bn)	4d# 4f# 4an	.
+8Bn]	4d# 4f# 4an	.
 4BBn	.	>
 .	4Bn 4en 4g	.
 4BB	.	.
@@ -1264,7 +1264,7 @@
 !!!OMD: Allegro molto e con brio
 *k[]	*k[]	*
 *M2/2	*M2/2	*
-*MM320	*MM320	*
+*MM288	*MM288	*MM288
 *Xtremolo	*	*
 8EEL	4e'	p
 8E	.	.
@@ -1576,7 +1576,7 @@
 =176	=176	=176	=176
 4GG]	2CC	2ddd] 2fff]	.
 2GG	.	.	.
-.	2FFF#)	2cccn 2eee-T	.
+.	2FFF#)	2cccnT 2eee-T	.
 4GG	.	.	.
 .	.	(16dddLLq	.
 .	.	16eee-JJq)	.
@@ -1647,7 +1647,7 @@
 =184	=184	=184	=184
 4GG]	2CC	2ddd] 2fff]	.
 2GG	.	.	.
-.	2FFF#)	2cccn 2eee-T	.
+.	2FFF#)	2cccnT 2eee-T	.
 4GG	.	.	.
 .	.	(16dddLLq	.
 .	.	16eee-JJq)	.
@@ -1659,7 +1659,7 @@
 =186	=186	=186	=186
 4GG]	2CC	2ddd] 2fff]	.
 2GG	.	.	.
-.	2FFF#)	2cccn 2eee-	.
+.	2FFF#)	2cccnT 2eee-	.
 4GG	.	.	.
 .	.	(16dddqLL	.
 .	.	16eee-qJJ)	.
@@ -1672,7 +1672,7 @@
 =188	=188	=188	=188
 4GG]	2CC	2ddd] 2fff]	.
 2GG	.	.	.
-.	2FFF#)	2cccn 2eee-T	.
+.	2FFF#)	2cccnT 2eee-T	.
 [4GG	.	.	.
 .	.	(16dddLLq	.
 .	.	16eee-JJq)	.
@@ -2557,9 +2557,9 @@
 =297||	=297||	=297||
 !!!OMD: Grave
 *M4/4	*M4/4	*
-*MM40	*MM40	*
+*MM40	*MM40	*MM40
 4r	4r	.
-16r	16r	.
+16.r	16.r	.
 32e-LLK	32f# 32an 32ccLLK	p
 16.d	16.f# 16.a 16.dd	.
 32cJJk	32f# 32a 32ee-JJk	.
@@ -2600,7 +2600,7 @@
 =301||	=301||	=301||
 !!!OMD: Allegro molto e con brio
 *M2/2	*M2/2	*
-*MM320	*MM320	*
+*MM288	*MM288	*MM288
 *tremolo	*	*
 8CCL	2.c	p
 8C	.	.

@@ -15,8 +15,10 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M2/2	*M2/2	*
+*MM144	*MM144	*MM144
 *met(c|)	*met(c|)	*
 =1	=1	=1
+*>[A,A1,A,A2,B]	*>[A,A1,A,A2,B]	*>[A,A1,A,A2,B]
 *>A	*>A	*
 !	!	!LO:DY:rj
 1rBB	(>8cML	p<
@@ -596,7 +598,7 @@
 8D 8DD	.	.	.
 8D-X 8DD-X	4g 4G	.	.
 8CJ 8CC	.	.	.
-8BB-L 8CC	(<8gL 8G	4.e- 4.d-X	.
+8BB-L 8BBB-	(<8gL 8G	4.e- 4.d-X	.
 8AA- 8AAA-	8a- 8A-	.	.
 8GG 8GGG	8b- 8B-	.	.
 8FFJ 8FFF	8ccJ 8c)	8rFyy	.
@@ -1441,7 +1443,7 @@ N(4F\	4ryy	8bn^^>	2.a-X	.
 .	8eeeJ 8gg	.
 4En 4EEn	8bbL 8ee	.
 .	8eee 8gg	.
-4BB 4BBB-	8bb 8ee	.
+4BB 4BBBn	8bb 8ee	.
 .	8eeeJ 8gg	[
 =124	=124	=124
 *	*ped	*
@@ -1520,7 +1522,7 @@ N(4F\	4ryy	8bn^^>	2.a-X	.
 .	8bbbnJ 8ggg#X	.
 4f# 4d 4c	8ddddL 8bbb-X	.
 .	8cccc 8aaa	.
-4f# 4d 4c	8bbb- 8ggg#	.
+4f# 4d 4c	8bbb- 8ggg	.
 .	8aaaJ 8fff#X	.
 *clefF4	*	*
 !!LO:LB:g=original

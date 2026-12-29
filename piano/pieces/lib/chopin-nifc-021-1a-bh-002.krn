@@ -1082,7 +1082,7 @@ N(>12AAA-L<	.	6ryy	.	.
 32EE-	.	32E-<	.	.	.
 32DD-	.	32D-<	.	.	.
 32CC-X	.	32C-X<	.	.	.
-32BBB--JJJ	.	32BB-<JJJ	.	.	.
+32BBB--JJJ	.	32BB--<JJJ	.	.	.
 *	*	*v	*v	*	*
 !!LO:LB:g=original
 =43	=43	=43	=43	=43
@@ -1165,7 +1165,7 @@ N(>12AAA-L<	.	6ryy	.	.
 [8b-L	.	[8bb-L	.	.
 .	.	.	.	.
 32b-LL]	.	32bb-]LL	.	]
-32cc-X]	.	32ccc-X	.	.
+32cc-X	.	32ccc-X	.	.
 .	.	.	.	.
 32dd-	.	32ddd-	.	.
 32cc-JJJ)	.	32ccc-JJJ	.	.
@@ -2124,12 +2124,10 @@ N(>12AAA-L<	.	6ryy	.	.
 8B-	.	.	.	8gg'>L 8g'>	.	.
 8A-J	.	.	.	8ff'>J 8f'>	.	.
 !	!	!LO:N:vis=1	!	!	!	!
-16ryy	16ryy	2E-	.	16ryy	.	.
-8B-L	8ryy	.	.	2gg'> 2g'>)	.	.
+8B-L	8ryy	2E-	.	2gg'> 2g'>)	.	.
 8e-\	4.e-/	.	.	.	.	.
 8A-	.	.	.	.	.	.
 8GJ)	.	.	.	.	.	.
-.	.	16ryy	.	.	.	.
 *	*v	*v	*	*	*	*
 *v	*v	*	*	*	*
 =87	=87	=87	=87	=87

@@ -17,8 +17,8 @@
 *k[f#c#]	*k[f#c#]	*	*
 *b:	*b:	*	*
 *M2/2	*M2/2	*	*
+*MM144	*MM144	*MM144	*MM144
 *met(c|)	*met(c|)	*	*
-*MM144	*MM144	*	*
 =1	=1	=1	=1
 *Xtuplet	*Xtuplet	*	*
 !	!	!	!
@@ -110,10 +110,10 @@
 4BB	12F#L 12FF#	4b	12ff#L^< 12f#^<	.	.
 .	12Fn 12FFn	.	12ffn 12fn	.	.
 .	12EJ 12EE	.	12eeJ 12e	.	.
-4FF	12D#XL 12DD#X	4f	12dd#XL^< 12d#X^<	.	.
+4FF#	12D#XL 12DD#X	4f#	12dd#XL^< 12d#X^<	.	.
 .	12Dn 12DDn	.	12ddn 12dn	.	.
 .	12C#J 12CC#	.	12cc#J 12c#	.	.
-4BB 4FF 4BBB	4ryy	4b^< 4f^< 4B^<)	4ryy	.	.
+4BB 4FF# 4BBB	4ryy	4b^< 4f#^< 4B^<)	4ryy	.	.
 *tuplet	*tuplet	*	*	*	*
 =7	=7	=7	=7	=7	=7
 *Xtuplet	*Xtuplet	*	*	*	*
@@ -174,7 +174,7 @@
 12DJ 12DD	.	12ddJ 12d	.	.	.
 12C#L 12CC#	4rFFFyy	12cc#L 12c#	4rFyy	.	.
 12D 12DD	.	12dd 12d	.	.	.
-12FJ 12FF	.	12ddJ 12d)	.	.	.
+12EJ 12EE	.	12eeJ 12e)	.	.	.
 *tuplet	*tuplet	*	*	*	*
 *v	*v	*	*	*	*
 =11	=11	=11	=11	=11
@@ -353,7 +353,7 @@
 12cnJ 12Cn	12bb-X^<J 12b-X^<	.	.
 12c#XL 12C#X	12aaL 12a	.	.
 12cn 12Cn	12aa#X 12a#X	.	.
-12BJ 12BB	12bb-^<J 12b-^<	.	.
+12BJ 12BB	12bbn^<J 12bn^<	.	.
 *tuplet	*tuplet	*	*
 =22	=22	=22	=22
 *Xtuplet	*Xtuplet	*	*
@@ -409,7 +409,7 @@
 =25	=25	=25	=25
 *Xtuplet	*Xtuplet	*	*
 6FF#^> 6FFF#^>	(>12b]L 12B]	.	.
-.	12g 12G	.	.
+.	12f# 12F#	.	.
 12AA#X 12AAA#X	12a#XJ 12A#X	.	.
 12C#L 12CC#	12cc#L 12c#	.	.
 !	!LO:TX:t=cre-scen-do:problem:dynamics with extention lines	!	!
@@ -434,7 +434,7 @@
 12dJ 12D	12dddJ 12dd	.	.
 12A#L 12AA#	12aa#L 12a#	.	.
 12B 12BB	12bb 12b	.	.
-12e#yJ 12E#y	12eee#XJ 12ee#	.	.
+12eJ 12E	12eeeJ 12ee	.	.
 12c#L 12C#	12ccc#L 12cc#	.	.
 12d 12D	12ddd 12dd	.	.
 12gJ 12G	12gggJ 12gg	.	[[
@@ -470,6 +470,7 @@
 ==29||	==29||	==29||	==29||
 *k[f#c#g#d#a#]	*k[f#c#g#d#a#]	*	*
 *M3/4	*M3/4	*	*
+*MM84	*MM84	*MM84	*MM84
 !	!LO:TX:a:B:t=Lento.	!	!
 ([2.e	(>[2.ee	.	p>
 =30	=30	=30	=30
@@ -673,7 +674,7 @@
 8AJ	.	8ff#J 8f#	.	.	.	.
 *	*	*	*	*	*v	*v
 =55	=55	=55	=55	=55	=55
-8BL	(<2E	8gg#L 8a#	2cc##X	.	.
+8BL	(<2E	8gg#L 8g#	2cc##X	.	.
 8A#X	.	8ff##X 8f##X	.	.	.
 8c#J)	.	8aa# 8a#	.	.	.
 4B	.	8gg# 8g#	.	.	.
@@ -835,7 +836,7 @@
 8AJ)	.	8ff#J 8f#)	.	.	.	.
 *	*	*	*	*	*v	*v
 =75	=75	=75	=75	=75	=75
-8BL	(<2E	(8gg#L 8a#	2cc##X	.	.
+8BL	(<2E	(8gg#L 8g#	2cc##X	.	.
 8A#X	.	8ff##X 8f##X	.	.	.
 8c#J	.	8aa# 8a#	.	.	.
 4B	.	8gg# 8g#	.	.	.
@@ -868,7 +869,7 @@
 .	.	8cc##XJ 8c##X)	.	.	]]
 *v	*v	*	*	*	*
 =79	=79	=79	=79	=79
-2F# 2BB)	(8dd#L 8d#)	4b	.	>
+2F#] 2BB)	(8dd#L 8d#)	4b	.	>
 .	8ee 8e	.	.	.
 .	8dd# 8d#	4a#	.	.
 .	8cc# 8c#	.	.	.
@@ -933,7 +934,7 @@
 *v	*v	*	*	*
 !!LO:PB:g=original
 =87	=87	=87	=87
-(<(<4e>\ 4gn>\	(>8dd#L>] 8ddd#	.	.
+(<(<4e>\ 4gn>\	(>8dd#L> 8ddd#	.	.
 .	8cc# 8ccc#	.	.
 8d#>L 8f#>	8b 8bb	.	.
 8c##X> 8e#X>	8a# 8aa#	.	.
@@ -1076,6 +1077,7 @@
 ==104||	==104||	==104||	==104||
 *k[f#c#]	*k[f#c#]	*	*
 *M2/2	*M2/2	*	*
+*MM144	*MM144	*MM144	*MM144
 *met(c|)	*met(c|)	*	*
 *Xtuplet	*Xtuplet	*	*
 !	!LO:TX:a:B:t=Tempo primo.	!	!LO:DY:rj
@@ -1150,10 +1152,10 @@
 4BB	12F#L 12FF#	4b	12ff#^<L 12f#^<	.	.
 .	12Fn 12FFn	.	12ffn 12fn	.	.
 .	12EJ 12EE	.	12eeJ 12e	.	.
-4ryy	12D#XL 12DD#X	4f	12dd#X^<L 12d#X^<	.	.
+4FF#	12D#XL 12DD#X	4f#	12dd#X^<L 12d#X^<	.	.
 .	12Dn 12DDn	.	12ddn 12dn	.	.
 .	12C#J 12CC#	.	12cc#J 12c#	.	.
-4BB 4FF 4BBB	4ryy	4b^< 4f^< 4B^<N)	4ryy	.	.
+4BB 4FF# 4BBB	4ryy	4b^< 4f#^< 4B^<N)	4ryy	.	.
 *	*tuplet	*tuplet	*tuplet	*	*
 =109	=109	=109	=109	=109	=109
 *Xtuplet	*Xtuplet	*Xtuplet	*	*	*

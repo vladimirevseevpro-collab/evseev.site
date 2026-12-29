@@ -15,7 +15,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *A-:	*A-:	*
 *M3/8	*M3/8	*
-*MM72	*MM72	*
+*MM48	*MM48	*MM48
 8E-	8e-	p
 =1	=1	=1
 *^	*^	*
@@ -409,7 +409,7 @@ N(32E-LLL]	4.AAA- 4.EE- 4.AA-	4.ryy	p
 .	(32dnLLL	.
 .	32ddn	.
 .	32dJJJ)	.
-8G 8B 8d-XJ	32r	.
+8G 8B- 8d-XJ	32r	.
 .	(32enLLL	.
 .	32een	.
 .	32eJJJ)	.
@@ -507,7 +507,7 @@ N(32E-LLL]	4.AAA- 4.EE- 4.AA-	4.ryy	p
 8EE- 8E-J	8G 8B- 8e-J	4ryy	.
 .	(8qc	.	.
 8r	(32B-LLL)	.	.
-.	32A-	.	.
+.	32A	.	.
 .	32B-	.	.
 .	32cJJJ)	.	.
 *	*v	*v	*
@@ -1053,10 +1053,10 @@ N[16B--Jk	.	.	.
 8F 8B-	.	.
 .	8d	.
 8F 8A-J)	.	.
-.	(16dzJk	.
+.	[(16dzJk	.
 =110	=110	=110
 *^	*	*
-8A-L	4E-z	(8dnL)	>
+8A-L	4E-z	(8dnL)]	>
 8GnJ	.	8e-J)	]
 8r	8r	16E- 16e-LL	p
 .	.	[16E- [16e-JJ	.
@@ -1351,10 +1351,10 @@ N[16B--Jk	.	.	.
 *	*	*^	*
 4Dn 4F	8GG'L>	4ryy	(8cL]	.
 .	8GGG'J	.	8BnJ)	.
-8ryy	8C'\	[8en 8g (8b-X	[8d-	.
+8ryy	8C'\	[8en [8g (8b-X	[8d-	.
 *v	*v	*	*	*
 =158	=158	=158	=158
-8F'L<	(8e] 8gL)	8d-L]	.
+8F'L<	(8e] 8gL)]	8d-L]	.
 8FF'J	8f 8anJ)	8cJ	.
 8An'	[8ff	8f 8cc	.
 =159	=159	=159	=159
@@ -1364,7 +1364,7 @@ N[16B--Jk	.	.	.
 8ryy	8BBn	8ryy	[8dn [>8F< [>8A-X<	sf
 !!LO:LB:g=original
 =160	=160	=160	=160	=160
-8ryy	8C'L	4ryy	(>8d 8F<] 8A-<L]	.
+8ryy	8C'L	4ryy	(>8d] 8F<] 8A-<L]	.
 8ryy	8CC'<J	.	8e- 8E-< 8G<J)	.
 8An'	8ryy	[8ff	8f 8cc	sf
 *v	*v	*	*	*

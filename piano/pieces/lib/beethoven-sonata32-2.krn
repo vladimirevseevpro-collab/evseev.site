@@ -18,7 +18,7 @@
 *k[]	*k[]	*
 *C:	*C:	*
 *M9/16	*M9/16	*
-*MM40	*MM40	*
+*MM30	*MM30	*MM30
 *	*^	*
 !	!	!	!LO:DY:rj
 8.CC 8.GG	(8ccL	8.e	p
@@ -258,7 +258,7 @@
 16AA	16cc	.
 [16EJJ	16bJJ	.
 16ELL]	16ccLL>	.
-16GG#	16g 16dd	.
+16GG#	16e 16b	.
 [16G#JJ	[16b 16eeJJ	.
 =30	=30	=30
 *	*^	*
@@ -346,6 +346,7 @@
 =!|:	=!|:	=!|:
 *>E	*>E	*>E
 *M6/16	*M6/16	*
+*MM32	*MM32	*MM32
 *Xtuplet	*Xtuplet	*
 !	!LO:TX:c:i:t=dolce	!
 (24cLL	8r	.
@@ -355,6 +356,7 @@
 =37	=37	=37
 *	*^	*
 !	!	!LO:TX:b:i:t=m.g.	!
+*	*	*lh	*
 16GLL	(24eeLL	24gLL	.
 .	48cck	48ek	.
 [16GJJ	24b	24d	.
@@ -363,6 +365,7 @@
 .	48bk	48dk	.
 16GJJ	24a#	24c#	.
 .	48bJJk)	48dJJk	.
+*	*	*Xlh	*
 (24DLL	8r	8r	.
 48GGk	.	.	.
 24FF#	.	.	.
@@ -620,7 +623,8 @@
 *>G	*>G	*>G
 !!LO:TX:a:B:t=L'istesso tempo
 *M12/32	*M12/32	*
-*MM30	*MM30	*
+*	*	*
+*MM33	*MM33	*MM33
 8r	(48cccLLL	f
 .	96ggk	.
 .	48ee	.
@@ -818,7 +822,7 @@
 (48BLLL	[32ggLLL	(48ddLLL	.
 96ck	.	96eenk	.
 48d)	48gg]	48ff)	.
-(96BJJJk	[96ggJJJk	96ddJJJk	.
+(96BJJJk	[96ggJJJk	96dd 96ffJJJk	.
 48dLLL	32ggLLL_	48bLLL	.
 96ek	.	96cck	.
 48f)	48gg]	48dd	.
@@ -1100,7 +1104,8 @@
 =73||	=73||	=73||
 *>I	*>I	*>I
 *M9/16	*M9/16	*
-*MM40	*MM40	*
+*	*	*
+*MM30	*MM30	*MM30
 *tuplet	*	*
 *Xbrackettup	*	*
 !LO:TUP:r=16	!	!
@@ -1405,9 +1410,9 @@
 16ff' 16gg'	48ddd	.
 .	48eee	.
 .	48ddd	.
-16ff#' 16gg'JJ	48ddd	.
-.	48eee#	.
-.	48dddJJJ	.
+16ff#' 16gg'JJ	48ddd#	.
+.	48eee	.
+.	48ddd#JJJ	.
 =84	=84	=84
 48ggLLL	48eeeLLL	.
 48ffn	48aa	.
@@ -1483,16 +1488,16 @@
 .	48eee	.
 16ddd'JJ	48fff	.
 .	48ggg	.
-.	48fffJJJ	.
-16eee'LL	48ggg#LLL	.
+.	48fff#JJJ	.
+16eee'LL	48gggLLL	.
 .	48aaa	.
 .	48fff	.
-16eee'	48ggg#	.
+16eee'	48ggg	.
 .	48fff	.
-.	48ggg#	.
+.	48ggg	.
 16ee' 16bb-'JJ	48ccc#	.
 .	48aaa	.
-.	48ggg#JJJ	.
+.	48gggJJJ	.
 !!LO:LB:g=original
 =87	=87	=87
 16ee' 16bb-'LL	48ccc#LLL	.
@@ -2540,31 +2545,31 @@
 48E-	.	.	.
 48GJJJ	.	.	.
 =140	=140	=140	=140
-48CLLL	4.g	16e-LL	.
-48E-	.	.	.
+48CLLL	4.g	16eLL	.
+48E	.	.	.
 48G	.	.	.
-48BB-	.	16d	.
+48BB	.	16d	.
 48D	.	.	.
 48G	.	.	.
-48C	.	16e-JJ	.
-48E-	.	.	.
+48C	.	16eJJ	.
+48E	.	.	.
 48GJJJ	.	.	.
 48DLLL	.	16fLL	.
 48F	.	.	.
 48G	.	.	.
-48C	.	16e-	.
-48E-	.	.	.
+48C	.	16e	.
+48E	.	.	.
 48G	.	.	.
 48D	.	16fJJ	.
 48F	.	.	.
 48GJJJ	.	.	.
-48BB-LLL	(8ddL	16dLL	.
+48BBLLL	(8ddL	16dLL	.
 48D	.	.	.
 48G	.	.	.
-48AA-	.	16c	.
+48AA	.	16c	.
 48C	.	.	.
 48G	.	.	.
-48BB-	16gJk	16d 16fJJ)	.
+48BB	16gJk	16d 16fJJ)	.
 48D	.	.	.
 48GJJJ	.	.	.
 *	*v	*v	*
@@ -2938,7 +2943,7 @@
 48FFF	.	16a 16cc	.
 48CC	.	.	.
 48FF	.	.	.
-48FFF	.	16a 16ccJJ	.
+48FFF	.	16a- 16ccJJ	.
 48CC	.	.	.
 48FFJJJ	.	.	.
 =154	=154	=154	=154
@@ -3020,7 +3025,7 @@
 48FFLLL	8.aa	16ccLL	p
 48C	.	.	.
 48F	.	.	.
-48EE	.	16cc 16gg	.
+48EE	.	16cc# 16gg	.
 48AA	.	.	.
 48E	.	.	.
 48DD	.	16dd 16ffJJ	.

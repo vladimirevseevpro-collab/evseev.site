@@ -15,6 +15,7 @@
 *k[f#c#g#d#]	*	*k[f#c#g#d#]	*	*
 *c#:	*	*c#:	*	*
 *M2/2	*	*M2/2	*	*
+*MM80	*MM80	*MM80	*MM80	*MM80
 *met(c|)	*	*met(c|)	*	*
 =1	=1	=1	=1	=1
 4r	.	4r	.	p
@@ -80,7 +81,7 @@
 8d#>L	.	2reyy	2rb	2.rcccyy	.	.
 8c#>	.	.	.	.	.	.
 8e>	.	.	.	.	.	.
-8g#>J)	.	.	.	.	.	.
+8f#>J)	.	.	.	.	.	.
 !	!	!LO:N:vis=4.	!	!	!	!
 4r	.	(>8gg# 8g#L	4.g#\	.	.	<
 .	.	8cc#/	.	.	.	.
@@ -795,11 +796,11 @@
 N(<8DD#\L	.	4r	2rAyy	.	.
 8C#	.	.	.	.	.
 8A#XJ	.	8r	.	.	.
-8rGG	.	N[<8F#<^>	.	.	.
+8rGG	.	N[<8F##<^>	.	.	.
 *	*	*	*Xped	*	*
 .	.	.	.	.	.
 !	!	!LO:N:vis=2	!	!	!
-2rGG	.	8f##XL	2f##X/ 2F#</N]	.	.
+2rGG	.	8f##XL	2f##X/ 2F##</N]	.	.
 .	.	8c#	.	.	.
 .	.	8d#	.	.	.
 .	.	8qf##/	.	.	.
@@ -990,19 +991,19 @@ N(<8DD#\L	.	4r	2rAyy	.	.
 8d# 8G#	.	8gg# 8b#X	.	.
 8fn 8cn	.	8ddn 8a-X	.	.
 8dnJ 8Fn	.	8aa-XJ 8ccn	.	.
-8f#\L 8Bny\	.	8dd#\L 8gn\	.	.
-8d# 8Gn	.	8ggn 8bny	.	.
+8fn\L 8Bny\	.	8ddn\L 8gn\	.	.
+8dn 8Gn	.	8ggn 8bny	.	.
 8e 8B	.	8cc#X 8g	.	.
 8c#yJ 8E	.	8ggJ 8b	.	.
 8e\L 8A#X\	.	8cc#\L 8f#X\	.	.
 8c# 8F#	.	8ff# 8a#X	.	.
 8e-X 8B-X	.	8ccn 8g-X	.	.
 8cnJ 8E-X	.	8gg-XJ 8b-X	.	.
-8e\L 8Any\	.	8cc#\L 8fn\	.	.
-8c# 8Fn	.	8ffn 8an	.	.
+8e-\L 8Any\	.	8ccn\L 8fn\	.	.
+8cn 8Fn	.	8ffn 8an	.	.
 8dn 8A	.	8bn 8f	.	.
 8BnJ 8Dn	.	8ffJ 8a	.	.
-8d#y\L 8G#X\	.	8b\L 8eny\	.	.
+8dny\L 8G#X\	.	8b\L 8eny\	.	.
 8B 8Eny	.	8ee 8g#X	.	.
 8c#X 8G#	.	8a#X 8e	.	.
 8A#XJ 8C#	.	8eeJ 8g#	.	.

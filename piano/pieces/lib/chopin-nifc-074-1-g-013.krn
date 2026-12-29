@@ -11,6 +11,9 @@
 !!!OMD: M. M. [quarter] = 63.
 !!!system-decoration: (s1){(s2,s3)}
 **kern	**kern	**dynam	**kern	**text	**dynam
+*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]	*>[A,B,B,B,C]
+*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]	*>norep[A,B,C]
+*>A	*>A	*>A	*>A	*>A	*>A
 *part2	*part2	*part2	*part1	*	*part1
 *staff3	*staff2	*	*staff1	*	*
 *	*I"PIANO.	*	*I"No. 13.CANTO.	*	*
@@ -40,6 +43,7 @@
 4EE	4e 4B< 4G#X<	.	.	.	.
 !LO:TX:t=𝄋	!LO:TX:a:t=𝄋	!	!LO:TX:a:t=𝄋	!	!
 =5||	=5||	=5||	=5||	=5||	=5||
+*>B	*>B	*>B	*>B	*>B	*>B
 *	*	*	*	*^	*
 *	*	*	*	*	*^	*
 !	!	!LO:DY:rj	!	!	!	!	!
@@ -190,6 +194,7 @@
 !LO:TX:t=𝄋	!LO:TX:a:t=𝄋	!	!LO:TX:a:t=𝄋	!	!
 !!LO:PB:g=original
 ==35!||	==35!||	==35!||	==35!||	==35!||	==35!||
+*>C	*>C	*>C	*>C	*>C	*>C
 !	!	!	!	!	!LO:HP:a
 !	!	!	!	!	!LO:DY:a:rj
 !	!LO:TX:a:B:t=e legato.	!	!LO:TX:a:B:t=con espressione.	!	!
@@ -304,7 +309,7 @@
 .	.	.	8ee	.	.
 .	.	.	8dd#XJ)	.	.
 =60	=60	=60	=60	=60	=60
-2E] 2EE]	4e 4d 4#G<	.	(>8eeL	.	.
+2E] 2EE]	4e 4d 4B< 4G#<	.	(>8eeL	.	.
 .	.	.	8b	.	.
 .	4#g 4e 4d	.	8ddn	.	.
 .	.	.	8ccJ)	.	.

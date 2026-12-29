@@ -22,7 +22,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
-*MM60	*MM60	*
+*MM46	*MM46	*MM46
 4r	(16fLL	p
 .	16a	.
 .	16cc	.
@@ -284,9 +284,9 @@
 .	16gg'JJ	.
 8e' 8g'	(16ggLL	.
 .	32aaL	.
-.	32bb-JJJ	.
+.	32bbnJJJ	.
 8c' 8e'J	32cccnLLL	.
-.	32bb-	.
+.	32bbn	.
 .	32aa	.
 .	32ggJJJ	.
 =16	=16	=16
@@ -1337,7 +1337,7 @@
 =75	=75	=75	=75
 4BB- 4B-	(8.ggnSSsL	4ffny	.
 .	16aaJk)	.	.
-8r	(>8.bb-SSsL	8.ryy	.
+8r	(>8.bb-SSsL	8.ff	.
 (16dLL	.	.	.
 16cJJ	16cccJk	16aa	.
 16B-'LL)	16ddd'LL)	16bb-LL	.

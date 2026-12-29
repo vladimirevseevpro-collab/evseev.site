@@ -14,7 +14,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
-*MM118	*MM118	*
+*MM94	*MM94	*
 4r	(8.CL>	p
 .	16EJk)	.
 =1	=1	=1
@@ -435,7 +435,7 @@
 12D- 12F	12d- 12b-	.
 12C 12FJ	12e- 12ccJ	.
 12D- 12FL	12d- 12b-L	.
-12C 12F	12f 12cc	.
+12C 12F	12e- 12cc	.
 12BB- 12FJ	12f 12dd-XJ	.
 =47	=47	=47
 12D- 12E-L	12B- 12gL	sf
@@ -707,7 +707,7 @@
 *	*clefG2	*	*
 .	.	(8dq	.
 4r	4ryy	(16cLL)	.
-.	.	16B-	.
+.	.	16Bn	.
 .	.	16c	.
 .	.	16eJJ)	.
 =75	=75	=75	=75
@@ -762,7 +762,7 @@
 4F	2.F	(4cc#	<
 4B-	.	[4dd	.
 4G 4e	.	8.ddL]	.
-.	.	16b-Jk	[[
+.	.	16bnJk	[[
 =81	=81	=81	=81
 [4A	4.F	8.ccnL	>
 .	.	16aJk	.
@@ -783,7 +783,7 @@
 *	*v	*v	*
 =83	=83	=83
 8.e 8.gL	8.ccn 8.cccnL	.
-16f 16aJk	16a 16aaJk	.
+16f 16aJk	16a 16aaJk 16cc	.
 4d 4f	[4b- [4bb-	.
 8.e 8.gL	8.b-] 8.bb-L]	.
 16d 16fJk	16b- 16ggJk	.
@@ -798,7 +798,7 @@
 *clefF4	*	*	*
 =85	=85	=85	=85
 *^	*	*	*
-(8.gL	(4c	(8.eeL	4b-	p
+(8.gL	(4c	(8.eeSSL	4b-	p
 16eJk	.	16ggJk	.	.
 8f)	8F)	8ff)	8a	.
 8re	8rBB	8rgg	8rg	.
@@ -1391,7 +1391,7 @@
 .	.	24gg	.
 16dJk)	16BnJk)	.	.
 .	.	24ddJJ	.
-(8.eL	((8.c#L	24eeLL	.
+(8.eL	((8.cnL	24eeLL	.
 .	.	24ffn	.
 .	.	24ee	.
 .	.	24dd	.
@@ -1510,6 +1510,7 @@
 .	8bnq	.
 2.r	[2.ccnT	.
 =136	=136	=136
+*MM36	*MM36	*MM36
 2r;	4cc;]	.
 *	*cue	*
 .	(24b-XLL	.
@@ -1545,6 +1546,7 @@
 12FFJ	.	.	.	.
 .	.	16eJk)	.	.
 =138	=138	=138	=138	=138
+*MM94	*MM94	*MM94	*MM94	*MM94
 12FFFL	2.FFF	(4f	4.A	.
 12FF	.	.	.	.
 12FFJ	.	.	.	.
@@ -1669,7 +1671,7 @@
 (12FFFL	4FFF	2a/ 2cc/	.
 12FF	.	.	.
 12FFJ	.	.	.
-12DDL	4AAA	.	.
+12AAAL	4AAA	.	.
 12FF	.	.	.
 12FFJ	.	.	.
 12CCL	4CC	(8.c 8.f 8.aL	.
@@ -1678,7 +1680,7 @@
 .	.	16f) 16a 16ccJk	.
 *v	*v	*	*
 =147	=147	=147
-12FFL	4.f/ 4.a/ 4.ff/	.
+12FFL	4.a/ 4.cc/ 4.ff/	.
 12c	.	<
 12AJ	.	.
 12FL	.	.

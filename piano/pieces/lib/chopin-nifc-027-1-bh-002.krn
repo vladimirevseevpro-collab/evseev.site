@@ -159,7 +159,7 @@
 .	.	32aa-JJJ)	.
 *ped	*	*	*
 !!mixed beam:problem
-16DD-/LL	.	(>4.ff	.
+16DD-/LL	.	[(>4.ff	.
 16f\	.	.	.
 16A-\	.	.	.
 16f\	.	.	.
@@ -170,7 +170,7 @@
 =10	=10	=10	=10
 !	!	!LO:TX:b:i:t=espressivo.	!
 *ped	*	*	*
-16BB-LL	.	8ffL 8dd-	>
+16BB-LL	.	8ffL] 8dd-	>
 16f	.	.	.
 16B-	.	8.gg- 8.ee-	.
 16f	.	.	.
@@ -283,7 +283,7 @@
 16a-	.	.	.
 .	.	24bb- 24gg-	.
 16B-	.	24aa- 24ff	.
-.	.	24bb- 24gg-	.
+.	.	24ee- 24gg-	.
 16a-	.	.	.
 .	.	24aa- 24ff)	.
 *	*	*tuplet	*
@@ -310,7 +310,7 @@
 .	.	24bb-'> 24b-'>	.
 16a-	.	.	.
 .	.	24bb-X'>JJ 24bn'>	.
-16B-	.	24bb-'>LL 24cc-y'>	.
+16B-	.	24bb-'>LL 24ccn'>	.
 .	.	24bb-'> 24cc#X'>	.
 16a-	.	.	.
 .	.	24bb-'>JJ 24dd'>	.
@@ -425,11 +425,11 @@
 .	.	.	.
 !	!	!	!LO:DY:rj
 16e-	.	(>16bb--KL 16b--	f
-16A-	.	[>8aa-J 8a-)	.
+16A-	.	[>8aa-J [8a-)	.
 *Xped	*	*	*
 16G-JJ	.	.	.
 *ped	*	*	*
-16BB--LL	.	8aa-L] 8a-	>
+16BB--LL	.	8aa-L] 8a-]	>
 16d-\	.	.	.
 16E-	.	(>32aa-LL 32a-	.
 .	.	32gg- 32g-	.
@@ -462,11 +462,11 @@
 16B--	.	16ff-X'>)	.
 *Xped	*	*	*
 16D-JJ	.	32ree	.
-.	.	[>32ee-JJk	[
+.	.	>32ee-JJk	[
 !!LO:LB:g=original
 =22	=22	=22	=22
 *ped	*	*	*
-(>16CLL	.	4ee-]	.
+(>16CLL	.	4ee-	.
 16e-	.	.	.
 16G-	.	.	.
 16e-	.	.	.
@@ -528,7 +528,7 @@
 16c	.	.	.
 16G-	.	[>8b-^>J	.
 *Xped	*	*	*
-16E-JJ	.	.	.
+16D-JJ	.	.	.
 *ped	*	*	*
 16AA-LL	.	(>16b-LL]	<
 16A-	.	16a-	.
@@ -536,7 +536,7 @@
 16A-	.	16cc	.
 16G-	.	16dd-	.
 *Xped	*	*	*
-16E-JJ	.	16ee-JJ)	[
+16AA-JJ	.	16ee-JJ)	[
 =26	=26	=26	=26
 *ped	*	*	*
 !	!	!LO:TX:b:i:t=a Tempo.	!
@@ -554,13 +554,13 @@
 16d-	.	.	.
 16FJJ	.	16fJk	.
 =27	=27	=27	=27
-16D-LL	.	4.a-)	<
+16D-LL	.	[4.a-)	<
 16f	.	.	.
 16A-	.	.	.
 16f	.	.	.
 16d-	.	.	.
 16FJJ	.	.	.
-16D-LL	.	(>8a-L	.
+16D-LL	.	(>8a-L]	.
 16f	.	.	.
 16A-	.	8dd-	.
 16f	.	.	.
@@ -658,22 +658,22 @@
 .	.	(>48anJJJ	.
 16g-	.	48eenLLL	.
 .	.	48ddd-)	.
-.	.	(>48b--yJJJ	.
+.	.	(>48b-JJJ	.
 16c	.	48ffLLL	.
 .	.	48dddn)	.
 .	.	(>48bnJJJ	.
 *Xped	*	*	*
 16E-JJ	.	48gg-LLL	.
-.	.	48eeeny)	.
+.	.	48eee-)	.
 .	.	(>48ccJJJ	.
 *	*	*tuplet	*
 !!LO:LB:g=original
 =33	=33	=33	=33
 *ped	*	*	*
 16DD-LL	.	8.eeenL 8.ggn)	.
-16a-	.	.	[
+16f	.	.	[
 16A-	.	.	.
-16a-	.	16fffJk 16aa-	.
+16f	.	16fffJk 16aa-	.
 *	*	*Xtuplet	*
 16d-	.	(>24fffLL 24aa-	.
 .	.	24ggg-X'> 24bb-'>)	.
@@ -707,7 +707,7 @@
 16G#X	.	32ccc#'> 32ee'>K	.
 .	.	32rcc	.
 *Xped	*	*	*
-16EnyJJ	.	(>16gg-JJ 16bny	.
+16EnyJJ	.	(>16gg#XJJ 16bny	.
 =35	=35	=35	=35
 *ped	*	*	*
 16C#XLL	.	8bbn'>L 8ddn'>)	>
@@ -719,14 +719,14 @@
 .	.	24gg#X'> 24cc#'>	.
 *Xped	*	*	*
 16EJJ	.	.	.
-.	.	24ff'>JJ 24cc#'>)	.
+.	.	24ff#X'>JJ 24cc#'>)	.
 *	*	*tuplet	*
 *ped	*	*	*
 16GG#XLL	.	(>8.eenL 8.dd	.
 16e	.	.	.
 16E	.	.	.
 16e	.	16ee'>L 16a#X'>	<
-16d-	.	16ee'> 16bny'>	.
+16dn	.	16ee'> 16bny'>	.
 *Xped	*	*	*
 16EJJ	.	16ee'>JJ 16b#X'>	[
 !!LO:LB:g=original
@@ -859,7 +859,7 @@
 !!mixed beam:problem
 16GGG#y/LL	.	16ddd#X'> 16ff#'>)	.	.
 16d#\	.	16rdd	.	.
-16F#\	.	(>8gg#'>L 8ee-'>	.	.
+16F#\	.	(>8gg#'>L 8een'>	.	.
 16d#\	.	.	.	.
 16B#\	.	8gg#'>J 8dd#X'>)	.	.
 *Xped	*	*	*	*
@@ -1135,28 +1135,28 @@
 16D-LL	.	64ddd-	.
 .	.	64eee-X	.
 .	.	64ddd-	.
-.	.	64ccc-y	.
+.	.	64cccn	.
 16f	.	64ddd-	.
 .	.	64eee-	.
-.	.	64fff-	.
+.	.	64fff	.
 .	.	64ggg-	.
-16A-	.	64aaa--	.
+16A-	.	64aaa-	.
 .	.	64bbb-	.
 .	.	64cccc-	.
 .	.	64dddd-	.
-16f	.	64ffff-y	.
+16f	.	64ffff	.
 .	.	64eeee-	.
 .	.	64dddd-	.
 .	.	64cccc-X	[[
-16c-	.	64aaa--	>
-.	.	64fff-	.
+16c-	.	64aaa-	>
+.	.	64fff	.
 .	.	64ddd-	.
 .	.	64ccc-X	.
 *	*	*X8va	*
 *	*	*X8va	*
 !	!	!LO:TX:a:t=loco.	!
-16FJJ	.	64aa--y	.
-.	.	64ff-y	.
+16FJJ	.	64aa-	.
+.	.	64ff	.
 .	.	64dd-	.
 .	.	64cc-yJ)	]
 *	*	*Xcue	*
@@ -1200,7 +1200,7 @@
 *	*	*tuplet	*
 16dn	.	16bb-'>LL 16gg-'>)	.
 16FJJ	.	32rff	.
-.	.	32ffJJk 32dd-	[
+.	.	32ffJJk 32ddn	[
 =55	=55	=55	=55
 16E-LL	.	(>8aa-L 8ff	.
 16g-	.	.	.
@@ -1211,12 +1211,12 @@
 16e-	.	(>24eee-LL 24gg-	.
 .	.	24ddd- 24ff	.
 16G-JJ	.	.	.
-.	.	24cccnJJ 24ee-)	.
+.	.	24ccc-XJJ 24ee-)	.
 16BB-LL	.	(>24bb-'>LL 24ddn'>	<
 .	.	24bb-'> 24b-'>	.
 16a-	.	.	.
 .	.	24bb-X'> 24bn'>	.
-16B-	.	24bb-'> 24cc-y'>	.
+16B-	.	24bb-'> 24ccn'>	.
 .	.	24bb-'> 24cc#X'>	.
 16a-	.	.	.
 .	.	24bb-'> 24dd'>	.
@@ -1319,21 +1319,21 @@
 .	.	8qee-/	.
 .	.	8qaa-/	.
 *	*	*8va	*
-.	.	8qdd-/	.
-.	.	8qee-/	.
-.	.	8qaa-/	.
-.	.	8qddd-/J)	.
+.	.	8qddd-/	.
+.	.	8qeee-/	.
+.	.	8qaaa-/	.
+.	.	8qdddd-/J)	.
 !	!	!LO:TX:a:t=P:'loco' po przenośniku oktawowym:problem	!
-(>16AA-LL	.	[>4.eee-^<	.
+(>16AA-LL	.	[>4.eeee-^<	.
 16d-	.	.	>
 16E-	.	.	.
 16d-	.	.	.
 16A-	.	.	.
 16E-JJ)	.	.	.
-.	.	(>8qeee-\L]	.
-.	.	8qddd-\	.
-.	.	8qaa-\	.
-.	.	8qee-\	.
+.	.	(>8qeeee-\L]	.
+.	.	8qdddd-\	.
+.	.	8qaaa-\	.
+.	.	8qeee-\	.
 *	*	*X8va	*
 !	!	!LO:TX:a:t=loco.	!
 .	.	8qddd-\	.
@@ -1419,7 +1419,7 @@
 .	16d-	.	.	.
 .	16B--	.	.	.
 *	*Xped	*	*	*
-.	16EJJ)	.	.	]
+.	16E-XJJ)	.	.	]
 *v	*v	*	*	*
 !!LO:LB:g=original
 =65	=65	=65	=65
@@ -1449,41 +1449,41 @@
 16D-LL	.	4.ryy	8r	.
 16f-X	.	.	.	.
 *	*	*	*8va	*
-16B-	.	.	8dd-L	.
+16B-	.	.	8ddd-L	.
 16f-	.	.	.	.
-.	.	.	(>8qbb-/	.
-16d-	.	.	8gnJ)	.
+.	.	.	(>8qbbb-/	.
+16d-	.	.	8ggnJ)	.
 16GnJJ	.	.	.	.
 *	*	*v	*v	*
 =67	=67	=67	=67
 16D-LL	.	8r	.
 16e-	.	.	.
-16An	.	8cc\L	.
+16An	.	8ccc\L	.
 16e-	.	.	.
-.	.	(>8qaa/	.
-16c	.	8g-XJ)	.
+.	.	(>8qaaa/	.
+16c	.	8gg-XJ)	.
 16G-XJJ	.	.	.
 16D-LL	.	8r	.
 16dn	.	.	.
-16A	.	8cc-X^<\L	.
+16A-	.	8ccc-X^<\L	.
 16d	.	.	.
-.	.	(>8qaa-/	.
-16c-X	.	8fJ)	.
+.	.	(>8qaaa-/	.
+16c-X	.	8ffJ)	.
 16FJJ	.	.	.
 =68	=68	=68	=68
 16D-LL	.	8r	.
 16d-	.	.	.
-16Gn	.	8b-^<\L	.
+16Gn	.	8bb-^<\L	.
 16d-	.	.	.
-.	.	(>8qggn/	.
-16B-	.	8enJ)	.
+.	.	(>8qgggn/	.
+16B-	.	8eenJ)	.
 16EnJJ	.	.	.
 16D-LL	.	8r	.
 16d-	.	.	.
-16G-X	.	8b--^<\L	.
+16G-X	.	8bb--^<\L	.
 16d-	.	.	.
-.	.	(>8qgg-X/	.
-16B--	.	8e-XJ)	.
+.	.	(>8qggg-X/	.
+16B--	.	8ee-XJ)	.
 *	*	*X8va	*
 16E-XJJ	.	.	.
 !!LO:LB:g=original
@@ -1597,20 +1597,20 @@
 .	.	56%3eee-JJ 56%3gg-	.
 *	*	*8va	*
 !	!	!LO:TX:a:t=P:note-head-side tuplet number:problem	!
-16DD-LL	.	56%3ffLL 56%3a-	>
-.	.	56%3gg- 56%3b-	.
+16DD-LL	.	56%3fffLL 56%3aa-	>
+.	.	56%3ggg- 56%3bb-	.
 16d-	.	.	.
-.	.	56%3aa- 56%3cc	.
+.	.	56%3aaa- 56%3ccc	.
 16D-	.	.	.
-.	.	56%3bb- 56%3dd-	.
+.	.	56%3bbb- 56%3ddd-	.
 16d-	.	.	.
-.	.	56%3ccc 56%3ee-	.
+.	.	56%3cccc 56%3eee-	.
 16F	.	.	.
-.	.	56%3ddd- 56%3ff	.
+.	.	56%3dddd- 56%3fff	.
 16AA-JJ	.	.	.
-.	.	56%3eee-JJ 56%3gg-	.
+.	.	56%3eeee-JJ 56%3ggg-	.
 =76	=76	=76	=76
-4DD-	.	4fff 4aa-)	.
+4DD-	.	4ffff 4aaa-)	.
 *	*	*X8va	*
 8r	.	8r	.
 !	!	!LO:TX:a:t=loco.	!

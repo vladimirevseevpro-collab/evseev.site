@@ -124,7 +124,7 @@
 =11	=11	=11	=11	=11
 (4c^^	.	2cc^> 2g 2e-	.	.
 4C)	.	.	.	<
-4C' 4CC'	.	2ee#^> 2an 2f#X 2e-	.	.
+4C' 4CC'	.	2ee-^> 2an 2f#X 2e-	.	.
 4C' 4CC'	.	.	.	[[
 !!LO:LB:g=original
 =12	=12	=12	=12	=12
@@ -208,7 +208,7 @@
 .	.	8ggg	.	.
 (8eee-L	.	8eeee-	.	.
 8fff#XJ)	.	8ccccJ	.	.
-4ggg	.	8bbbnL	.	.
+4ggg 4gg	.	8bbbnL	.	.
 .	.	8dddd	.	.
 (4bbn	.	8ggg	.	.
 .	.	8fffJ	.	.
@@ -265,7 +265,7 @@
 =25	=25	=25	=25	=25
 4G 4GG	.	8Bn<L	.	.
 .	.	8d<	.	.
-(8B-L	.	8bn	.	.
+(8BnL	.	8bn	.	.
 !!!SIC@EN: 8B- is missing a flat accidental
 8cJ)	.	8gJ	.	.
 4d 4D	.	8f#XL	.	.
@@ -764,7 +764,7 @@
 (2en 2B- 2G [2D	.	8ccL	.	.	fz
 .	.	8cc#X	.	.	.
 .	.	8een	.	.	.
-.	.	8bbnyJ	.	[	.
+.	.	8bb-J	.	[	.
 !!!SIC@EN: 8bbny is missing a flat accidental
 =74	=74	=74	=74	=74	=74
 !	!	!LO:TX:Bi:t=legato.	!	!	!
@@ -793,7 +793,7 @@
 2een 2b- 2g 2d	.	8cccL	.	.	fz
 .	.	8ccc#X	.	.	.
 .	.	8eeen	.	.	.
-.	.	8bbbJ	.	[	.
+.	.	8bbb-J	.	[	.
 !!!SIC@EN: 8bbb is missing a flat accidental
 *	*	*	*	*v	*v
 =76	=76	=76	=76	=76
@@ -825,7 +825,7 @@
 .	.	8bbb-J	.	.
 !!LO:LB:g=original
 =79	=79	=79	=79	=79
-4aa- 4ff#X 4dd]	.	8aaanL)	.	.
+4aan 4ff#X 4dd]	.	8aaanL)	.	.
 !!!SIC@EN: 4aa- is missing a natural accidental
 .	.	(8ddd	.	.
 4r	.	8eee-X	.	.
@@ -1051,7 +1051,7 @@
 *	*	*ped	*	*	*
 4G'\ 4GG'\	.	8an`L 8c#X	2ryy	.	.
 .	.	8en	.	.	.
-4A-' 4G'	.	8cc#X` 8a	.	.	.
+4An' 4G'	.	8cc#X` 8a	.	.	.
 !!!SIC@EN: 4A- is missing a natural accidental
 *	*	*Xped	*	*	*
 .	.	.	.	.	.
@@ -1588,7 +1588,7 @@
 .	.	.	8ffJ	.	.
 (8b-L	.	8ff	8ddL	.	.
 8a-XJ	.	8ryy	8b-J	.	.
-8gL	.	8gg	8ee-L	.	.
+8g-L	.	8gg-	8ee-L	.	.
 !!!SIC@EN: 8g and 8gg are missing flat accidentals
 8f	.	8ryy	8b-J	.	.
 8e-	.	8bb-L	8gg-	.	.
@@ -1602,7 +1602,7 @@
 8FL	.	8ff	8dd-XL	.	.
 8E-	.	8ryy	8a-J	.	.
 8D-X	.	8aa-L	8ff	.	.
-8CnJ	.	8ddd-XJ	8ryy	.	.
+8C-J	.	8ddd-XJ	8ryy	.	.
 !!!SIC@EN: 8Cn should have a flat accidental
 !!LO:LB:g=original
 =152	=152	=152	=152	=152	=152
@@ -2486,7 +2486,7 @@
 *^	*	*	*	*	*
 4rA	2C	.	8ccL	4.b-]	.	<
 .	.	.	8dd	.	.	.
-4c 4A- 4F	.	.	8cc	.	.	.
+4c 4An 4F	.	.	8cc	.	.	.
 !!!SIC@EN: 4A- should have a natural accidental
 .	.	.	8ffJ	2an	.	.
 4rA	2C#X	.	8b-L	.	.	.
@@ -2505,12 +2505,12 @@
 .	.	8ffJ)	.	.	.
 !	!	!	!	!	!LO:DY:b=2
 !	!	!	!	!	!LO:DY:rj
-2c 2En	.	(8eenL	2b 2g	.	fz
+2c 2En	.	(8eenL	2b- 2g	.	fz
 !!!SIC@EN: 2b should have a flat accidental
 .	.	.	.	.	<
 .	.	8cc	.	.	.
 .	.	8ee	.	.	.
-.	.	8bbnyJ)	.	.	.
+.	.	8bb-J)	.	.	.
 !!!SIC@EN: there should be 8bb- instead of 8bbny
 *	*	*v	*v	*	*
 =237	=237	=237	=237	=237
@@ -2962,7 +2962,7 @@
 4r	.	(8cL	2.ryy	.	.
 .	.	8c#XJ	.	.	.
 2r	.	8dL	.	.	.
-.	.	8eny	.	.	.
+.	.	8e-	.	.	.
 !!!SIC@EN: 8eny is missing a flat accidental
 .	.	8en	.	.	.
 .	.	8fJ	.	.	.
@@ -3015,7 +3015,7 @@
 4r	.	8ddd-X	.	.
 .	.	8cccJ	.	.
 2aa- 2ff [2cc	.	8bbnL	.	.
-.	.	8ddd-	.	.
+.	.	8dddn	.	.
 !!!SIC@EN: 8ddd- is missing a natural accidental
 .	.	8fff	.	.
 .	.	8bbbnJ	.	.
@@ -3197,7 +3197,7 @@
 8CC	.	.	4F 4D	.	.
 8DD-XJ	.	.	.	.	.
 8CCL	.	.	2G 2E	.	.
-8BBB	.	.	.	.	.
+8BBB-	.	.	.	.	.
 !!!SIC@EN: 8BBB is missing a flat accidental
 8GGG	.	.	.	.	.
 8AAA-J	.	.	.	.	.
@@ -3755,7 +3755,7 @@
 *	*	*^	*	*	*	*	*
 !	!	!	!	!	!	!LO:TX:a:Bi:t=loco.	!	!
 !	!	!	!	!	!	!LO:TX:a:t=P:'loco.' starts before the notes:problem	!	!
-4rc	(1D	2ryy	2.ryy	.	2ryy	(8aa-L 8ff	.	>
+4rc	(1D-	2ryy	2.ryy	.	2ryy	(8aa-L 8ff	.	>
 !!!SIC@EN: 1D is missing a flat accidental
 .	.	.	.	.	.	8ee-	.	.
 2.A-	.	.	.	.	.	8dd-X	.	]

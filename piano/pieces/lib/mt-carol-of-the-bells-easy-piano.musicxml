@@ -94,7 +94,7 @@
           <sign>G</sign>
           <line>2</line>
           </clef>
-        </attributes>
+        </attributes><sound tempo="160"/>
       <note default-x="75.38" default-y="-15.00">
         <pitch>
           <step>C</step>

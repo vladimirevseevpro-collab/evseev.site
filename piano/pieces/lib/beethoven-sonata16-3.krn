@@ -14,7 +14,7 @@
 *k[f#]	*k[f#]	*
 *G:	*G:	*
 *M4/4	*M4/4	*
-*MM160	*MM160	*
+*MM160	*MM160	*MM160
 .	(8eeq	.
 2r	(8ddL)	p
 .	8cc#	.
@@ -48,12 +48,12 @@
 .	.	8eeJ)	.	]
 =5	=5	=5	=5	=5
 4cn	1D_	4dd'/	4ryy	.
-4B	.	(4d	2.d	.
+4B	.	(4d	[2.d	.
 4c	.	4e	.	.
 4A	.	4f#	.	.
 !!LO:LB:g=original
 =6	=6	=6	=6	=6
-4B	1D]	2g	[1d	.
+4B	1D]	2g	1d_	.
 4G	.	.	.	.
 4F#	.	8bL	.	>
 .	.	8a	.	.
@@ -139,7 +139,7 @@
 4D'/	4ryy	12r	.
 .	.	12bbL	f
 .	.	12cccJ	.
-(4DD	2.DD	12dddL	.
+(4DD	[2.DD	12dddL	.
 .	.	12ccc	.
 .	.	12bbJ	.
 *	*	*Xtuplet	*
@@ -150,7 +150,7 @@
 .	.	12bb	.
 .	.	12aaJ	.
 =18	=18	=18	=18
-2GG	[1DD	12bbL	.
+2GG	1DD_	12bbL	.
 .	.	12gg	.
 .	.	12aaJ	.
 .	.	12bbL	.
@@ -584,7 +584,7 @@
 .	4FF#	12AL	.
 .	.	12F#	.
 .	.	12dJ	.
-2AA_	4GG	12r	sf
+[2AA	4GG	12r	sf
 .	.	12aL<	.
 .	.	12bJ	.
 .	4EE	12cc#L	.
@@ -1588,7 +1588,7 @@
 12dJ	.	.
 =133	=133	=133
 12C'L	4dd 4ddd)	.
-12e	.	.
+12d	.	.
 12DJ	.	.
 12dL	4d\ (4dd\	.
 12D	.	.
@@ -1678,7 +1678,7 @@
 12dL	4g 4gg	.
 12D	.	.
 12dJ	.	.
-12DD'L	4cc#y 4ccc#y	.
+12DD'L	4cc 4ccc	.
 12d	.	.
 12DJ	.	.
 12dL	4a 4aa	.
@@ -1821,7 +1821,7 @@
 4GG	.	12ddL	.
 .	.	12b	.
 .	.	12aJ	.
-4C#	2ryy	12gL	.
+4C#	2DD	12gL	.
 .	.	12ee	.
 .	.	12dd#J	.
 4AA	.	12eeL	.
@@ -2639,8 +2639,10 @@
 8G)	.	4r	.
 8rA	.	.	.
 !LO:TX:i:a:t=m.d.	!	!	!
+*rh	*	*	*
 (4G	.	2r	.
 4F#	.	.	.
+*Xrh	*	*	*
 =210	=210	=210	=210
 4Fn	[1DD	4r	.
 4En)	.	8r	.
@@ -2781,6 +2783,7 @@
 2r	2r	.
 =227	=227	=227
 !!!OMD: Adagio
+*MM72	*MM72	*MM72
 *	*^	*
 2r	2r	2.ryy	.
 4r	(>8bL	.	p
@@ -2799,6 +2802,7 @@
 2r	2r	.
 =230	=230	=230
 !!!OMD: Tempo 1<sup>0</sup>
+*MM160	*MM160	*MM160
 1r	2r	.
 .	(8eeq	.
 .	(8ddL)	p
@@ -2816,6 +2820,7 @@
 2r	2r	.
 =233	=233	=233
 !!!OMD: Adagio
+*MM72	*MM72	*MM72
 *	*^	*
 2r	2r	2.ryy	.
 4r	(>8bL	.	p
@@ -2836,6 +2841,7 @@
 1BB: 1D: 1G: 1B:	1d: 1g: 1dd:	sf
 =237	=237	=237
 !!!OMD: Tempo I<sup>0</sup>
+*MM160	*MM160	*MM160
 *	*^	*
 2r	2r	2.ryy	.
 4r	(>8bL	.	p
@@ -2872,6 +2878,7 @@
 .	8ccc#	.
 .	8dddJ)	.
 =244	=244	=244
+*MM264	*MM264	*MM264
 *	*^	*
 1DD_TTT 1AA_	(8eeL	4f#	.
 .	8dd	.	.

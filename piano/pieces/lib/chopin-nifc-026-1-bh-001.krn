@@ -16,6 +16,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *c#:	*c#:	*
 *M3/4	*M3/4	*
+*MM96	*MM96	*MM96
 =1	=1	=1
 !	!	!LO:DY:rj
 32C#KKL 32CC#	(>32c#KKL	ff<
@@ -625,6 +626,7 @@
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]	*
 *	*^	*
 *ped	*	*	*
+*MM76	*MM76	*MM76	*MM76
 !LO:TX:b:t=P:problem:znak pedalizacji przed nutą 	!	!	!
 !LO:TX:a:i:t=con anima.	!LO:TX:a:Bi:t=Meno mosso.	!	!
 8DD-L	(>2ff	8r	.
@@ -1044,6 +1046,7 @@
 8AA- 8AAA-	8eenJ 8cc	8g-J 8e-	[[
 =82	=82	=82	=82
 *ped	*	*	*
+*MM96	*MM96	*MM96	*MM96
 !LO:TX:t=P:znak pedalizacji przed nutą:problem	!	!	!
 !	!LO:TX:a:Bi:t=a Tempo.	!	!
 8DD-L 8DDD-)/	2ff	8dd-L 8f	<
@@ -1141,20 +1144,20 @@
 *ped	*	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
 *	*Xtuplet	*Xtuplet	*	*
-8AAA-L\	[>8cccL	24r	.	.
+8AAA-L\	>8cccL	24r	.	.
 .	.	24ccL	>	.
 .	.	24gg-XJ	.	.
-8g-J 8e- 8A-	24ccc]L	8gg-_<	.	.
+8g-J 8e- 8A-	24cccL	8gg-_<	.	.
 .	24ddd-	.	.	.
 *Xped	*	*	*	*
 .	24cccJJ	.	.	.
 *	*Xtuplet	*	*	*
 *ped	*	*	*	*
 !LO:TX:t=P:mixed beam:problem	!	!	!	!
-8AA-'<L	[>8bb-L	24gg-LL]	.	>
+8AA-'<L	>8bb-L	24gg-LL]	.	>
 .	.	24cc	.	.
 .	.	24gg-J	.	.
-8g-J 8e- 8A-	24bb-]L	(<8gg-J]	.	.
+8g-J 8e- 8A-	24bb-L	(<8gg-J]	.	.
 .	24ccc	.	.	.
 .	24bb-JJ	.	.	.
 *ped	*	*	*	*

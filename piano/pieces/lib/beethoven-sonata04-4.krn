@@ -208,12 +208,14 @@
 .	.	16G 16B-	.
 !	!	!LO:TX:a:i:t=m.g.	!
 !	!	!	!LO:DY:a:rj
+*	*lh	*	*
 .	8ee-	16G 16B-	p
 .	.	16G 16B-JJ	.
 =18	=18	=18	=18
 4ryy	(8ee-L	16A-LL>	.
 .	.	16A-	.
 .	8ddJ)	16A-	.
+*	*Xlh	*	*
 .	.	16A-JJ	.
 32GGGLLL	4ryy	16G 16B-LL	.
 32BBB-	.	.	.
@@ -230,16 +232,20 @@
 .	16A- 16B-	.
 8DJ)	16A- 16B-	.
 .	16A- 16B-JJ	.
+*rh	*	*
 16F 16A- 16BnLL>	8r	.
 16F 16A- 16B	.	.
 !	!LO:TX:a:i:t=m.g.	!LO:DY:a:rj
+*	*lh	*
 16F 16A- 16B	8dd/	p
 16F 16A- 16BJJ	.	.
 =20	=20	=20
 16F 16G 16B-LL>	(>8ddL>	.
 16F 16G 16B-	.	.
 16E- 16G 16c	8ee-J)	.
+*	*Xlh	*
 16E- 16G 16cJJ	.	.
+*Xrh	*	*
 32r	16G 16c 16e-LL	.
 !	!	!LO:DY:b=2:rj
 32GGGLLL	.	f
@@ -1210,9 +1216,11 @@
 *>C2	*>C2	*>C2
 *	*^	*
 !	!	!LO:DY:b:i:t=m.g.	!
+*	*	*lh	*
 2ryy	4raa	32cLLL	.
 .	.	32e-	.
 .	.	32g	.
+*	*	*Xlh	*
 !	!	!LO:TX:a:i:t=m.d.	!
 .	.	32ccJJJ	.
 .	.	32ddLLL	.
@@ -1220,6 +1228,7 @@
 .	.	32bn	.
 .	.	32ccJJJ	.
 !	!	!	!LO:DY:rj
+*	*	*lh	*
 .	32ccLLL	32A-LLL	ff
 .	32ff	32c	.
 .	32aa-	32f	.
@@ -1228,6 +1237,7 @@
 .	32ccc	32a-	.
 .	32bbn	32g	.
 .	32cccJJJ	32a-JJJ	.
+*	*	*Xlh	*
 *	*v	*v	*
 !!LO:LB:g=original
 =92	=92	=92
@@ -1516,6 +1526,7 @@
 4r	8rff	16G 16B-LL	.
 .	.	16G 16B-	.
 !	!	!	!LO:DY:a:rj
+*	*lh	*	*
 .	8ee-	16G 16B-	p
 .	.	16G 16B-JJ	.
 =114	=114	=114	=114
@@ -1547,6 +1558,7 @@
 4ryy	(8eenL	16G 16B- 16cLL	.
 .	.	16G 16B- 16c	.
 .	8ffJ)	16A- 16c	.
+*	*Xlh	*	*
 .	.	16A- 16cJJ	.
 32r	4ryy	16A- 16cLL	.
 !	!	!	!LO:DY:b=2:rj

@@ -10,6 +10,7 @@
 *clefF4	*clefG2
 *k[]	*k[]
 *M3/4	*M3/4
+*MM54	*MM54
 =1	=1
 *^	*^
 8rc	4C	2dd	2.e
@@ -385,7 +386,7 @@
 .	32qqqb-_ [32qqqeeJJJ
 [2.CC [2.C 2.B-_ 2.d_ 2.e_ 2.g_	2.b-_ 2.ee_ [2.bb-
 =36	=36
-2.CC] 2.C] 2.B-] 2. d] 2.e] 2.g]	2.b-] 2.ee] 2.bb-]
+2.CC] 2.C] 2.B-] 2.d] 2.e] 2.g]	2.b-] 2.ee] 2.bb-]
 ==	==
 *-	*-
 !!!system-decoration: {(s1,s2)}

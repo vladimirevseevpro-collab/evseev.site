@@ -1663,7 +1663,7 @@
 12AL	12ffL	.
 12c	12cc	.
 12fJ	12aJ	.
-12cL	12eeL	.
+12cL	12ccL	.
 12A	12ff	.
 12FJ	12aaJ	.
 12B-L	12ggL	.
@@ -1707,7 +1707,7 @@
 12BBB- 12BB-L	4b- 4ddn 4ff	.
 12FF	.	.
 12DDnJ	.	.
-12GGL	2f	.
+12FFL	2f	.
 12BB-	.	.
 12DnJ	.	.
 12CL	.	.
@@ -1738,7 +1738,7 @@
 .	[12F 12A-_>	12dd	.
 .	[12BB- 12F_< 12A-J_	12ffJ	.
 2B-_	2BB-_ 2F_ 2A-_	12aa-L	.
-.	.	12ee	.
+.	.	12dd	.
 .	.	12ccc-J	.
 .	.	12ddL	.
 .	.	12cc-X	.
@@ -1765,8 +1765,8 @@
 12G-] [12B-J	.	12b-J	.
 4B-_	12E-] [>12G-L	12ee-L	.
 .	[12E- 12G-_>	12gg-	.
-.	[12BB- 12E-] 12G-J_<	12bb-J	.
-2G-_ 2B-_	2BB-_ [2E-	12gg-L	.
+.	[12BB- 12E-_ 12G-J_<	12bb-J	.
+2G-_ 2B-_	2BB-_ _2E-	12gg-L	.
 .	.	12ee-	.
 .	.	12eee-J	.
 .	.	12ee-L	.
@@ -1881,8 +1881,8 @@
 12G] [12cJ	.	12ee-J	.
 4c_	12E-] [12GL	12ggL	.
 .	[12E- 12G_	12ccc	.
-.	[12C 12E-] 12GJ_	12eee-J	.
-2c_	2C_ [2E- 2G_	12ggL	.
+.	[12C 12E-_ 12GJ_	12eee-J	.
+2c_	2C_ _2E- 2G_	12ggL	.
 .	.	12ee-	.
 .	.	12eee-J	.
 .	.	12ee-L	.
@@ -2870,7 +2870,7 @@
 =205	=205	=205	=205
 *	*	*Xtuplet	*
 !	!	!	!LO:DY:rj
-4E	4C	12e' 12g' 12cc'L<	p
+4E	4C	12c' 12e' 12cc'L<	p
 .	.	12dd'	.
 .	.	12ee'J	.
 4r	4r	12ff'L	.
@@ -3834,7 +3834,7 @@
 4bz/)	16ffLL]	.
 .	16dd#	.
 .	16ee	.
-.	16ff#JJ	.
+.	16ffJJ	.
 16aLL	16ggLL	.
 16g	16aa	.
 16f	16bb	.

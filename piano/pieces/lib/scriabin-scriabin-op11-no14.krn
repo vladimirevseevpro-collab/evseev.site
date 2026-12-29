@@ -11,6 +11,7 @@
 *k[b-e-a-d-g-c-]	*k[b-e-a-d-g-c-]
 *e-:	*e-:
 *M15/8	*M15/8
+*MM168	*MM168
 8BBB- 8BB-	8r
 =1	=1
 *	*^
@@ -196,9 +197,9 @@
 .	.	8b-J 8bb-	.
 4C-_ 4c-_	8AnL 8e-	8an 8ee- 8aan	8rc
 .	8e-J	8ee- 8eee-	8rc
-4.C-_ 4.c-_	[4e-	8ee- 8eee-	8rc
+4.C-_ 4.c-_	4e-	8ee- 8eee-	8rc
 .	.	8ee-L	4ee-
-.	8A-X 8e-]	8a-XJ 8aa-X	.
+.	8A-X 8e-	8a-XJ 8aa-X	.
 8C-L] 8c-]	4Gn 4e-	4gn 4ee- 4ggn	4rc
 8C-J 8c-	.	.	.
 [4.C- [4.c-	4rEE	8raa	8rc
@@ -303,10 +304,10 @@
 .	8A-J 8c- 8e-	.
 8GG-L] 8G-]	4D 4A- 4c- 4d	4rEE
 8FFJ 8F	.	.
-[4.FF-X 4.F-X	8rc	8rEE
+[4.FF-X [4.F-X	8rc	8rEE
 .	8A-L	4A-
 .	8dJ 8a-	.
-8FF-L] 8F-	4D 4A- 4d	4rEE
+8FF-L] 8F-]	4D 4A- 4d	4rEE
 8FFnJ 8Fn	.	.
 *	*clefG2	*
 =19	=19	=19

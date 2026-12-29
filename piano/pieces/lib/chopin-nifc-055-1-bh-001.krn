@@ -16,6 +16,7 @@
 *k[b-e-a-d-]	*k[b-e-a-d-]	*
 *f:	*f:	*
 *M4/4	*M4/4	*
+*MM76	*MM76	*MM76
 *met(c)	*met(c)	*
 4r	(>[>4cc	.
 !	!LO:TX:b:t=P:'PIANO.' po lewej stronie akolady:problem	!
@@ -543,6 +544,7 @@
 .	16fJk	.	.
 *	*v	*v	*
 =48	=48	=48
+*MM104	*MM104	*MM104
 *Xtuplet	*	*
 !	!LO:TX:a:Bi:t=più mosso	!
 4c 4F\	4f 4A-)	.
@@ -857,12 +859,13 @@
 4f> 4Bn>\	4GG	.	.
 .	.	8.g	.
 16en>;> 16B-X>\	16CC);>	.	.
-16rc>	16r	16cc/)	.
+16rc>	16r	[16cc/)	.
 *v	*v	*	*
 =73	=73	=73
+*MM76	*MM76	*MM76
 !	!LO:TX:a:B:t=tempo 1.	!
 *ped	*	*
-4FF'<	(>4cc	p
+4FF'<	(>4cc]	p
 *Xped	*	*
 4f'> 4A-	4ff	.
 *ped	*	*
@@ -877,13 +880,13 @@
 4a-'> 4c	8.cc	.
 .	16dd-Jk	.
 *ped	*	*
-4EEn'<	2cc	.
+4EEn'<	[2cc	.
 4g'> 4c 4B-X	.	.
 *Xped	*	*
 !!LO:LB:g=original
 =75	=75	=75
 *ped	*	*
-4FF'<	4cc)	.
+4FF'<	4cc)]	.
 4f'> 4c 4A-	(>12eenL\	.
 *Xped	*	*
 .	12gg	.
@@ -910,6 +913,7 @@
 4g'> 4c 4B-X	.	.
 *Xped	*	*
 =77	=77	=77
+*MM100	*MM100	*MM100
 *ped	*	*
 4FF'<	4cc]	.
 *clefG2	*	*
@@ -1180,7 +1184,7 @@
 !!LO:LB:g=original
 =93	=93	=93
 *	*8va	*
-1AnX] 1C] 1FF]	12cccL	.
+1AnX_ 1C_ 1FF_	12cccL	.
 .	12fff	.
 .	12aaanJ	.
 .	12ccccL	.
@@ -1193,7 +1197,7 @@
 .	12ggg	.
 .	12aaaJ	.
 =94	=94	=94
-[>1AnX [<1C [<1FF	12fffL	.
+_>1AnX _<1C _<1FF	12fffL	.
 .	12aaan	.
 .	12ccccJ	.
 .	12ffffL	.

@@ -15,6 +15,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *E-:	*E-:	*
 *M3/4	*M3/4	*
+*MM210	*MM210	*MM210
 *>[A,B,B1,B,B2,C,D,D1,D,D2,E,F,F1,F,F2,G,G1,G,G2,H]	*>[A,B,B1,B,B2,C,D,D1,D,D2,E,F,F1,F,F2,G,G1,G,G2,H]	*
 =1	=1	=1
 *>A	*>A	*
@@ -229,10 +230,10 @@
 4E-	(>4fff^<	.
 *clefG2	*	*
 !LO:TX:b:t=P:błąd w druku? (4e-X zamiast 4d-):problem	!	!
-4g 4e-X 4d	8eee-L	.
+4g 4e-X 4d-	8eee-L	.
 .	8ddd-XJ	.
 *Xped	*	*
-4g 4e- 4d	4gg)	.
+4g 4e- 4d-	4gg)	.
 =29	=29	=29
 4A-	(>4bb-^<	.
 4a- 4e- 4c	8aa-L	.
@@ -1151,7 +1152,7 @@
 *ped	*	*
 4G-	4bb-'> 4gg-'>)	.
 4b- 4g- 4d-	4r	.
-4b- 4g- 4d-	4dd-'> 4b-'>	.
+4b- 4g- 4d-	4ddd-'> 4bb-'>	.
 =163	=163	=163
 *	*8va	*
 4G-	2.ggg-^^> 2.bb-	.
@@ -1622,7 +1623,7 @@
 4a- 4f 4B-	4aa- 4ff)	.
 =228	=228	=228
 4E-	2bb-^^> 2gg 2dd-X	.
-4g 4e- 4B-	.	.
+4g 4d- 4B-	.	.
 4En	8bb-L 8gg 8dd-	.
 .	8bb-'>J 8gg'> 8dd-'>	.
 !!LO:LB:g=original
@@ -1973,22 +1974,22 @@
 .	.	8fJ	.
 4G 4E- 4BB-	.	4e-)	.
 =281	=281	=281	=281
-4EE-	8cc-'<L	8d	.
-.	8cc-'<	8ryy	.
-4A- 4F 4BB-	8cc-'<	2ryy	.
-.	8cc-'<	.	.
-4A- 4F 4BB-	8cc-'<	.	.
-.	8cc-'<J	.	.
+4EE-	8cc'<L	8d	.
+.	8cc'<	8ryy	.
+4A- 4F 4BB-	8cc'<	2ryy	.
+.	8cc'<	.	.
+4A- 4F 4BB-	8cc'<	.	.
+.	8cc'<J	.	.
 *	*v	*v	*
 =282	=282	=282
 4EE-	(<8ccL	.
 .	8b-	.
-4G 4BB-	8g	.
+4G 4E- 4BB-	8g	.
 .	8e-J	.
-4G 4BB-	4B-)	.
+4G 4E- 4BB-	4B-)	.
 =283	=283	=283
 *	*^	*
-4EE-	8cc-'<XL	8d-	.
+4EE-	8cc-'<XL	8d	.
 .	8cc-'<	8ryy	.
 4A- 4F 4BB-	8cc-'<	2ryy	.
 .	8cc-'<	.	.

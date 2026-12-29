@@ -13,7 +13,7 @@
 *k[f#c#g#d#]	*k[f#c#g#d#]	*
 *E:	*E:	*
 *M2/4	*M2/4	*
-*MM144	*MM144	*
+*MM100	*MM100	*MM100
 *	*^	*
 !	!LO:TX:a:i:t=sempre legato	!	!LO:DY:t=%s dolce
 8r	4g#	(16g#LK	p
@@ -97,7 +97,7 @@
 !!LO:LB:g=original
 =9||	=9||	=9||
 *M3/4	*M3/4	*
-*MM50	*MM50	*
+*MM26	*MM26	*MM26
 *^	*	*
 !!LO:TX:a:B:t=Adagio expressivo
 .	.	[[32qanLLL	.
@@ -203,10 +203,12 @@
 .	(<48F##<LLL	.
 .	48D#<	.
 .	48AA#<JJJ)	.
+*	*lh	*
 8.ryy	64DD#<LLLL<	.
 .	64FF##<	.
 .	64AA#X<	.
 .	64D#<JJJJ	.
+*	*Xlh	*
 !	!LO:TX:a:i:t=m.d.	!
 .	64F##X<LLLL>	.
 .	64A#X<	.
@@ -325,7 +327,7 @@
 =16||	=16||	=16||
 !!LO:TX:a:B:t=Tempo 1º
 *M2/4	*M2/4	*
-*MM144	*MM144	*
+*MM100	*MM100	*MM100
 *^	*	*
 !	!	!LO:TX:c:i:t=dolce	!
 (16d#LK	4d#	8bb')	.
@@ -430,7 +432,7 @@
 16D#JJ)	.	.	.
 !!LO:LB:g=original
 =27	=27	=27	=27
-8r	4g#	(16d#LK	.
+8r	4B 4g#	(16d#LK	.
 .	.	8.G#J)	.
 (16GG#LL	.	.	.
 16D#JJ)	.	.	.
@@ -537,7 +539,7 @@
 .	.	8.cc#J)	.
 (16BBBLL	.	.	.
 16BBJJ)	.	.	.
-8r	4bb 4eee 4ff#	(16ff#LK	sfp
+8r	4bb 4ddd# 4ff#	(16ff#LK	sfp
 .	.	8.dd#J)	.
 (16BLL	.	.	.
 16BBJJ)	.	.	.
@@ -613,8 +615,8 @@
 16F#JJ)	.	.	.
 8r	4bbb 4eee#	(16eee#LK	.
 .	.	8.bbJ)	.
-(16C##LL	.	.	.
-16CC##JJ)	.	.	.
+(16C#LL	.	.	.
+16CC#JJ)	.	.	.
 !!LO:LB:g=original
 =47	=47	=47	=47
 8r	4bbb 4fff#	(16fff#LK	.
@@ -718,7 +720,7 @@
 !!LO:LB:g=original
 =57||	=57||	=57||
 *M3/4	*M3/4	*
-*MM50	*MM50	*
+*MM23	*MM23	*MM23
 *^	*^	*
 *clefG2	*	*	*	*
 .	.	.	[[32qddnLLL	p <
@@ -793,10 +795,12 @@
 .	48D<	.
 .	48BB<JJJ)	.
 !	!LO:TX:b=2:i:t=m.g.	!
+*	*lh	*
 16r>	64GG<LLLL	.
 .	64BB<	.
 .	64D<	.
 .	64F<JJJJ	.
+*	*Xlh	*
 !	!LO:TX:a:i:t=m.d.	!
 16r	64GLLLL	.
 .	64B	.
@@ -965,7 +969,7 @@
 .	8eeeJ)	.
 =65||	=65||	=65||
 *M2/4	*M2/4	*
-*MM152	*MM152	*
+*MM100	*MM100	*MM100
 *	*^	*
 4r	4ryy	(8bbL	.
 .	.	8bb#J)	.

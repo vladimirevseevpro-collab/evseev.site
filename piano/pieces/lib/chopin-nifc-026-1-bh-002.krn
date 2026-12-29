@@ -16,6 +16,7 @@
 *k[b-e-a-d-g-c-]	*k[b-e-a-d-g-c-]	*
 *e-:	*e-:	*
 *M3/4	*M3/4	*
+*MM88	*MM88	*MM88
 *	*	*
 =1	=1	=1
 (<16BB-LL<	(>16B-<LL	pp
@@ -386,13 +387,13 @@
 8dnL 8Bn 8En	8een'\L 8g#X\ 8en\	.
 !	!LO:TX:t=cresc. _:problem:dynamics with extention lines	!
 !	!	!LO:HP:i:t=cresc.
-16e-'L 16d 16B 16E	16ee'L 16ddn 16g#	<
-16e-'JJ 16d 16B 16E	16ee'JJ 16dd 16g#	.
-8e-'L 8d 8B 8E	16ff#X'LL 16dd 16g#	.
+16en'L 16d 16B 16E	16ee'L 16ddn 16g#	<
+16en'JJ 16d 16B 16E	16ee'JJ 16dd 16g#	.
+8en'L 8d 8B 8E	16ff#X'LL 16dd 16g#	.
 .	16ee' 16dd 16g#	.
-16e-'L 16d 16B 16E	16aan' 16ee 16dd 16an	.
-16e-'JJ 16d 16B 16E	16bbn'JJ 16ee 16dd 16bn	.
-8e-'L 8c#X 8An	8ccc#X'L 8ee 8cc#X	.
+16en'L 16d 16B 16E	16aan' 16ee 16dd 16an	.
+16en'JJ 16d 16B 16E	16bbn'JJ 16ee 16dd 16bn	.
+8en'L 8c#X 8An	8ccc#X'L 8ee 8cc#X	.
 8An'J 8AAn	8aa'J 8a	.
 =31	=31	=31
 (<8AAnL 8AAAn	(>8aanL 8an	.
@@ -418,7 +419,7 @@
 .	16ccc' 16ee 16cc	.
 16c'L 16B- 16G 16C	16fff' 16aan 16ff	.
 16c'JJ 16B- 16G 16C	16gggn'JJ 16bb- 16ggn	.
-8c'L 8An 8F	8aaa-'L 8ccc 8aan	.
+8c'L 8An 8F	8aaan'L 8ccc 8aan	.
 8F'J 8FF	8fff'J 8aa 8ff	[
 =33	=33	=33
 *^	*	*
@@ -536,12 +537,12 @@
 *	*^	*
 2.F	4rdd	2.f^<	.
 .	(>4b- 4d-	.	p
-.	4an 4cn	.	.
+.	[4an [4cn	.	.
 =42	=42	=42	=42
 !	!	!	!LO:HP:a
 !	!LO:TX:a:t=dim. _:problem:dynamics with extention lines	!	!
 !	!	!LO:TX:t=P:problem:note position	!LO:HP:i:t=dim.
-2.En	(>4a 4c)	2.en^<	>
+2.En	(>4a] 4c)]	2.en^<	>
 .	4a 4c	.	.
 .	4g#X 4Bn	.	]]
 =43	=43	=43	=43
@@ -819,7 +820,7 @@
 8cc-^> 8g-J	.	.	.
 8d-XL	4d-X\	(>16ccc-LL]	.
 .	.	16bb-	.
-8b-J 8g- 8en	.	16bb-	.
+8b-J 8gn 8en	.	16bb-	.
 .	.	16fff-XJJ	.
 =67	=67	=67	=67
 8c-L	4c-	16fff-XLL	<
@@ -853,6 +854,7 @@
 !!LO:PB:g=original
 =69||	=69||	=69||
 *k[f#c#g#d#a#]	*k[f#c#g#d#a#]	*
+*MM72	*MM72	*MM72
 !	!LO:TX:a:B:t=Meno mosso.	!
 !	!LO:TX:i:t=sotto voce.	!
 4BB	4f#' 4d# 4B	.
@@ -1050,10 +1052,10 @@ N[>2F#^>	4A#	4cc# 4e	.
 8An'L 8BB	8f#L 8d# 8B	.
 8A'J 8BB	8d#J 8B	.
 8r	8r	.
-8BB\	(>8d# 8B< 8A#<	.
+8BB\	(>8d# 8B< 8A<	.
 8BBL< 8EE	8eL 8B< 8Gn<	.
-16.BBL 16.EE	16.d#L 16.B< 16.G#y<	.
-32BBJJk 32EE	32c#JJk 32B< 32G#y<	.
+16.BBL 16.EE	16.d#L 16.B< 16.Gy<	.
+32BBJJk 32EE	32c#JJk 32B< 32Gy<	.
 =91	=91	=91
 8BBL 8BBB	8d#<'>L 8B< 8F#<	.
 8BBJ 8BBB	8B<'>J 8F#< 8D#<)	.
@@ -1199,6 +1201,7 @@ N[>2F#^>	4A#	4cc# 4e	.
 2.BB-\ 2.DDn\;<	2.Fn</;> 2.B-X</)	[
 =105||	=105||	=105||
 *k[b-e-a-d-g-c-]	*k[b-e-a-d-g-c-]	*
+*MM88	*MM88	*MM88
 !	!LO:TX:a:B:t=Tempo.	!
 (<16BB-LL<	(>16B-<LL	pp
 16C-	16c-<	.
@@ -1566,7 +1569,7 @@ N[>2F#^>	4A#	4cc# 4e	.
 8e'L 8d 8B 8E	16ff#XLL 16dd 16g#	.
 .	16ee 16dd 16g#	.
 16e'L 16d 16B 16E	16aan 16ee 16dd 16an	.
-16e'JJ 16d 16B 16E	16bb-JJ 16ee 16dd 16bn	.
+16e'JJ 16d 16B 16E	16bbnJJ 16ee 16dd 16bn	.
 8e'L 8c#X 8An	8ccc#X'L 8ee 8cc#X	.
 8A'J 8AAn	8aa'J 8a	.
 =135	=135	=135
@@ -1931,7 +1934,7 @@ N[>2F#^>	4A#	4cc# 4e	.
 =166	=166	=166	=166
 8AnL	4An/	16gg-LL	.
 .	.	16ff	.
-8f\J 8e- 8c\	.	16ff	.
+8f\J 8e-	.	16ff	.
 .	.	16ccnJJ)	.
 8A-XL	4A-X/	[>4cc-X^<\	.
 8f\J 8dn\	.	.	.
@@ -2048,6 +2051,7 @@ N[>2F#^>	4A#	4cc# 4e	.
 .	16f	.
 .	16e-JJ	.
 =175	=175	=175
+*MM50	*MM50	*MM50
 *	*	*
 !	!LO:TX:i:t=lento.	!
 4r	16e-LL	.

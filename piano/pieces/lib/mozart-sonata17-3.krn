@@ -578,8 +578,8 @@
 .	.	24ccc#JJ	.
 !	!	!LO:TUP:a	!
 .	8g#J)	24bbLL	.
-.	.	24ddd	.
-.	.	24eee#JJ	.
+.	.	24ddd#	.
+.	.	24eeeJJ	.
 =55	=55	=55	=55
 *	*	*Xtuplet	*
 4cc#	(8f#L	24aaLL	.
@@ -1451,9 +1451,9 @@
 8F#'	24aLL	.
 .	24f#	.
 .	24aJJ	.
-8E'J	24eLL	.
-.	24g	.
-.	24eJJ	.
+8E'J	24gLL	.
+.	24e	.
+.	24gJJ	.
 =135	=135	=135
 8D	8f#)	.
 8r	(24aaLL	.
@@ -1685,8 +1685,8 @@
 .	.	(24ggLL	.
 .	.	24ff#JJ)	.
 4B	8G	24r	.
-.	.	(24ggLL	.
-.	.	24ff#JJ)	.
+.	.	(24ff#LL	.
+.	.	24eeJJ)	.
 .	8G#J	24r	.
 .	.	(24eeLL	.
 .	.	24ddJJ)	.
@@ -1767,9 +1767,9 @@
 24ryy	24cc#/ (>24ee/	.
 24ryy	24dd/ 24ff#/)	.
 (<24ALL	24ryy	.
-24c#	24ryy	.
-24d>	24ryy	.
-24f#X>JJ)	24ryy	.
+24d	24ryy	.
+24f#>	24ryy	.
+24a>JJ)	24ryy	.
 24ryy	24dd/ 24ff#/	.
 !!LO:LB:g=original
 =161	=161	=161
@@ -1966,7 +1966,7 @@
 .	24ff#JJ	.
 !!LO:LB:g=original
 =179	=179	=179
-2G 2e 2f#	24bLL	.
+2G 2d 2e	24bLL	.
 .	24ee	.
 .	24ggJJ	.
 .	24bbLL	.

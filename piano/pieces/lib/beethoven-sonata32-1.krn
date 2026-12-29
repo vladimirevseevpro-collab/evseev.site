@@ -124,10 +124,10 @@
 8..B-] 8..e-] 8..g-L]	8..b-] 8..ee-] 8..gg-L]	.
 32c- 32e- 32g-Jkk	32a 32ee- 32gg-Jkk	.
 8..c- 8..e- 8..g-L	8..a 8..ee- 8..gg-L	.
-32c 32e- 32g-Jkk	32a- 32ee- 32gg-Jkk	.
+32c 32e- 32g-Jkk	32a 32ee- 32gg-Jkk	.
 =8	=8	=8
 !	!	!LO:DY:t=sempre %s
-8..c 8..e- 8..g-L	8..a- 8..ee- 8..gg-L	pp
+8..c 8..e- 8..g-L	8..a 8..ee- 8..gg-L	pp
 32d- 32fJkk	32a- 32dd- 32ffJkk	.
 [4d- [4f	[4a- [4dd- [4ff	.
 8..d-] 8..fL]	8..a-] 8..dd-] 8..ffL]	.
@@ -1033,7 +1033,7 @@
 16DD-LL	(8.eee-TL	.
 16CC	.	.
 16DD-	.	.
-16BBBJJ	32ddd-LL	.
+16BBBJJ	32dddnLL	.
 .	32eee-JJJ)	.
 =65	=65	=65
 16CCLL	(8eee-L	.
@@ -1505,7 +1505,7 @@
 16r	16aa- 16aaa-LL	.
 16F 16A- 16d-LL	16r	.
 16rF	16a- 16aa-JJ	.
-16F 16A-JJ	16r	.
+16F 16A- 16d-JJ	16r	.
 16r	16f 16ffLL<	.
 16F 16A- 16d-LL	16r	.
 16rF	16d- 16dd-JJ	.
@@ -1524,7 +1524,7 @@
 16E 16GJJ	16r	.
 !!LO:TX:a:i:t=espressivo
 !!LO:TX:a:B:t=Poco rit.
-8E 8G	8c 8cc	.
+8E 8G	8c 8g 8cc	.
 4EE	4c 4g 4dd-	.
 (24CCLL	8c 8g 8b-	.
 24DDn	.	.
@@ -1562,8 +1562,8 @@
 16GGJJ	.	.
 16FFLL	8A-'> 8a-'>	.
 16AA-	.	.
-16C	8F'> 8f'>J	.
-16E-JJ	.	.
+16BB-	8F'> 8f'>J	.
+16CJJ	.	.
 !!LO:LB:g=original
 =103	=103	=103
 16D-LL>	8r	.
@@ -1813,7 +1813,7 @@
 16FF 16AA-	.	.
 16CJJ	.	.
 *	*clefG2	*
-16FF# 16AAn 16CLL	2ccc	sf
+16FF# 16AAn 16CLL	2cccc	sf
 16E-	.	.
 16FF# 16AA 16C	.	.
 16E-JJ	.	.
@@ -2331,7 +2331,7 @@
 *clefF4	*	*
 4CC 4C	4c 4cc	sf
 4r	4r	.
-4CC 4C	4e# 4f 4a 4ee-	sf
+4CC 4C	4e- 4f# 4a 4ee-	sf
 =148	=148	=148
 4r	4r	.
 4CC 4C	4d 4fn 4a-X 4bn	sf

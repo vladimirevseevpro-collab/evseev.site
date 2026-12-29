@@ -36,16 +36,16 @@
 8A	8a	.
 4A	4a	.
 *clefG2	*	*
-(8g	(16cc#tLL	.
+(8g 8a	(16cc#tLL	.
 .	32bL	.
 .	32cc#JJJ	.
 =3	=3	=3
-8f#)	8dd)	.
+8f#) 8a)	8dd)	.
 8r	8r	.
-(8c#	(16eeTLL	.
+(8c# [8a	(16eeTLL	.
 .	32ddL	.
 .	32eeJJJ	.
-8d)	8ff#)	.
+8d) 8a]	8ff#)	.
 8r	8r	.
 8G 8e	(16aaLL	.
 .	16ggJJ)	.
@@ -1317,7 +1317,7 @@
 .	16eJJ)	.
 =127	=127	=127
 [4.AA/ 4.E/ [4.G/	(4.d	.
-4AA/] 4E/ 4G/]	8c#L)	.
+4AA/] 4E/] 4G/]	8c#L)	.
 .	(8b	.
 8GG 8C#	8aJ)	.
 =128	=128	=128

@@ -367,9 +367,9 @@
 16F	16A	.
 16AA	16G#	.
 16FJJ	16dJJ	.
-16AALL<	16G#LL	.
+16AALL<	16GnLL	.
 16E	16d	.
-16AA	16G#	.
+16AA	16Gn	.
 16EJJ)	16c#JJ)	.
 *	*clefF4	*
 =38	=38	=38
@@ -1429,7 +1429,7 @@
 16B-LL	16g-LL	sfp
 16c-	16ee-	.
 16B-	16g-	.
-16cJJ	16ee-JJ	.
+16c-JJ	16ee-JJ	.
 =149	=149	=149
 16B-LL	16g-LL	.
 16c-	16ee-	.
@@ -1573,6 +1573,7 @@
 16G#	.	.
 16eJJ	.	.
 =165:|!	=165:|!	=165:|!
+*MM140	*MM140	*MM140
 *>B2	*>B2	*>B2
 !	!LO:TX:a:B:t=Più allegro	!
 16FFFLL	16FLL	p

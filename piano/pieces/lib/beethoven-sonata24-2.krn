@@ -76,7 +76,7 @@
 =13	=13	=13
 8BL	(16dd#LL	.
 .	16ff#JJ)	.
-8A#	(16ee#LL	.
+8A#	(16cc#LL	.
 .	16ff#JJ)	.
 8G#	(16ee#LL	.
 .	16gg#JJ)	.
@@ -187,9 +187,9 @@
 =25	=25	=25
 (16ff##LL	8r	.
 16gg#JJ)	.	.
-8r	(16bbLL	.
+8r	(16bb#LL	.
 .	16ccc#JJ)	.
-(16bbLL	8r	.
+(16bb#LL	8r	.
 16ccc#JJ)	.	.
 8r	(16ddd##LL	.
 .	16eee#JJ)	.
@@ -366,7 +366,7 @@
 .	16ddd#JJ)	.
 !!LO:LB:g=original
 =50	=50	=50
-8BBL	(16gg#LL	.
+8BBL	(16ff#LL	.
 .	16ddd#JJ)	.
 8BBB	(16ff#LL	.
 .	16ddd#JJ)	.
@@ -1044,7 +1044,7 @@
 .	16bbJJ)	.
 =126	=126	=126
 !	!	!LO:DY:i:t=%s legato
-8FF#)	(16a#LL	f
+8FF#)	(16anLL	f
 .	16ff#JJ)	.
 8F#L	(16ff#LL	.
 .	16aanJJ)	.
@@ -1421,11 +1421,13 @@
 20C#JJ	.	.
 !	!LO:TX:a:i:t=m.d.	!
 !LO:TUP:b	!	!
+*rh	*	*
 20E#LL>	4ryy	.
 20G#	.	.
 20B	.	.
 20c#	.	.
 20e#>JJ	.	.
+*Xrh	*	*
 !LO:TUP:a	!	!
 20C#LL	4ryy	.
 20E#	.	.
@@ -1440,11 +1442,13 @@
 .	20ee#JJ	.
 !	!LO:TUP:b	!
 !	!LO:TX:b:i:t=m.g.	!
+*	*lh	*
 4ryy	20c#LL	.
 .	20e#	.
 .	20g#	.
 .	20b	.
 .	20cc#JJ	.
+*	*Xlh	*
 !	!LO:TUP:a	!
 !	!LO:TX:b:i:t=m.d.	!
 4ryy	(20ee#LL	.
@@ -1467,7 +1471,7 @@
 .	.	16f#JJ)	.
 =179	=179	=179	=179
 (8D#L	2FF#]	(16BLL	.
-.	.	16e#JJ)	.
+.	.	16f#JJ)	.
 8BB	.	(16d#LL	.
 .	.	16bJJ)	.
 8E#	.	(16g#LL	.
@@ -1490,7 +1494,7 @@
 .	.	16bbJJ)	.
 8e#	.	(16gg#LL	.
 .	.	16bbJJ)	.
-8c#J	.	16gg# (16bbLL	.
+8c#J	.	(16ee#LL	.
 .	.	16ccc#JJ)	.
 *v	*v	*	*
 =182	=182	=182

@@ -11,6 +11,7 @@
 *k[b-e-a-d-g-]	*k[b-e-a-d-g-]
 *b-:	*b-:
 *M3/4	*M3/4
+*MM34	*MM34
 =1	=1
 *^	*
 .	[8qBB-\	.
@@ -299,15 +300,15 @@
 .	.	24AJJ	.
 *v	*v	*	*
 =24	=24	=24
-16FFLL	4cc	8B-L 8e-
+16FFLL	4cc	8B-L 8en
 16C	.	.
-24G-	.	8B-J 8e-
+24G-	.	8B-J 8e
 24en	.	.
 24b-JJ	.	.
 8b-	8raa	8rc
-8r	8cc	8e- 8b-
-4G-	8dd-L	8e-L 8b-
-.	8ccJ	8e-J 8b-
+8r	8cc	8en 8b-
+4G-	8dd-L	8enL 8b-
+.	8ccJ	8enJ 8b-
 =25	=25	=25
 *^	*	*
 8FF 8C	16rc	[4cc	8AnL 8f
@@ -332,9 +333,9 @@
 24en	.	.
 24b-JJ	.	.
 4b-	8raa	8rc
-.	8e-X 8b- 8cc	8ryy
-4G-	8e-L 8b- 8dd-	4ryy
-.	8e-J 8b- 8cc	.
+.	8e 8b- 8cc	8ryy
+4G-	8eL 8b- 8dd-	4ryy
+.	8eJ 8b- 8cc	.
 =27	=27	=27
 16FFLL	4cc	8B-L 8e-X
 16C	.	.

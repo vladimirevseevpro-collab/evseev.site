@@ -22,8 +22,8 @@
 *k[]	*k[]	*
 *C:	*C:	*
 *M4/4	*M4/4	*
+*MM62	*MM62	*MM62
 *met(c)	*met(c)	*
-*MM84	*MM84	*
 =1-	=1-	=1-
 *^	*	*
 !LO:TX:i:a:t=legato	!	!	!
@@ -821,8 +821,8 @@
 .	.	16ff	.	.
 8f)	8GJ)	16ee	8bJ)	.
 .	.	16ddJJ)	.	.
-*	*v	*v	*	*
-*v	*v	*	*
+*v	*v	*	*	*
+*	*v	*v	*
 (8cL	(<4f 4b 4dd	.
 8G	.	.
 8CJ)	8e 8g 8cc)	.

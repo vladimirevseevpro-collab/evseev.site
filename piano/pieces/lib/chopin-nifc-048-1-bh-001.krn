@@ -15,6 +15,7 @@
 *k[b-e-a-]	*k[b-e-a-]	*
 *c:	*c:	*
 *M4/4	*M4/4	*
+*MM56	*MM56	*MM56
 *met(c)	*met(c)	*
 =1-	=1-	=1-
 !LO:TX:a:i:t=mezza voce	!	!
@@ -382,6 +383,7 @@
 4A-X 4Fn	.	.	]
 *v	*v	*	*
 =25||	=25||	=25||
+*MM56	*MM56	*MM56
 *k[]	*k[]	*
 !	!LO:TX:a:B:t=Poco più lento.	!
 *ped	*	*
@@ -563,9 +565,9 @@
 24GG 24GGG	24g 24G<	.	.
 24GGJJ 24GGG	24gJJ 24G<	.	.
 24GG\LL 24GGG\	24gLL 24G<	.	.
-24AA-X 24AAA	24a-X 24A-X<	[	.
-24AA-JJ 24AAA	24a-JJ 24A-<	>	.
-24AA-\LL 24AAA\	24a-LL 24A-<	.	.
+24AA-X 24AAA-X	24a-X 24A-X<	[	.
+24AA-JJ 24AAA-	24a-JJ 24A-<	>	.
+24AA-\LL 24AAA-\	24a-LL 24A-<	.	.
 24GG 24GGG	24g 24G<	.	.
 24GGJJ 24GGG	24gJJ 24G<)	]]	.
 4c: 4Fn: 4D: 4GG:	(<4ee 4g 4e	>	.
@@ -592,29 +594,29 @@
 8c: 8F: 8C: 8FF:	8aa 8cc 8a)	f
 *Xped	*	*
 !	!LO:TX:t=cresc. _:problem:dynamics with extention lines	!LO:HP:i:t=cresc.:ext=ud
-16BBLL 16BBB	(>/16bLL 16B/	.
-16C 16CC	16cc/ 16c/	<
-16CJJ 16CC	16ccJJ/ 16c/	.
-16CLL 16CC	16ccLL/ 16c/	.
-16C#X 16CC#X	16cc#X/ 16c#X/	.
-16C#JJ 16CC#	16cc#JJ/ 16c#/	.
-16C#LL 16CC#	16cc#LL/ 16c#/	.
-16D 16DD	16dd/ 16d/	.
-16E-XJJ 16EE-X	16ee-XJJ/ 16e-X/	.
+24BBLL 24BBB	(>/24bLL 24B/	.
+24C 24CC	24cc/ 24c/	<
+24CJJ 24CC	24ccJJ/ 24c/	.
+24CLL 24CC	24ccLL/ 24c/	.
+24C#X 24CC#X	24cc#X/ 24c#X/	.
+24C#JJ 24CC#	24cc#JJ/ 24c#/	.
+24C#LL 24CC#	24cc#LL/ 24c#/	.
+24D 24DD	24dd/ 24d/	.
+24E-XJJ 24EE-X	24ee-XJJ/ 24e-X/	.
 =42-	=42-	=42-
 *ped	*	*
 8e- 8cn 8G 8E-X	8gg^< 8ee-X^< 8ccn^< 8g^<)	[
 !	!LO:TX:t=cresc. _:problem:dynamics with extention lines	!LO:HP:i:t=cresc.:ext=ud
-16CnLL 16CCn	(>16ccLL 16c#/	<
+24CnLL 24CCn	(>24ccLL 24cn/	<
 *Xped	*	*
-16C#X 16CC#X	16cc#X 16c#X/	.
-16C#JJ 16CC#	16cc#\JJ 16c#/	.
-16C#LL 16CC#	16cc#\LL 16c#/	.
-16D 16DD	16dd 16d	.
-16DJJ 16DD	16ddJJ 16d	.
-16D\LL 16DD\	16dd\LL 16d/	.
-16E-X 16EE-X	16ee-X 16e-X/	[
-16e-JJ 16A 16G 16E-	16aaJJ^<) 16ccny^< 16a^< 16g^<	.
+24C#X 24CC#X	24cc#X 24c#X/	.
+24C#JJ 24CC#	24cc#\JJ 24c#/	.
+24C#LL 24CC#	24cc#\LL 24c#/	.
+24D 24DD	24dd 24d	.
+24DJJ 24DD	24ddJJ 24d	.
+24D\LL 24DD\	24dd\LL 24d/	.
+24E-X 24EE-X	24ee-X 24e-X/	[
+24e-JJ 24A 24G 24E-	24aaJJ^<) 24ccny^< 24a^< 24g^<	.
 !!LO:PB:g=original
 =43	=43	=43
 8d 8A 8D	8ff#X^<) 8dd^< 8a^< 8f#X^<	.
@@ -663,35 +665,35 @@
 24EJJ 24EE	24eeJJ 24e	.
 24ELL 24EE/	24eeLL 24e	.
 24F 24FF	24ff 24f	[
-24d#JJ 24F 24D# 24C#)	24bbJJ^< 24dd#^< 24b^< 24a^<)	.
+24fJJ 24d 24B 24A 24F)	24bbJJ^< 24dd#^< 24b^< 24a^<)	.
 *tuplet	*tuplet	*
 !!LO:LB:g=original
 =45	=45	=45
 *ped	*	*
 8e 8B 8E	8gg#X^< 8ee^< 8b^< 8g#X^<	.
 !	!LO:TX:t=cresc _:problem:dynamics with extention lines	!LO:HP:i:t=cresc.:ext=ud
-16D#X/LL 16DD#X/	(>/16dd#XLL 16d#X/	<
-16E 16EE	16ee 16e	.
-16EJJ 16EE	16eeJJ 16e	.
-16E/LL 16EE/	16eeLL 16e/	.
-16F 16FF	16ff 16f	.
-16FJJ 16FF	16ffJJ 16f	.
-16F/LL 16FF/	16ffLL 16f	.
-16F#X 16FF#X	16ff#X 16f#X	.
-16F#JJ 16FF#	16ff#JJ 16f#	.
+24D#X/LL 24DD#X/	(>/24dd#XLL 24d#X/	<
+24E 24EE	24ee 24e	.
+24EJJ 24EE	24eeJJ 24e	.
+24E/LL 24EE/	24eeLL 24e/	.
+24F 24FF	24ff 24f	.
+24FJJ 24FF	24ffJJ 24f	.
+24F/LL 24FF/	24ffLL 24f	.
+24F#X 24FF#X	24ff#X 24f#X	.
+24F#JJ 24FF#	24ff#JJ 24f#	.
 =46-	=46-	=46-
-16F#/LL 16FF#/	16ff#LL 16f#	.
-16Gny 16GGny	16ggn 16gn	.
-16GJJ 16GG	16ggJJ 16g	.
-16GLL 16GG	16ggLL 16g	.
-16A-X 16AA-X	16gg 16ffn 16g	.
-16AnJJ 16AAn	16ggJJ 16ff 16g	.
-16A#XLL 16AA#X	16ggLL 16ff 16g	.
-16B 16BB	16gg 16ff 16g	.
-16cJJ 16C	16ggJJ 16ff 16g	.
-16c#XLL 16C#X	16ggLL 16ff 16b 16g	.
-16dn 16Dn	16gg 16ff 16b 16g	.
-16d#XJJ 16D#X	16ggJJ 16ff 16b 16g)	[
+24F#/LL 24FF#/	24ff#LL 24f#	.
+24Gny 24GGny	24ggn 24gn	.
+24GJJ 24GG	24ggJJ 24g	.
+24GLL 24GG	24ggLL 24g	.
+24A-X 24AA-X	24gg 24ffn 24g	.
+24AnJJ 24AAn	24ggJJ 24ff 24g	.
+24A#XLL 24AA#X	24ggLL 24ff 24g	.
+24B 24BB	24gg 24ff 24g	.
+24cJJ 24C	24ggJJ 24ff 24g	.
+24c#XLL 24C#X	24ggLL 24ff 24b 24g	.
+24dn 24Dn	24gg 24ff 24b 24g	.
+24d#XJJ 24D#X	24ggJJ 24ff 24b 24g)	[
 =47	=47	=47
 *ped	*	*
 8e 8c 8G 8C	8eee 8gg 8ee	ff
@@ -774,13 +776,13 @@
 !!LO:LB:g=original
 *ped	*	*
 !!linebreak:original
-24E-LL 24EE	(>4eee-^< 4gg#X^< 4ee-^<	.
+24E-LL 24EE-	(>4eee-^< 4gg#X^< 4ee-^<	.
 24D#X 24DD#X	.	.
 24DnJJ 24DDn	.	.
 24C#XLL 24CC#X	.	.
 24Cn 24CCn	.	.
 *Xped	*	*
-24BB-JJ 24BBB	.	.
+24BB-JJ 24BBB-	.	.
 *ped	*	*
 24BB-XLL 24BBB-X	8dddL^< 8ff^< 8dd^<	.
 24AA 24AAA	.	.
@@ -829,6 +831,7 @@
 *tuplet	*tuplet	*
 !!LO:PB:g=original
 =51||	=51||	=51||
+*MM110	*MM110	*MM110
 *k[b-e-a-]	*k[b-e-a-]	*
 *	*^	*
 !	!LO:TX:a:i:B:t=doppio movimento	!	!
@@ -891,7 +894,7 @@
 12FFF\L	4FF/	[4dd	12a-L 12d	.
 12A- 12F 12D	.	.	12a- 12d	.
 12cJ 12A- 12F	.	.	12a-J 12d	.
-12A-L 12F 12D	4ryy	[8ddL]	12a-L 12d	.
+12A-L 12F 12D	4ryy	[8ccL	12a-L 12d	.
 12c 12A- 12F	.	.	12a- 12d	.
 .	.	16cc/]	.	.
 12A-J 12F 12D	.	.	12a-J 12d	.
@@ -1232,7 +1235,7 @@
 12GGJ 12GGG	12ddJ	12bJ 12g 12f	]
 *ped	*	*	*
 12AA-/L 12AAA-/	16ddLL 16a- 16e-	2rAyy	.
-.	16dd'< 16a-'< 16e-'<	.	<
+.	16cc'< 16a-'< 16e-'<	.	<
 12A- 12C	.	.	.
 .	16dd'< 16a-'< 16e-'<	.	.
 12cJ 12A- 12E-	.	.	.
@@ -1399,7 +1402,7 @@
 !!LO:LB:g=original
 =76	=76	=76
 *ped	*	*
-12EEE-L	[<1c^<)	.
+12CCCL	[<1c^<)	.
 (>12GG	.	.
 !	!LO:TX:t=dim._:problem:dynamics with extention lines	!LO:HP:i:t=dim.:ext=ud
 12E-J 12GG	.	>

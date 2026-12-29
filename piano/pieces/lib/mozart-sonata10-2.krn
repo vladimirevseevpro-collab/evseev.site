@@ -22,7 +22,7 @@
 *k[b-]	*k[b-]	*
 *F:	*F:	*
 *M3/4	*M3/4	*
-*MM88	*MM88	*
+*MM48	*MM48	*MM48
 !	!LO:TX:b:i:t=dolce	!
 8r	(8cc'L	.
 4r	8cc'	.
@@ -190,9 +190,9 @@
 8BB- 8B-L	(8gL	16.eLL	.
 .	.	32cJJk	.
 8AA 8A	8a	16.fLL	.
-.	.	32B-JJk	.
+.	.	32cJJk	.
 8GG 8GJ	8b-J)	16.gLL	.
-.	.	32B-JJk	.
+.	.	32cJJk	.
 =19	=19	=19	=19
 *^	*	*	*
 8FF 8F	4ryy	16cc'LL	8a	.
@@ -651,7 +651,7 @@
 16CJJ	.	.
 16CLL	8g 8b-	.
 16C	.	.
-16C	8B-) 8gJ	.
+16C	8B-) 8e 8gJ	.
 16CJJ	.	.
 =64	=64	=64
 4FF	4A 4f	.

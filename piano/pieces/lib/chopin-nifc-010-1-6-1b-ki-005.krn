@@ -87,7 +87,7 @@
 .	.	24aaa-	.	.
 .	.	24ddd-JJ	.	.
 8ryy	8r	24aaa-LL	.	.
-.	.	24dad-	.	.
+.	.	24ddd-	.	.
 *Xped	*	*	*	*
 .	.	24dddd-JJ	.	.
 *v	*v	*	*	*
@@ -525,7 +525,7 @@
 8A-L 8AA-	24aaa-LL	.	<
 .	24dddd-	.	.
 .	24ddd-JJ	.	.
-8f-J 8d- 8A-	24ddd-LL	5	.
+8fJ 8d- 8A-	24ddd-LL	5	.
 .	24aa-	2	.
 *	*Xped	*	*
 .	24ddd-JJ	5	.
@@ -740,7 +740,7 @@
 8g- 8d- 8B--	24dddd-LL	4	.
 .	24eeee-	5	.
 .	24dddd-JJ	4	.
-8g-XJ 8d- 8B-X	24ddd-LL	1	.
+8gnJ 8d- 8B-X	24ddd-LL	1	.
 .	24eee-	5	.
 .	24ddd-JJ	4	[
 *	*X8va	*	*
@@ -782,7 +782,7 @@
 .	.	24eeee-	.	.
 .	.	24dddd-JJ	.	.
 8b-J	.	24ddd-LL	.	.
-.	.	24ede-	.	.
+.	.	24eee-	.	.
 .	.	24ddd-JJ	.	.
 =48	=48	=48	=48	=48
 4cc-	2f 2d- 2c-	24dddd-LL	.	.
@@ -1097,7 +1097,7 @@
 .	24ggg-	4	.	.
 *	*X8va	*	*	*
 !	!LO:TX:a:i:t=loco.	!	!	!
-.	24ee-JJ	3	.	.
+.	24eee-JJ	3	.	.
 .	24ddd-LL	.	2	.
 .	24bb-	.	1	.
 .	24aa-JJ	.	4	.
@@ -1352,7 +1352,7 @@
 24b-	24eee-	.	.
 24gg-JJ)	24ddd-JJ)	.	[
 =83	=83	=83	=83
-24g-'	24gbg-' 24bb-	.	.
+24g-'	24ggg-' 24bb-	.	.
 *	*X8va	*	*
 24r	24r	.	.
 *clefF4	*	*	*
