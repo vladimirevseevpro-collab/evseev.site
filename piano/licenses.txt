@@ -80,12 +80,48 @@ Waltz Op. 39 No. 15 — Johannes Brahms, набор Brian D. Rude, CC0-1.0
 https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O39/waltz-op39-15
 Moment musical No. 3 — Franz Schubert, набор Claude Chaudron, CC0-1.0
 https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SchubertF/D780/MomentsNo3
+The Harlem Rag — Tom Turpin, набор Stan Sanderson, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/TurpinT/turpinhar
+The Washington Post — John Philip Sousa, набор Renato Biolcati Rinaldi, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/sousa_washington_post
+El Capitan — John Philip Sousa, набор Benjamin Bloomfield, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/SousaJP/ElCapitanMarch
+Consolation No. 3 — Franz Liszt, набор Ryan Prince, CC-BY-4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/LisztF/S.172/liszt-consolation-no3
+Intermezzo Op. 118 No. 2 — Johannes Brahms, набор Aron Fay, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O118/intermezzo
+Deuxième Arabesque — Claude Debussy, набор Knute Snortum, CC-BY-SA-4.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/DebussyC/L66/debussy_Arabesque_2
+
+PDMX, Public Domain MusicXML
+Frog Legs Rag (James Scott, 1906) и Castle House Rag (James Reese Europe, 1914):
+ноты из набора PDMX, где они отмечены как общественное достояние. Оформление страниц убрано.
+https://zenodo.org/records/14648209
 
 Обработки Piano Trainer, CC0-1.0
 Korobeiniki, Kalinka, Ochi chyornye, Plaisir d'amour, Londonderry Air, Oh! Susanna,
 Santa Lucia, Galop infernal (Offenbach) написаны по мелодиям из общественного достояния.
 Symphony No. 7, II (Beethoven) сведена из партий струнных, набор Stelios Samelis,
 Mutopia Project, общественное достояние.
+
+Новые обработки (scripts/arranger), CC0-1.0. Мелодии из общественного достояния, источник
+каждой записан в самом MusicXML:
+Red River Valley, Oh My Darling, Clementine, Shenandoah, Aura Lee, Beautiful Dreamer, Old Folks
+at Home (Swanee River), When Johnny Comes Marching Home, Loch Lomond, The Skye Boat Song,
+Drunken Sailor, Whiskey in the Jar, Molly Malone, Down by the Salley Gardens, The Last Rose of
+Summer, Swing Low, Sweet Chariot, Nobody Knows the Trouble I've Seen, Sometimes I Feel Like a
+Motherless Child, Joshua Fought the Battle of Jericho, Down by the Riverside, Battle Hymn of
+the Republic, Camptown Races, Home on the Range, Troika, It's a Long Way to
+Tipperary, Pack Up Your Troubles, Whistling Rufus, Twelfth Street Rag, Elise Rocks, Korobeiniki
+Boogie, Saints Boogie, Mountain King Rock, In the Hills of Manchuria, Two Guitars, Torna a
+Surriento, Funiculì, funiculà, Mattinata, After the Ball, Daisy Bell, Sobre las olas (Over the
+Waves), Let Me Call You Sweetheart, The Sidewalks of New York, Tarantella Napoletana, Aloha
+'Oe, Die Lorelei.
+
+Собственные пьесы Piano Trainer в стиле блюза, буги-вуги, рок-н-ролла и свинга, CC0-1.0:
+Midnight Train Boogie, Jukebox Saturday, Blue Lantern, Lemonade Twist, Last Dance at the Diner,
+Umbrella Swing.
 
 Библиотека предназначена для некоммерческих занятий. Метки лицензий в каталоге
 справочные. В некоторых файлах указаны дополнительные правообладатели и ограничения.
