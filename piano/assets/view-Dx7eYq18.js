@@ -1,0 +1,1 @@
+export{n as createFootView}from"./view-C6-XfBCw.js";
