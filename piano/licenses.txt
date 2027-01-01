@@ -93,6 +93,8 @@ Intermezzo Op. 118 No. 2 — Johannes Brahms, набор Aron Fay, CC0-1.0
 https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BrahmsJ/O118/intermezzo
 Deuxième Arabesque — Claude Debussy, набор Knute Snortum, CC-BY-SA-4.0
 https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/DebussyC/L66/debussy_Arabesque_2
+Gigue из Partita No. 1, BWV 825 — J. S. Bach, набор Carl Bolstad, CC0-1.0
+https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/BachJS/BWV825/1-Partita
 
 PDMX, Public Domain MusicXML
 Frog Legs Rag (James Scott, 1906) и Castle House Rag (James Reese Europe, 1914):

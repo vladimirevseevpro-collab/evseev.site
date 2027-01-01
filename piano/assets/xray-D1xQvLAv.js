@@ -1,4 +1,4 @@
-import{A as e,E as t,Q as n,T as r,b as i,c as a,d as o,g as s,it as c,k as l,q as u,rt as d,s as f}from"./three.module-C14-Kzjs.js";import{a as p,t as m}from"./body-BYYnE94l.js";var h={value:new d(0,-1e6)},g={rh:{value:new d(-1e6,-2e6)},lh:{value:new d(-1e6,-2e6)}},_=new o(.2,.85,1),v=new o(1,.42,.1),y=new o(.5,.88,1),b={lift:{value:_.clone()},press:{value:v.clone()},edge:{value:y.clone()},power:{value:1},tint:{value:0}};function x(){b.lift.value.copy(_),b.press.value.copy(v),b.edge.value.copy(y),b.power.value=1,b.tint.value=0}var S=`
+import{A as e,E as t,Q as n,T as r,b as i,c as a,d as o,g as s,it as c,k as l,q as u,rt as d,s as f}from"./three.module-C14-Kzjs.js";import{a as p,t as m}from"./body-TeJPFQCo.js";var h={value:new d(0,-1e6)},g={rh:{value:new d(-1e6,-2e6)},lh:{value:new d(-1e6,-2e6)}},_=new o(.2,.85,1),v=new o(1,.42,.1),y=new o(.5,.88,1),b={lift:{value:_.clone()},press:{value:v.clone()},edge:{value:y.clone()},power:{value:1},tint:{value:0}};function x(){b.lift.value.copy(_),b.press.value.copy(v),b.edge.value.copy(y),b.power.value=1,b.tint.value=0}var S=`
 uniform vec2 xray;
 uniform vec3 innerEdge;
 uniform float innerPower;

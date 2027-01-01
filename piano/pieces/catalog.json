@@ -11817,6 +11817,17 @@
       "licence": "CC-BY-SA-4.0"
     },
     {
+      "slug": "ly-bach-gigue-bwv825",
+      "title": "Жига из Партиты № 1 си-бемоль мажор, BWV 825",
+      "composer": "Бах",
+      "level": 4,
+      "hands": 2,
+      "style": "classical",
+      "score": "lib/ly-bach-gigue-bwv825.musicxml",
+      "licence": "CC0-1.0",
+      "shelf": "top"
+    },
+    {
       "slug": "pd-frog-legs-rag",
       "title": "Frog Legs Rag",
       "composer": "Джеймс Скотт",
