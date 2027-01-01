@@ -11503,8 +11503,7 @@
       "hands": 2,
       "style": "blues",
       "score": "lib/ar-midnight-train-boogie.musicxml",
-      "licence": "CC0-1.0",
-      "shelf": "top"
+      "licence": "CC0-1.0"
     },
     {
       "slug": "ar-jukebox-saturday",
@@ -11514,8 +11513,7 @@
       "hands": 2,
       "style": "blues",
       "score": "lib/ar-jukebox-saturday.musicxml",
-      "licence": "CC0-1.0",
-      "shelf": "top"
+      "licence": "CC0-1.0"
     },
     {
       "slug": "ar-blue-lantern",
@@ -11535,8 +11533,7 @@
       "hands": 2,
       "style": "blues",
       "score": "lib/ar-lemonade-twist.musicxml",
-      "licence": "CC0-1.0",
-      "shelf": "top"
+      "licence": "CC0-1.0"
     },
     {
       "slug": "ar-last-dance-at-the-diner",
@@ -11600,6 +11597,26 @@
       "hands": 2,
       "style": "jazz",
       "score": "lib/ar-umbrella-swing.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ar-full-tank-friday",
+      "title": "Полный бак (рок-н-ролл)",
+      "composer": "Klavihand",
+      "level": 3,
+      "hands": 2,
+      "style": "blues",
+      "score": "lib/ar-full-tank-friday.musicxml",
+      "licence": "CC0-1.0"
+    },
+    {
+      "slug": "ar-red-sneakers",
+      "title": "Красные кеды (рок-н-ролл)",
+      "composer": "Klavihand",
+      "level": 4,
+      "hands": 2,
+      "style": "blues",
+      "score": "lib/ar-red-sneakers.musicxml",
       "licence": "CC0-1.0"
     },
     {
@@ -11818,6 +11835,61 @@
       "style": "jazz",
       "score": "lib/pd-castle-house-rag.musicxml",
       "licence": "public-domain"
+    },
+    {
+      "slug": "pd-charleston",
+      "title": "Charleston (Чарльстон)",
+      "composer": "Джеймс П. Джонсон",
+      "level": 4,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/pd-charleston.musicxml",
+      "licence": "public-domain",
+      "shelf": "top"
+    },
+    {
+      "slug": "pd-pinetops-boogie-woogie",
+      "title": "Pinetop's Boogie Woogie",
+      "composer": "Пайнтоп Смит",
+      "level": 4,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/pd-pinetops-boogie-woogie.musicxml",
+      "licence": "public-domain",
+      "shelf": "top"
+    },
+    {
+      "slug": "pd-carolina-shout",
+      "title": "Carolina Shout",
+      "composer": "Джеймс П. Джонсон",
+      "level": 5,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/pd-carolina-shout.musicxml",
+      "licence": "public-domain",
+      "shelf": "top"
+    },
+    {
+      "slug": "pd-king-porter-stomp",
+      "title": "King Porter Stomp",
+      "composer": "Джелли Ролл Мортон",
+      "level": 5,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/pd-king-porter-stomp.musicxml",
+      "licence": "public-domain",
+      "shelf": "top"
+    },
+    {
+      "slug": "pd-black-bottom-stomp",
+      "title": "Black Bottom Stomp",
+      "composer": "Джелли Ролл Мортон",
+      "level": 5,
+      "hands": 2,
+      "style": "jazz",
+      "score": "lib/pd-black-bottom-stomp.musicxml",
+      "licence": "public-domain",
+      "shelf": "top"
     }
   ]
 }

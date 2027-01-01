@@ -97,6 +97,8 @@ https://github.com/MutopiaProject/MutopiaProject/tree/master/ftp/DebussyC/L66/de
 PDMX, Public Domain MusicXML
 Frog Legs Rag (James Scott, 1906) и Castle House Rag (James Reese Europe, 1914):
 ноты из набора PDMX, где они отмечены как общественное достояние. Оформление страниц убрано.
+Оттуда же партия фортепиано пьес Charleston, Pinetop's Boogie Woogie, Carolina Shout,
+King Porter Stomp и Black Bottom Stomp.
 https://zenodo.org/records/14648209
 
 Обработки Piano Trainer, CC0-1.0

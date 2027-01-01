@@ -1021,6 +1021,8 @@
   "ar-saints-boogie": "When the Saints: Boogie-Woogie",
   "ar-mountain-king-rock": "In the Hall of the Mountain King: Rock",
   "ar-umbrella-swing": "Under One Umbrella (swing)",
+  "ar-full-tank-friday": "Full Tank Friday (rock ’n’ roll)",
+  "ar-red-sneakers": "Red Sneakers (rock ’n’ roll)",
   "ar-manchuria": "On the Hills of Manchuria",
   "ar-two-guitars": "Two Guitars",
   "ar-torna-a-surriento": "Torna a Surriento",
@@ -1036,7 +1038,8 @@
   "ly-el-capitan": "El Capitan (march)",
   "ly-liszt-consolation-3": "Consolation No. 3 in D-flat major",
   "ly-brahms-intermezzo-118-2": "Intermezzo in A major, Op. 118 No. 2",
-  "ly-debussy-arabesque-2": "Arabesque No. 2 in G major, L. 66"
+  "ly-debussy-arabesque-2": "Arabesque No. 2 in G major, L. 66",
+  "pd-charleston": "Charleston"
  },
  "composers": {
   "Пьерпонт": "Pierpont",
@@ -1121,7 +1124,10 @@
   "Королева Лилиуокалани": "Queen Liliʻuokalani",
   "Фридрих Зильхер": "Friedrich Silcher",
   "Джеймс Скотт": "James Scott",
-  "Джеймс Риз Юроп": "James Reese Europe"
+  "Джеймс Риз Юроп": "James Reese Europe",
+  "Джеймс П. Джонсон": "James P. Johnson",
+  "Пайнтоп Смит": "Pinetop Smith",
+  "Джелли Ролл Мортон": "Jelly Roll Morton"
  },
  "films": {
   "«Социальная сеть»": "“The Social Network”",
